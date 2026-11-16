@@ -189,7 +189,7 @@ class ExperimentRunner:
                 # Em B3 e EP o participante só vê a própria contribuição inteira; em E, a de todos.
                 # Em B3L (self_letter) ele não vê a contribuição: só a opção que escolheu (abaixo).
                 visible = [raw for raw in everyone if exposure == "exposed" or (exposure in {"self", "stance"} and raw["participant_id"] == participant["id"])]
-                own_raw = [raw for raw in everyone if raw["participant_id"] == participant["id"]] if exposure in {"self_letter", "self_text"} else []
+                own_raw = [raw for raw in everyone if raw["participant_id"] == participant["id"]] if exposure in {"self_letter", "self_text", "self_side"} else []
                 # TESE-002 §4.1: em E (e em EP, que usa a mesma ordem) a ordem dos pares é sorteada por execução e gravada (ver peer_order.py).
                 shows_peers = exposure in {"exposed", "stance"}
                 peer_order = draw_peer_order([raw["participant_id"] for raw in everyone], experiment_id=spec["experiment_id"], repetition_index=index, participant_id=participant["id"]) if shows_peers else []
@@ -223,6 +223,17 @@ class ExperimentRunner:
                         # Estudo do formato (12/11/2026): B3T mostra o mesmo conteúdo de B3, a própria contribuição de B1
                         # inteira, mas em texto corrido e não como itens e relações. Muda só a forma; ver render_own_text.
                         own_previous_answer = {"text": render_own_text(own_snapshot, participant["id"], language)}
+                    elif exposure == "self_side":
+                        # Estudo 3 (16/11/2026): B3S mostra exatamente os itens e as relações do próprio participante
+                        # que o B3 põe na lista do contexto, os mesmos objetos JSON, mas no campo lateral do mesmo
+                        # bloco. A lista de itens fica só com as opções. Separa o formato (B3T × B3S) do status de
+                        # item declarado (B3S × B3R), que o estudo do formato deixou confundidos.
+                        # Pelo mesmo caminho da projeção (active_items().to_dict()), para o objeto ser idêntico ao do B3.
+                        own_wc = WorkingContext.from_dict(own_snapshot)
+                        own_previous_answer = {
+                            "items": [item.to_dict() for item in own_wc.active_items() if item.author_id == participant["id"]],
+                            "relations": [rel.to_dict() for rel in own_wc.relations if rel.author_id == participant["id"]],
+                        }
                     seed_audits.append({"repetition_index": index, "participant_id": participant["id"], "peer_order": [], **asdict(audit)})
                 # A projeção é integral, sem seleção semântica ou truncamento silencioso.
                 projection = {"question": wc.question, "items": [item.to_dict() for item in wc.active_items()], "relations": [rel.to_dict() for rel in wc.relations]}
@@ -248,7 +259,7 @@ class ExperimentRunner:
                     "round": round_number, "repetition_index": index, "participant_id": participant["id"], "participant_name": participant["name"], "participant_role": participant["role"],
                     "task_id": spec["task"]["id"], "task_label": spec["task"]["id"],
                     "peer_exposure_mode": exposure if exposure in {"exposed", "stance"} else "blind", "lab_exposure_mode": exposure,
-                    "source_experiment_id": condition.get("prior_experiment"), "source_observation_ids": [raw["observation_id"] for raw in (everyone if exposure == "stance" else own_raw if exposure in {"self_letter", "self_text"} else visible)],
+                    "source_experiment_id": condition.get("prior_experiment"), "source_observation_ids": [raw["observation_id"] for raw in (everyone if exposure == "stance" else own_raw if exposure in {"self_letter", "self_text", "self_side"} else visible)],
                     "peer_order": peer_order, "peer_order_method": PEER_ORDER_METHOD if shows_peers else None,
                     "reasoning_exposure_mode": "unknown", "can_modify_deliberation_artifacts": False,
                     "library_corpus_fingerprint": corpus_hash, "library_corpus_item_count": len(spec["documents"]), "library_corpus_algorithm": "sha256-canonical-json-v1",
