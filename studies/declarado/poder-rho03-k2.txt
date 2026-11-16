@@ -1,0 +1,3 @@
+k=2 rho=0.3 metade: H1 0.46 (Δ 4.6)  H2 0.63 (Δ 4.5)
+k=2 rho=0.3 um terço a partir do B3R: H1 0.72 (Δ 6.1)  H2 0.31 (Δ 3.0)
+k=2 rho=0.3 dois terços a partir do B3R: H1 0.15 (Δ 3.0)  H2 0.85 (Δ 6.1)

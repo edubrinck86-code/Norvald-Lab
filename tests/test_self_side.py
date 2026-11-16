@@ -1,8 +1,8 @@
-"""B3S (estudo 3, 16/11/2026): os mesmos itens e relações do B3, no campo lateral.
+"""B3F (estudo 3, 16/11/2026): os mesmos itens e relações do B3, no campo lateral.
 
 O estudo do formato comparou B3T (texto no campo lateral `own_previous_answer`) com
 B3R (item declarado na lista `items`). Os dois ficam no mesmo bloco do contexto, então
-o contraste misturava formato e status de item declarado. B3S isola o status: o
+o contraste misturava formato e status de item declarado. B3F isola o status: o
 participante recebe exatamente os objetos JSON que o B3 põe na lista, mas no campo
 lateral, e a lista de itens fica só com as opções.
 """
@@ -30,7 +30,7 @@ async def test_self_side_shows_exactly_b3_items_and_relations_in_the_side_field(
     runner = ExperimentRunner(tmp_path)
     await runner.run(runner.prepare(demo_spec('source')), monitor_capacity=False)
     spec = derive_spec(tmp_path, 'source', 'lateral', 'self_side')
-    assert spec['condition']['id'] == 'B3S'
+    assert spec['condition']['id'] == 'B3F'
     side = runner.prepare(spec)
     full = runner.prepare(derive_spec(tmp_path, 'source', 'self-full', 'self'))
     sides = [json.loads(r) for r in side.requests_json]

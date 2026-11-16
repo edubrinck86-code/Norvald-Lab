@@ -1,0 +1,3 @@
+réplicas por condição: 3
+metade    rho=0.0  H1 (B3T−B3F 4.6 pts): 0.72   H2 (B3F−B3R 4.5 pts): 0.93
+metade    rho=0.5  H1 (B3T−B3F 4.6 pts): 0.49   H2 (B3F−B3R 4.5 pts): 0.70

@@ -224,10 +224,10 @@ class ExperimentRunner:
                         # inteira, mas em texto corrido e não como itens e relações. Muda só a forma; ver render_own_text.
                         own_previous_answer = {"text": render_own_text(own_snapshot, participant["id"], language)}
                     elif exposure == "self_side":
-                        # Estudo 3 (16/11/2026): B3S mostra exatamente os itens e as relações do próprio participante
+                        # Estudo 3 (16/11/2026): B3F mostra exatamente os itens e as relações do próprio participante
                         # que o B3 põe na lista do contexto, os mesmos objetos JSON, mas no campo lateral do mesmo
-                        # bloco. A lista de itens fica só com as opções. Separa o formato (B3T × B3S) do status de
-                        # item declarado (B3S × B3R), que o estudo do formato deixou confundidos.
+                        # bloco. A lista de itens fica só com as opções. Separa o formato (B3T × B3F) do status de
+                        # item declarado (B3F × B3R), que o estudo do formato deixou confundidos.
                         # Pelo mesmo caminho da projeção (active_items().to_dict()), para o objeto ser idêntico ao do B3.
                         own_wc = WorkingContext.from_dict(own_snapshot)
                         own_previous_answer = {

@@ -1,0 +1,4 @@
+metade    rho=0.0  H1 (B3T−B3F 4.6 pts): 0.54   H2 (B3F−B3R 4.5 pts): 0.77
+metade    rho=0.5  H1 (B3T−B3F 4.6 pts): 0.42   H2 (B3F−B3R 4.5 pts): 0.56
+metade    rho=0.8  H1 (B3T−B3F 4.6 pts): 0.21   H2 (B3F−B3R 4.5 pts): 0.45
+um terço  rho=0.0  H1 (B3T−B3F 6.1 pts): 0.81   H2 (B3F−B3R 3.0 pts): 0.39
