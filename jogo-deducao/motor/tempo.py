@@ -40,22 +40,22 @@ REGISTROS = {
  "teatro": dict(nome="Teatro Lyceum", k=["lyceum", "teatro"], end="Lyceum Theatre · Wellington Street, Strand", x=520, y=330,
    texto="O saguão vermelho e dourado ainda cheira a gás. Na bilheteria, o caixa folheia o livro de camarotes.",
    func=("Caixa", "Mr. Tobias Reed", "caixa da bilheteria do Lyceum", ["coco", "oculos"]),
-   obj="O livro de camarotes", reg=lambda n, a, b: f"Ontem, Fausto. Camarote 6, em nome de {n}. O lanterninha marca à margem: {n}: presente das {a} às {b}, entrada e saída pela porta do camarote.",
+   obj="O livro de camarotes", reg=lambda n, a, b: f"Ontem, Fausto. Camarote 6, em nome de {n}. O lanterninha marca à margem: {n}: presente das {a} às {b}. O porteiro da entrada do teatro anota quem sai durante a récita: nenhuma outra saída nesse nome.",
    diz=lambda a, b: f"Fui ao Lyceum, o teatro, ver o Fausto. Tinha camarote. Saí quando acabou, perto das {b}."),
  "hotel": dict(nome="Langham Hotel", k=["langham", "hotel"], end="Langham Hotel · Portland Place, 1c", x=430, y=230,
    texto="Um saguão de espelhos, palmeiras em vasos e carregadores de libré. O recepcionista mantém o livro de visitantes.",
    func=("Recep", "Mr. Cyril Booth", "recepcionista do Langham", ["gravata", "bigode"]),
-   obj="O livro de visitantes", reg=lambda n, a, b: f"Ontem à noite. Visitante para o apartamento 14 (Mr. e Mrs. Delacroix, de Paris): {n}: presente das {a} às {b}, assinado na entrada e na saída.",
+   obj="O livro de visitantes", reg=lambda n, a, b: f"Ontem à noite. Visitante para o apartamento 14 (Mr. e Mrs. Delacroix, de Paris): {n}: presente das {a} às {b}, assinado na entrada e na saída. O hotel tem uma só porta para a rua, a da recepção.",
    diz=lambda a, b: f"Fui visitar uns amigos de Paris hospedados no Langham, o hotel de Portland Place. Fiquei até as {b}."),
  "cocheiro": dict(nome="Ponto de cabriolés", k=["ponto", "cabriol", "cocheiro"], end="Ponto de cabriolés de Sloane Square · livro do capataz", x=250, y=380,
    texto="Uma fila de cabriolés sob a garoa e um abrigo de madeira onde o capataz anota as corridas contratadas por hora.",
    func=("Capataz", "Mr. Ned Barrow", "capataz do ponto de Sloane Square", ["bone", "barba", "lenco"]),
-   obj="O livro de corridas", reg=lambda n, a, b: f"Ontem. Corrida por hora, cabriolé 31, contratada em nome de {n}, ao Hospital St. George, sem descer do carro senão lá: {n}: presente das {a} às {b}, ida e volta.",
+   obj="O livro de corridas", reg=lambda n, a, b: f"Ontem. Corrida por hora, cabriolé 31, contratada em nome de {n}, ao Hospital St. George e de volta. O cocheiro esperou à porta do hospital e trouxe o mesmo passageiro. Anexo, o bilhete do porteiro do hospital, com entrada e saída: {n}: presente das {a} às {b}, entre o cabriolé e a enfermaria.",
    diz=lambda a, b: f"Contratei um cabriolé por hora no ponto de Sloane Square e fui ao Hospital St. George ver um doente. Voltei pelas {b}."),
  "telegrafo": dict(nome="Telégrafo de Charing Cross", k=["telégrafo", "telegrafo", "charing"], end="Posto central de telégrafo · Charing Cross", x=500, y=395,
    texto="Um salão de balcões numerados e o tique-taque dos aparelhos. O chefe de turno guarda o livro de serviço noturno.",
    func=("Chefe", "Mr. Silas Moon", "chefe do turno da noite", ["coco", "bigode"]),
-   obj="O livro de serviço noturno", reg=lambda n, a, b: f"Ontem. Telegrama urgente para Bombaim; o remetente aguardou a resposta no balcão 3: {n}: presente das {a} às {b}.",
+   obj="O livro de serviço noturno", reg=lambda n, a, b: f"Ontem. Telegrama urgente para Bombaim; o remetente aguardou a resposta no balcão 3, à vista do chefe de turno: {n}: presente das {a} às {b}, sem deixar o salão.",
    diz=lambda a, b: f"Passei a noite no telégrafo de Charing Cross, esperando resposta de Bombaim. Saí às {b}."),
 }
 
@@ -89,11 +89,13 @@ def gerar(seed):
     pessoas[hostid] = dict(nome=host, cargo="o dono da casa", sil={"a": ["cartola", "bigode", "gravata"]},
         abre=f"Em quarenta anos, nunca entrou ladrão nesta casa. E logo {obj}!",
         falas={"noite": f"Jantamos às sete e meia; os convidados saíram às oito em ponto. Eu fui deitar cedo, com a enxaqueca.",
-               "jantar": f"Fui eu mesmo buscar {obj} no Banco Coutts, às quatro, sozinho, e só falei dela na sobremesa, para fazer surpresa. Antes, ninguém sabia que ela sairia do cofre do banco.",
+               "jantar": f"Fui eu mesmo buscar {obj} no Banco Coutts, às quatro, sozinho, e só falei dela na sobremesa, para fazer surpresa. Não escrevi a ninguém nem contei aos criados; a única anotação é a da agenda, que anda no meu colete.",
+               "agenda": "A agenda não sai do meu colete. Pode ler.",
                tema: f"{obj_desc}. Mostrei na sobremesa e depois mandei pô-la na vitrine da biblioteca."})
     pessoas["Mordomo"] = dict(nome="Mr. Gideon Platt", cargo="mordomo, há vinte anos na casa", sil={"a": ["gravata", "oculos"]},
         abre="Está tudo no livro da casa, senhor. Anoto cada ronda desde 1868.",
         falas={"noite": f"Fiz a ronda das {hm(ini)} e a das {hm(fim)}, como manda o livro. A porta do jardim fica aberta até as onze, por ordem do patrão, para o ar da estufa.",
+               "agenda": "O patrão leva a agenda no bolso do colete, dia e noite. Nunca a vi largada pela casa.",
                "jantar": "Servi à mesa. Eram quatro, contando o patrão: os nomes estão no cartão de lugares, que ficou na sala de jantar."})
     pessoas["Cook"] = dict(nome="Mrs. Nora Begg", cargo="cozinheira", sil={"a": ["touca", "avental"]},
         abre="Não saí da cozinha a noite inteira, senhor, com a louça do jantar.",
@@ -102,17 +104,21 @@ def gerar(seed):
     def lugar_reg(sid, tipo, confirma):
         rg = REGISTROS[tipo]
         nome = dict(sus_by[sid])["nome"]
+        viagem = R.choice([15, 20, 25])
+        # 23/11: o DeepSeek pegou um convidado registrado às 20:05 longe da casa, com o jantar terminando às 20:00
+        # e 25 min de viagem. A chegada ao registro não pode vir antes de 20:00 + viagem.
+        cedo = 20 * 60 + viagem
         if confirma:
-            a = ini - R.choice([10, 15, 20, 25]); b = fim + R.choice([25, 40, 55, 70])
+            a = max(cedo, ini - R.choice([0, 5, 10])); b = fim + R.choice([25, 40, 55, 70])
             dito = rg["diz"](hm(a), hm(b))
         else:
-            a = ini - R.choice([5, 10, 15]); b = ini + R.choice([15, 20, 25, 30])
+            a = max(cedo, ini - R.choice([0, 5, 10])); b = ini + R.choice([15, 20, 25, 30])
             dito = rg["diz"](hm(a), hm(fim + R.choice([45, 60, 75])))
         fid = rg["func"][0] + tipo
         pessoas[fid] = dict(nome=rg["func"][1], cargo=rg["func"][2], sil={"a": rg["func"][3]},
             abre="Tudo o que passa por aqui fica no livro, senhor.",
             falas={"noite": "Ontem à noite? Está no livro. Eu só anoto; não confio na memória."})
-        lugares.append(dict(id=tipo, nome=rg["nome"], x=rg["x"], y=rg["y"], k=rg["k"], end=rg["end"], pessoa=fid, texto=rg["texto"],
+        lugares.append(dict(id=tipo, nome=rg["nome"], x=rg["x"], y=rg["y"], k=rg["k"], end=rg["end"], pessoa=fid, texto=rg["texto"] + f" Na porta, a tabela dos cabriolés: daqui a {endereco.split(',')[0]}, {viagem} minutos.",
                             objetos=[[rg["obj"], rg["reg"](nome, hm(a), hm(b))]]))
         regobjs[sid] = (tipo, hm(a), hm(b))
         return dito
@@ -121,8 +127,11 @@ def gerar(seed):
     N = lambda sid: dict(sus_by[sid])["nome"]
     for sid, papel in zip(ids, ["culpado", "A", "B", "C", "E"]):
         d = dict(sus_by[sid]); jantou = papel in ("culpado", "A", "B")
+        # 23/11: o DeepSeek leu "sozinho" dito por mulher como pista escondida. Concordância vira isca falsa.
+        fem = d["nome"].startswith(("Miss", "Mrs"))
+        o_a = "a" if fem else "o"
         if papel == "C":
-            noite = R.choice(["Fiquei em casa, em Flood Street, lendo. Sozinho; a criada tem folga às segundas.",
+            noite = R.choice([f"Fiquei em casa, em Flood Street, lendo. Sozinh{o_a}; a criada tem folga às segundas.",
                               "Fiquei nos meus aposentos em Jermyn Street. Ninguém me viu, se é o que quer saber."])
             alibi = "nenhum"
         else:
@@ -130,7 +139,7 @@ def gerar(seed):
             noite = lugar_reg(sid, tipo, papel != "culpado")
             alibi = "derruba" if papel == "culpado" else "confirma"
         jf = (f"Jantei com {host}, sim; saí às oito, com os outros. Na sobremesa ele nos mostrou {obj}." if jantou
-              else R.choice(["Não fui convidado ontem. Só soube do jantar hoje, pelo inspetor.", "Ontem não jantei aqui. Estava indisposto, e mandei um bilhete pela manhã."]))
+              else R.choice([f"Não fui convidad{o_a} ontem. Só soube do jantar hoje, pelo inspetor.", f"Ontem não jantei aqui. Estava indispost{o_a}, e mandei um bilhete pela manhã."]))
         tf = (f"Vi na sobremesa, como todos à mesa. Uma peça linda." if jantou else f"Nem sabia que {obj} estava fora do banco. Ele nunca a tira de lá.")
         cargo = d["cargo"]
         pessoas[sid] = dict(nome=d["nome"], cargo=cargo, sil={"a": d["sil"]},
@@ -152,13 +161,13 @@ def gerar(seed):
      "biblioteca": dict(nome="Biblioteca", x=440, y=110, w=200, h=170, pessoa=hostid, texto="Estantes até o teto, uma lareira apagada e, entre as janelas, uma vitrine de vidro com porta de correr, sem fechadura.",
         objetos=[["A vitrine", f"A porta de correr está fechada. Na almofada de veludo, a marca de onde estava {obj}. Nenhum vidro quebrado."],
                  ["O livro da casa", f"Na letra do mordomo, ontem: \"{hm(ini)}: ronda; {obj} na vitrine. {hm(fim)}: ronda; a vitrine vazia, dei o alarme.\""],
-                 ["A agenda do anfitrião", f"Ontem: \"Coutts, às 4, buscar {obj.split(' ',1)[1]}. Não dizer a ninguém antes da sobremesa.\""]]),
+                 ["A agenda do anfitrião", f"Ele a tira do bolso do colete para você ler. Ontem: \"Coutts, às 4, buscar {obj.split(' ',1)[1]}. Não dizer a ninguém antes da sobremesa.\" É a única anotação sobre a joia."]]),
      "escritorio": dict(nome="Escritório", x=650, y=110, w=190, h=170, texto="Uma escrivaninha arrumada, pilhas de cartas e um tinteiro seco.", objetos=[]),
      "jantar": dict(nome="Sala de jantar", x=20, y=290, w=200, h=170, pessoa="Cook", texto="A mesa ainda está posta para quatro, com as migalhas do pudim.",
         objetos=[["O cartão de lugares", f"Na letra do anfitrião: \"Segunda-feira. Cabeceira: eu. À direita: {diners[0]}. À esquerda: {diners[1]}. Em frente: {diners[2]}.\""]]),
      "fumar": dict(nome="Salão de fumar", x=230, y=290, w=200, h=170, texto="Poltronas de couro e cheiro de tabaco velho.", objetos=[]),
      "jardim": dict(nome="Jardim de inverno", x=440, y=290, w=200, h=170, texto="Samambaias, palmeiras e uma porta de vidro para o jardim, por onde se chega à praça.", objetos=[]),
-     "hospedes": dict(nome="Quarto de hóspedes", x=650, y=290, w=190, h=170, texto="Uma cama feita, uma bacia e um jarro.", objetos=[]),
+     "hospedes": dict(nome="Sala de bilhar", x=650, y=290, w=190, h=170, texto="Uma mesa de bilhar coberta com um pano verde e os tacos na parede.", objetos=[]),
     }
     for sala, sid in onde.items(): COM[sala]["pessoa"] = sid
     for isca in iscas:
@@ -208,11 +217,11 @@ def gerar(seed):
             elimina[s] = dict(m=f"{jt} o registro marca presença longe da casa das {a} às {b}, a janela inteira das {hm(ini)} às {hm(fim)}. O registro é de um funcionário que não tem nada com o caso.", f=f"{fonte_reg(s)}" + (" · Sala de jantar: o cartão de lugares" if not m["jantou"] else ""))
         else:
             elimina[s] = dict(m=f"Não tem álibi: diz que passou a noite em casa, sem testemunha. Mas não estava no cartão de lugares, e o anfitrião só falou {de(obj)} na sobremesa. Não tinha como saber que ela estava fora do banco.", f="Sala de jantar: o cartão de lugares · Biblioteca: a agenda do anfitrião · " + host)
-    ROT = {"jantar": "O jantar", tema: obj[0].upper()+obj[1:], "vidro": "A vidraça", "penhor": "A cautela"}
+    ROT = {"agenda": "A agenda", "jantar": "O jantar", tema: obj[0].upper()+obj[1:], "vidro": "A vidraça", "penhor": "A cautela"}
     caso = dict(titulo="A vitrine da biblioteca", sub=f"{endereco.split(',')[0]}, terça-feira, 20 de novembro de 1888", nivel="Terceiro caso",
         resumo="Uma joia de família some de uma vitrine entre duas rondas do mordomo.", jornal=jornal,
         intro=f"O inspetor Thorne mandou reunir em {endereco} todos os que estiveram perto da joia. Percorra a casa e ouça cada um. Para conferir o que disserem, procure os endereços no diretório. Na Scotland Yard, o arquivista busca os registros que você pedir.",
-        inspetor={"lugares": 4, "pesquisas": 0}, pessoas=pessoas, assuntosBase=["noite", "jantar", tema], rotulos=ROT,
+        inspetor={"lugares": 4, "pesquisas": 0}, pessoas=pessoas, assuntosBase=["noite", "jantar", "agenda", tema], rotulos=ROT,
         comodos=comodos, lugares=lugares, arquivo=arquivo, suspeitos=sorted(ids), culpado=culpado,
         exigencias=E_exig, elimina=elimina, _modelo=modelo, _seed=seed)
     return caso

@@ -56,7 +56,8 @@
     "abre": "Em quarenta anos, nunca entrou ladrão nesta casa. E logo a caixa de rapé com brasão!",
     "falas": {
      "noite": "Jantamos às sete e meia; os convidados saíram às oito em ponto. Eu fui deitar cedo, com a enxaqueca.",
-     "jantar": "Fui eu mesmo buscar a caixa de rapé com brasão no Banco Coutts, às quatro, sozinho, e só falei dela na sobremesa, para fazer surpresa. Antes, ninguém sabia que ela sairia do cofre do banco.",
+     "jantar": "Fui eu mesmo buscar a caixa de rapé com brasão no Banco Coutts, às quatro, sozinho, e só falei dela na sobremesa, para fazer surpresa. Não escrevi a ninguém nem contei aos criados; a única anotação é a da agenda, que anda no meu colete.",
+     "agenda": "A agenda não sai do meu colete. Pode ler.",
      "rape": "Uma caixa de rapé de prata dourada com o brasão de um duque. Mostrei na sobremesa e depois mandei pô-la na vitrine da biblioteca."
     }
    },
@@ -72,6 +73,7 @@
     "abre": "Está tudo no livro da casa, senhor. Anoto cada ronda desde 1868.",
     "falas": {
      "noite": "Fiz a ronda das 20:30 e a das 22:15, como manda o livro. A porta do jardim fica aberta até as onze, por ordem do patrão, para o ar da estufa.",
+     "agenda": "O patrão leva a agenda no bolso do colete, dia e noite. Nunca a vi largada pela casa.",
      "jantar": "Servi à mesa. Eram quatro, contando o patrão: os nomes estão no cartão de lugares, que ficou na sala de jantar.",
      "vidro": "O vidro? A criada quebrou com a escada às sete e dez, antes do jantar. Está no livro da casa, e o vidraceiro vem amanhã."
     }
@@ -117,7 +119,7 @@
     },
     "abre": "O inspetor mandou chamar todos nós. Espero que seja rápido.",
     "falas": {
-     "noite": "Passei a noite no telégrafo de Charing Cross, esperando resposta de Bombaim. Saí às 23:00.",
+     "noite": "Passei a noite no telégrafo de Charing Cross, esperando resposta de Bombaim. Saí às 23:30.",
      "jantar": "Jantei com Mr. Ambrose Pell, sim; saí às oito, com os outros. Na sobremesa ele nos mostrou a caixa de rapé com brasão.",
      "rape": "Vi na sobremesa, como todos à mesa. Uma peça linda."
     }
@@ -227,7 +229,7 @@
     "abre": "Isto é um insulto, mas vou responder.",
     "falas": {
      "noite": "Fui do jantar para o Athenaeum, o clube, em Pall Mall. Fiquei lá jogando whist até as 23:25.",
-     "jantar": "Ontem não jantei aqui. Estava indisposto, e mandei um bilhete pela manhã.",
+     "jantar": "Ontem não jantei aqui. Estava indisposta, e mandei um bilhete pela manhã.",
      "rape": "Nem sabia que a caixa de rapé com brasão estava fora do banco. Ele nunca a tira de lá."
     }
    }
@@ -235,9 +237,11 @@
   "assuntosBase": [
    "noite",
    "jantar",
+   "agenda",
    "rape"
   ],
   "rotulos": {
+   "agenda": "A agenda",
    "jantar": "O jantar",
    "rape": "A caixa de rapé com brasão",
    "vidro": "A vidraça",
@@ -316,7 +320,7 @@
      ],
      [
       "A agenda do anfitrião",
-      "Ontem: \"Coutts, às 4, buscar caixa de rapé com brasão. Não dizer a ninguém antes da sobremesa.\""
+      "Ele a tira do bolso do colete para você ler. Ontem: \"Coutts, às 4, buscar caixa de rapé com brasão. Não dizer a ninguém antes da sobremesa.\" É a única anotação sobre a joia."
      ]
     ]
    },
@@ -396,12 +400,12 @@
    },
    {
     "id": "hospedes",
-    "nome": "Quarto de hóspedes",
+    "nome": "Sala de bilhar",
     "x": 650,
     "y": 290,
     "w": 190,
     "h": 170,
-    "texto": "Uma cama feita, uma bacia e um jarro.",
+    "texto": "Uma mesa de bilhar coberta com um pano verde e os tacos na parede.",
     "objetos": [
      [
       "A janela",
@@ -457,11 +461,11 @@
     ],
     "end": "Posto central de telégrafo · Charing Cross",
     "pessoa": "Chefetelegrafo",
-    "texto": "Um salão de balcões numerados e o tique-taque dos aparelhos. O chefe de turno guarda o livro de serviço noturno.",
+    "texto": "Um salão de balcões numerados e o tique-taque dos aparelhos. O chefe de turno guarda o livro de serviço noturno. Na porta, a tabela dos cabriolés: daqui a Portman Square, 20 minutos.",
     "objetos": [
      [
       "O livro de serviço noturno",
-      "Ontem. Telegrama urgente para Bombaim; o remetente aguardou a resposta no balcão 3: Miss Edith Marsh: presente das 20:20 às 20:50."
+      "Ontem. Telegrama urgente para Bombaim; o remetente aguardou a resposta no balcão 3, à vista do chefe de turno: Miss Edith Marsh: presente das 20:30 às 20:45, sem deixar o salão."
      ]
     ]
    },
@@ -477,11 +481,11 @@
     ],
     "end": "Ponto de cabriolés de Sloane Square · livro do capataz",
     "pessoa": "Capatazcocheiro",
-    "texto": "Uma fila de cabriolés sob a garoa e um abrigo de madeira onde o capataz anota as corridas contratadas por hora.",
+    "texto": "Uma fila de cabriolés sob a garoa e um abrigo de madeira onde o capataz anota as corridas contratadas por hora. Na porta, a tabela dos cabriolés: daqui a Portman Square, 25 minutos.",
     "objetos": [
      [
       "O livro de corridas",
-      "Ontem. Corrida por hora, cabriolé 31, contratada em nome de Captain Rupert Sloane, ao Hospital St. George, sem descer do carro senão lá: Captain Rupert Sloane: presente das 20:05 às 23:25, ida e volta."
+      "Ontem. Corrida por hora, cabriolé 31, contratada em nome de Captain Rupert Sloane, ao Hospital St. George e de volta. O cocheiro esperou à porta do hospital e trouxe o mesmo passageiro. Anexo, o bilhete do porteiro do hospital, com entrada e saída: Captain Rupert Sloane: presente das 20:25 às 23:25, entre o cabriolé e a enfermaria."
      ]
     ]
    },
@@ -496,11 +500,11 @@
     ],
     "end": "Langham Hotel · Portland Place, 1c",
     "pessoa": "Recephotel",
-    "texto": "Um saguão de espelhos, palmeiras em vasos e carregadores de libré. O recepcionista mantém o livro de visitantes.",
+    "texto": "Um saguão de espelhos, palmeiras em vasos e carregadores de libré. O recepcionista mantém o livro de visitantes. Na porta, a tabela dos cabriolés: daqui a Portman Square, 25 minutos.",
     "objetos": [
      [
       "O livro de visitantes",
-      "Ontem à noite. Visitante para o apartamento 14 (Mr. e Mrs. Delacroix, de Paris): Mr. Felix Crowe: presente das 20:20 às 22:40, assinado na entrada e na saída."
+      "Ontem à noite. Visitante para o apartamento 14 (Mr. e Mrs. Delacroix, de Paris): Mr. Felix Crowe: presente das 20:30 às 22:40, assinado na entrada e na saída. O hotel tem uma só porta para a rua, a da recepção."
      ]
     ]
    },
@@ -515,11 +519,11 @@
     ],
     "end": "Athenaeum Club · Pall Mall, 107",
     "pessoa": "Porterclube",
-    "texto": "Um saguão de colunas e silêncio de biblioteca. O porteiro guarda o livro de entradas sobre o balcão.",
+    "texto": "Um saguão de colunas e silêncio de biblioteca. O porteiro guarda o livro de entradas sobre o balcão. Na porta, a tabela dos cabriolés: daqui a Portman Square, 25 minutos.",
     "objetos": [
      [
       "O livro do porteiro",
-      "Na noite de ontem, à mão do porteiro: Mrs. Agatha Lowe: presente das 20:20 às 23:25. Sem outra saída anotada."
+      "Na noite de ontem, à mão do porteiro: Mrs. Agatha Lowe: presente das 20:30 às 23:25. Sem outra saída anotada."
      ]
     ]
    }
@@ -591,15 +595,15 @@
   ],
   "elimina": {
    "Edith": {
-    "m": "Estava no cartão de lugares e viu a caixa de rapé com brasão na sobremesa. Disse que ficou fora a noite toda, mas o registro marca a presença só das 20:20 às 20:50: saiu no meio da janela, e o resto dela fica sem ninguém que o confirme.",
+    "m": "Estava no cartão de lugares e viu a caixa de rapé com brasão na sobremesa. Disse que ficou fora a noite toda, mas o registro marca a presença só das 20:30 às 20:45: saiu no meio da janela, e o resto dela fica sem ninguém que o confirme.",
     "f": "Telégrafo de Charing Cross: o livro de serviço noturno · Sala de jantar: o cartão de lugares · Biblioteca: o livro da casa · Miss Edith Marsh"
    },
    "Rupert": {
-    "m": "Jantou e viu a peça, mas o registro marca presença longe da casa das 20:05 às 23:25, a janela inteira das 20:30 às 22:15. O registro é de um funcionário que não tem nada com o caso.",
+    "m": "Jantou e viu a peça, mas o registro marca presença longe da casa das 20:25 às 23:25, a janela inteira das 20:30 às 22:15. O registro é de um funcionário que não tem nada com o caso.",
     "f": "Ponto de cabriolés: o livro de corridas"
    },
    "Felix": {
-    "m": "Jantou e viu a peça, mas o registro marca presença longe da casa das 20:20 às 22:40, a janela inteira das 20:30 às 22:15. O registro é de um funcionário que não tem nada com o caso.",
+    "m": "Jantou e viu a peça, mas o registro marca presença longe da casa das 20:30 às 22:40, a janela inteira das 20:30 às 22:15. O registro é de um funcionário que não tem nada com o caso.",
     "f": "Langham Hotel: o livro de visitantes"
    },
    "Basil": {
@@ -607,7 +611,7 @@
     "f": "Sala de jantar: o cartão de lugares · Biblioteca: a agenda do anfitrião · Mr. Ambrose Pell"
    },
    "Agatha": {
-    "m": "Nem estava no jantar, e além disso o registro marca presença longe da casa das 20:20 às 23:25, a janela inteira das 20:30 às 22:15. O registro é de um funcionário que não tem nada com o caso.",
+    "m": "Nem estava no jantar, e além disso o registro marca presença longe da casa das 20:30 às 23:25, a janela inteira das 20:30 às 22:15. O registro é de um funcionário que não tem nada com o caso.",
     "f": "Clube Athenaeum: o livro do porteiro · Sala de jantar: o cartão de lugares"
    }
   },
@@ -623,8 +627,8 @@
      "alibi": "derruba",
      "registro": [
       "telegrafo",
-      "20:20",
-      "20:50"
+      "20:30",
+      "20:45"
      ]
     },
     "Rupert": {
@@ -632,7 +636,7 @@
      "alibi": "confirma",
      "registro": [
       "cocheiro",
-      "20:05",
+      "20:25",
       "23:25"
      ]
     },
@@ -641,7 +645,7 @@
      "alibi": "confirma",
      "registro": [
       "hotel",
-      "20:20",
+      "20:30",
       "22:40"
      ]
     },
@@ -655,7 +659,7 @@
      "alibi": "confirma",
      "registro": [
       "clube",
-      "20:20",
+      "20:30",
       "23:25"
      ]
     }
@@ -720,7 +724,8 @@
     "abre": "Em quarenta anos, nunca entrou ladrão nesta casa. E logo o broche de safiras!",
     "falas": {
      "noite": "Jantamos às sete e meia; os convidados saíram às oito em ponto. Eu fui deitar cedo, com a enxaqueca.",
-     "jantar": "Fui eu mesmo buscar o broche de safiras no Banco Coutts, às quatro, sozinho, e só falei dela na sobremesa, para fazer surpresa. Antes, ninguém sabia que ela sairia do cofre do banco.",
+     "jantar": "Fui eu mesmo buscar o broche de safiras no Banco Coutts, às quatro, sozinho, e só falei dela na sobremesa, para fazer surpresa. Não escrevi a ninguém nem contei aos criados; a única anotação é a da agenda, que anda no meu colete.",
+     "agenda": "A agenda não sai do meu colete. Pode ler.",
      "broche": "Um broche de safiras do Ceilão, herança de família. Mostrei na sobremesa e depois mandei pô-la na vitrine da biblioteca."
     }
    },
@@ -736,7 +741,9 @@
     "abre": "Está tudo no livro da casa, senhor. Anoto cada ronda desde 1868.",
     "falas": {
      "noite": "Fiz a ronda das 20:30 e a das 22:15, como manda o livro. A porta do jardim fica aberta até as onze, por ordem do patrão, para o ar da estufa.",
-     "jantar": "Servi à mesa. Eram quatro, contando o patrão: os nomes estão no cartão de lugares, que ficou na sala de jantar."
+     "agenda": "O patrão leva a agenda no bolso do colete, dia e noite. Nunca a vi largada pela casa.",
+     "jantar": "Servi à mesa. Eram quatro, contando o patrão: os nomes estão no cartão de lugares, que ficou na sala de jantar.",
+     "vidro": "O vidro? A criada quebrou com a escada às sete e dez, antes do jantar. Está no livro da casa, e o vidraceiro vem amanhã."
     }
    },
    "Cook": {
@@ -778,7 +785,7 @@
       "gola"
      ]
     },
-    "abre": "Isto é um insulto, mas vou responder.",
+    "abre": "O inspetor mandou chamar todos nós. Espero que seja rápido.",
     "falas": {
      "noite": "Fui visitar uns amigos de Paris hospedados no Langham, o hotel de Portland Place. Fiquei até as 23:30.",
      "jantar": "Jantei com Mr. Lionel Fairfax, sim; saí às oito, com os outros. Na sobremesa ele nos mostrou o broche de safiras.",
@@ -810,7 +817,7 @@
     },
     "abre": "Já disse tudo ao inspetor, mas repito, se for preciso.",
     "falas": {
-     "noite": "Fui do jantar para o Athenaeum, o clube, em Pall Mall. Fiquei lá jogando whist até as 22:40.",
+     "noite": "Fui do jantar para o Athenaeum, o clube, em Pall Mall. Fiquei lá jogando whist até as 23:10.",
      "jantar": "Jantei com Mr. Lionel Fairfax, sim; saí às oito, com os outros. Na sobremesa ele nos mostrou o broche de safiras.",
      "broche": "Vi na sobremesa, como todos à mesa. Uma peça linda."
     }
@@ -840,9 +847,9 @@
       "barba"
      ]
     },
-    "abre": "Que coisa terrível. Pergunte o que quiser.",
+    "abre": "O inspetor mandou chamar todos nós. Espero que seja rápido.",
     "falas": {
-     "noite": "Contratei um cabriolé por hora no ponto de Sloane Square e fui ao Hospital St. George ver um doente. Voltei pelas 23:25.",
+     "noite": "Contratei um cabriolé por hora no ponto de Sloane Square e fui ao Hospital St. George ver um doente. Voltei pelas 22:55.",
      "jantar": "Jantei com Mr. Lionel Fairfax, sim; saí às oito, com os outros. Na sobremesa ele nos mostrou o broche de safiras.",
      "broche": "Vi na sobremesa, como todos à mesa. Uma peça linda."
     }
@@ -857,12 +864,11 @@
       "gravata"
      ]
     },
-    "abre": "O inspetor mandou chamar todos nós. Espero que seja rápido.",
+    "abre": "Já disse tudo ao inspetor, mas repito, se for preciso.",
     "falas": {
      "noite": "Fiquei em casa, em Flood Street, lendo. Sozinho; a criada tem folga às segundas.",
-     "jantar": "Não fui convidado ontem. Só soube do jantar hoje, pelo inspetor.",
-     "broche": "Nem sabia que o broche de safiras estava fora do banco. Ele nunca a tira de lá.",
-     "penhor": "A cautela? É do meu relógio de prata. Coisa antiga, e não é da conta de ninguém."
+     "jantar": "Ontem não jantei aqui. Estava indisposto, e mandei um bilhete pela manhã.",
+     "broche": "Nem sabia que o broche de safiras estava fora do banco. Ele nunca a tira de lá."
     }
    },
    "Caixateatro": {
@@ -890,8 +896,8 @@
     },
     "abre": "Que coisa terrível. Pergunte o que quiser.",
     "falas": {
-     "noite": "Fui ao Lyceum, o teatro, ver o Fausto. Tinha camarote. Saí quando acabou, perto das 23:10.",
-     "jantar": "Ontem não jantei aqui. Estava indisposto, e mandei um bilhete pela manhã.",
+     "noite": "Fui ao Lyceum, o teatro, ver o Fausto. Tinha camarote. Saí quando acabou, perto das 23:25.",
+     "jantar": "Ontem não jantei aqui. Estava indisposta, e mandei um bilhete pela manhã.",
      "broche": "Nem sabia que o broche de safiras estava fora do banco. Ele nunca a tira de lá."
     }
    }
@@ -899,9 +905,11 @@
   "assuntosBase": [
    "noite",
    "jantar",
+   "agenda",
    "broche"
   ],
   "rotulos": {
+   "agenda": "A agenda",
    "jantar": "O jantar",
    "broche": "O broche de safiras",
    "vidro": "A vidraça",
@@ -922,8 +930,8 @@
       "Destrancado. Dá para o jardim, que contorna a casa até a porta do jardim de inverno."
      ],
      [
-      "Um vaso chinês",
-      "Azul e branco, com uma rachadura antiga, colada com cuidado."
+      "Um globo terrestre",
+      "Um globo de 1860. A Índia está gasta de tanto dedo."
      ]
     ],
     "pessoa": null
@@ -939,9 +947,8 @@
     "texto": "Piso xadrez, um cabideiro e a escada de mogno.",
     "objetos": [
      [
-      "Uma cautela no cabideiro",
-      "Uma cautela de penhor no bolso de um sobretudo: \"Attenborough, penhorista, Fleet Street, 193\". O sobretudo é de Mr. Basil Thorpe.",
-      "penhor"
+      "A janela",
+      "Dá para a praça, embaçada da garoa."
      ]
     ]
    },
@@ -981,7 +988,7 @@
      ],
      [
       "A agenda do anfitrião",
-      "Ontem: \"Coutts, às 4, buscar broche de safiras. Não dizer a ninguém antes da sobremesa.\""
+      "Ele a tira do bolso do colete para você ler. Ontem: \"Coutts, às 4, buscar broche de safiras. Não dizer a ninguém antes da sobremesa.\" É a única anotação sobre a joia."
      ]
     ]
    },
@@ -995,8 +1002,8 @@
     "texto": "Uma escrivaninha arrumada, pilhas de cartas e um tinteiro seco.",
     "objetos": [
      [
-      "A janela",
-      "Dá para a praça, embaçada da garoa."
+      "Um gato cinzento",
+      "Dorme numa almofada e não se digna a abrir os olhos."
      ]
     ],
     "pessoa": "Clara"
@@ -1013,7 +1020,7 @@
     "objetos": [
      [
       "O cartão de lugares",
-      "Na letra do anfitrião: \"Segunda-feira. Cabeceira: eu. À direita: Miss Clara Wynn. À esquerda: Dr. Owen Hale. Em frente: Captain Rupert Sloane.\""
+      "Na letra do anfitrião: \"Segunda-feira. Cabeceira: eu. À direita: Dr. Owen Hale. À esquerda: Miss Clara Wynn. Em frente: Captain Rupert Sloane.\""
      ]
     ]
    },
@@ -1030,13 +1037,9 @@
       "O tapete",
       "Pegadas de lama seca, de botina grande, do jardim até a lareira.",
       "lama"
-     ],
-     [
-      "Um corvo empalhado",
-      "Sobre a estante, um corvo com plaqueta de latão: presente de um cliente de Baltimore, 1849."
      ]
     ],
-    "pessoa": "Basil"
+    "pessoa": "Edith"
    },
    {
     "id": "jardim",
@@ -1048,27 +1051,32 @@
     "texto": "Samambaias, palmeiras e uma porta de vidro para o jardim, por onde se chega à praça.",
     "objetos": [
      [
+      "A vidraça",
+      "Um vidro quebrado na porta do jardim de inverno. Os cacos estão do lado de dentro.",
+      "vidro"
+     ],
+     [
       "O piano",
       "Fechado. Sobre ele, a partitura de uma valsa de Strauss."
      ]
     ],
-    "pessoa": "Edith"
+    "pessoa": "Hale"
    },
    {
     "id": "hospedes",
-    "nome": "Quarto de hóspedes",
+    "nome": "Sala de bilhar",
     "x": 650,
     "y": 290,
     "w": 190,
     "h": 170,
-    "texto": "Uma cama feita, uma bacia e um jarro.",
+    "texto": "Uma mesa de bilhar coberta com um pano verde e os tacos na parede.",
     "objetos": [
      [
-      "Um globo terrestre",
-      "Um globo de 1860. A Índia está gasta de tanto dedo."
+      "Um vaso chinês",
+      "Azul e branco, com uma rachadura antiga, colada com cuidado."
      ]
     ],
-    "pessoa": "Hale"
+    "pessoa": "Basil"
    }
   ],
   "lugares": [
@@ -1116,11 +1124,11 @@
     ],
     "end": "Langham Hotel · Portland Place, 1c",
     "pessoa": "Recephotel",
-    "texto": "Um saguão de espelhos, palmeiras em vasos e carregadores de libré. O recepcionista mantém o livro de visitantes.",
+    "texto": "Um saguão de espelhos, palmeiras em vasos e carregadores de libré. O recepcionista mantém o livro de visitantes. Na porta, a tabela dos cabriolés: daqui a Eaton Place, 25 minutos.",
     "objetos": [
      [
       "O livro de visitantes",
-      "Ontem à noite. Visitante para o apartamento 14 (Mr. e Mrs. Delacroix, de Paris): Miss Clara Wynn: presente das 20:15 às 20:50, assinado na entrada e na saída."
+      "Ontem à noite. Visitante para o apartamento 14 (Mr. e Mrs. Delacroix, de Paris): Miss Clara Wynn: presente das 20:30 às 21:00, assinado na entrada e na saída. O hotel tem uma só porta para a rua, a da recepção."
      ]
     ]
    },
@@ -1135,11 +1143,11 @@
     ],
     "end": "Athenaeum Club · Pall Mall, 107",
     "pessoa": "Porterclube",
-    "texto": "Um saguão de colunas e silêncio de biblioteca. O porteiro guarda o livro de entradas sobre o balcão.",
+    "texto": "Um saguão de colunas e silêncio de biblioteca. O porteiro guarda o livro de entradas sobre o balcão. Na porta, a tabela dos cabriolés: daqui a Eaton Place, 25 minutos.",
     "objetos": [
      [
       "O livro do porteiro",
-      "Na noite de ontem, à mão do porteiro: Captain Rupert Sloane: presente das 20:20 às 22:40. Sem outra saída anotada."
+      "Na noite de ontem, à mão do porteiro: Captain Rupert Sloane: presente das 20:30 às 23:10. Sem outra saída anotada."
      ]
     ]
    },
@@ -1155,11 +1163,11 @@
     ],
     "end": "Ponto de cabriolés de Sloane Square · livro do capataz",
     "pessoa": "Capatazcocheiro",
-    "texto": "Uma fila de cabriolés sob a garoa e um abrigo de madeira onde o capataz anota as corridas contratadas por hora.",
+    "texto": "Uma fila de cabriolés sob a garoa e um abrigo de madeira onde o capataz anota as corridas contratadas por hora. Na porta, a tabela dos cabriolés: daqui a Eaton Place, 20 minutos.",
     "objetos": [
      [
       "O livro de corridas",
-      "Ontem. Corrida por hora, cabriolé 31, contratada em nome de Dr. Owen Hale, ao Hospital St. George, sem descer do carro senão lá: Dr. Owen Hale: presente das 20:10 às 23:25, ida e volta."
+      "Ontem. Corrida por hora, cabriolé 31, contratada em nome de Dr. Owen Hale, ao Hospital St. George e de volta. O cocheiro esperou à porta do hospital e trouxe o mesmo passageiro. Anexo, o bilhete do porteiro do hospital, com entrada e saída: Dr. Owen Hale: presente das 20:30 às 22:55, entre o cabriolé e a enfermaria."
      ]
     ]
    },
@@ -1174,30 +1182,11 @@
     ],
     "end": "Lyceum Theatre · Wellington Street, Strand",
     "pessoa": "Caixateatro",
-    "texto": "O saguão vermelho e dourado ainda cheira a gás. Na bilheteria, o caixa folheia o livro de camarotes.",
+    "texto": "O saguão vermelho e dourado ainda cheira a gás. Na bilheteria, o caixa folheia o livro de camarotes. Na porta, a tabela dos cabriolés: daqui a Eaton Place, 20 minutos.",
     "objetos": [
      [
       "O livro de camarotes",
-      "Ontem, Fausto. Camarote 6, em nome de Miss Edith Marsh. O lanterninha marca à margem: Miss Edith Marsh: presente das 20:10 às 23:10, entrada e saída pela porta do camarote."
-     ]
-    ]
-   },
-   {
-    "id": "penhor",
-    "nome": "Attenborough",
-    "x": 600,
-    "y": 300,
-    "k": [
-     "attenborough",
-     "penhor"
-    ],
-    "end": "Attenborough, penhorista · Fleet Street, 193",
-    "pessoa": null,
-    "texto": "Um balcão alto, grades nas janelas e prateleiras de relógios e castiçais com etiqueta.",
-    "objetos": [
-     [
-      "O livro de penhores",
-      "Agosto passado: um relógio de prata, de bolso, em nome de Mr. Basil Thorpe. Desde então, nada novo nesse nome."
+      "Ontem, Fausto. Camarote 6, em nome de Miss Edith Marsh. O lanterninha marca à margem: Miss Edith Marsh: presente das 20:30 às 23:25. O porteiro da entrada do teatro anota quem sai durante a récita: nenhuma outra saída nesse nome."
      ]
     ]
    }
@@ -1269,15 +1258,15 @@
   ],
   "elimina": {
    "Clara": {
-    "m": "Estava no cartão de lugares e viu o broche de safiras na sobremesa. Disse que ficou fora a noite toda, mas o registro marca a presença só das 20:15 às 20:50: saiu no meio da janela, e o resto dela fica sem ninguém que o confirme.",
+    "m": "Estava no cartão de lugares e viu o broche de safiras na sobremesa. Disse que ficou fora a noite toda, mas o registro marca a presença só das 20:30 às 21:00: saiu no meio da janela, e o resto dela fica sem ninguém que o confirme.",
     "f": "Langham Hotel: o livro de visitantes · Sala de jantar: o cartão de lugares · Biblioteca: o livro da casa · Miss Clara Wynn"
    },
    "Rupert": {
-    "m": "Jantou e viu a peça, mas o registro marca presença longe da casa das 20:20 às 22:40, a janela inteira das 20:30 às 22:15. O registro é de um funcionário que não tem nada com o caso.",
+    "m": "Jantou e viu a peça, mas o registro marca presença longe da casa das 20:30 às 23:10, a janela inteira das 20:30 às 22:15. O registro é de um funcionário que não tem nada com o caso.",
     "f": "Clube Athenaeum: o livro do porteiro"
    },
    "Hale": {
-    "m": "Jantou e viu a peça, mas o registro marca presença longe da casa das 20:10 às 23:25, a janela inteira das 20:30 às 22:15. O registro é de um funcionário que não tem nada com o caso.",
+    "m": "Jantou e viu a peça, mas o registro marca presença longe da casa das 20:30 às 22:55, a janela inteira das 20:30 às 22:15. O registro é de um funcionário que não tem nada com o caso.",
     "f": "Ponto de cabriolés: o livro de corridas"
    },
    "Basil": {
@@ -1285,7 +1274,7 @@
     "f": "Sala de jantar: o cartão de lugares · Biblioteca: a agenda do anfitrião · Mr. Lionel Fairfax"
    },
    "Edith": {
-    "m": "Nem estava no jantar, e além disso o registro marca presença longe da casa das 20:10 às 23:10, a janela inteira das 20:30 às 22:15. O registro é de um funcionário que não tem nada com o caso.",
+    "m": "Nem estava no jantar, e além disso o registro marca presença longe da casa das 20:30 às 23:25, a janela inteira das 20:30 às 22:15. O registro é de um funcionário que não tem nada com o caso.",
     "f": "Teatro Lyceum: o livro de camarotes · Sala de jantar: o cartão de lugares"
    }
   },
@@ -1301,8 +1290,8 @@
      "alibi": "derruba",
      "registro": [
       "hotel",
-      "20:15",
-      "20:50"
+      "20:30",
+      "21:00"
      ]
     },
     "Rupert": {
@@ -1310,8 +1299,8 @@
      "alibi": "confirma",
      "registro": [
       "clube",
-      "20:20",
-      "22:40"
+      "20:30",
+      "23:10"
      ]
     },
     "Hale": {
@@ -1319,8 +1308,8 @@
      "alibi": "confirma",
      "registro": [
       "cocheiro",
-      "20:10",
-      "23:25"
+      "20:30",
+      "22:55"
      ]
     },
     "Basil": {
@@ -1333,12 +1322,11 @@
      "alibi": "confirma",
      "registro": [
       "teatro",
-      "20:10",
-      "23:10"
+      "20:30",
+      "23:25"
      ]
     }
-   },
-   "isca_penhor": "Basil"
+   }
   },
   "_seed": 22
  },
@@ -1399,7 +1387,8 @@
     "abre": "Em quarenta anos, nunca entrou ladrão nesta casa. E logo o camafeu florentino!",
     "falas": {
      "noite": "Jantamos às sete e meia; os convidados saíram às oito em ponto. Eu fui deitar cedo, com a enxaqueca.",
-     "jantar": "Fui eu mesmo buscar o camafeu florentino no Banco Coutts, às quatro, sozinho, e só falei dela na sobremesa, para fazer surpresa. Antes, ninguém sabia que ela sairia do cofre do banco.",
+     "jantar": "Fui eu mesmo buscar o camafeu florentino no Banco Coutts, às quatro, sozinho, e só falei dela na sobremesa, para fazer surpresa. Não escrevi a ninguém nem contei aos criados; a única anotação é a da agenda, que anda no meu colete.",
+     "agenda": "A agenda não sai do meu colete. Pode ler.",
      "camafeu": "Um camafeu florentino de sardônica, do século XVI. Mostrei na sobremesa e depois mandei pô-la na vitrine da biblioteca."
     }
    },
@@ -1415,6 +1404,7 @@
     "abre": "Está tudo no livro da casa, senhor. Anoto cada ronda desde 1868.",
     "falas": {
      "noite": "Fiz a ronda das 20:45 e a das 22:30, como manda o livro. A porta do jardim fica aberta até as onze, por ordem do patrão, para o ar da estufa.",
+     "agenda": "O patrão leva a agenda no bolso do colete, dia e noite. Nunca a vi largada pela casa.",
      "jantar": "Servi à mesa. Eram quatro, contando o patrão: os nomes estão no cartão de lugares, que ficou na sala de jantar.",
      "vidro": "O vidro? A criada quebrou com a escada às sete e dez, antes do jantar. Está no livro da casa, e o vidraceiro vem amanhã."
     }
@@ -1523,7 +1513,7 @@
     },
     "abre": "Já disse tudo ao inspetor, mas repito, se for preciso.",
     "falas": {
-     "noite": "Contratei um cabriolé por hora no ponto de Sloane Square e fui ao Hospital St. George ver um doente. Voltei pelas 23:25.",
+     "noite": "Contratei um cabriolé por hora no ponto de Sloane Square e fui ao Hospital St. George ver um doente. Voltei pelas 23:40.",
      "jantar": "Jantei com Mr. Lionel Fairfax, sim; saí às oito, com os outros. Na sobremesa ele nos mostrou o camafeu florentino.",
      "camafeu": "Vi na sobremesa, como todos à mesa. Uma peça linda."
     }
@@ -1539,8 +1529,8 @@
     },
     "abre": "O inspetor mandou chamar todos nós. Espero que seja rápido.",
     "falas": {
-     "noite": "Fiquei em casa, em Flood Street, lendo. Sozinho; a criada tem folga às segundas.",
-     "jantar": "Não fui convidado ontem. Só soube do jantar hoje, pelo inspetor.",
+     "noite": "Fiquei nos meus aposentos em Jermyn Street. Ninguém me viu, se é o que quer saber.",
+     "jantar": "Não fui convidada ontem. Só soube do jantar hoje, pelo inspetor.",
      "camafeu": "Nem sabia que o camafeu florentino estava fora do banco. Ele nunca a tira de lá."
     }
    },
@@ -1579,9 +1569,11 @@
   "assuntosBase": [
    "noite",
    "jantar",
+   "agenda",
    "camafeu"
   ],
   "rotulos": {
+   "agenda": "A agenda",
    "jantar": "O jantar",
    "camafeu": "O camafeu florentino",
    "vidro": "A vidraça",
@@ -1660,7 +1652,7 @@
      ],
      [
       "A agenda do anfitrião",
-      "Ontem: \"Coutts, às 4, buscar camafeu florentino. Não dizer a ninguém antes da sobremesa.\""
+      "Ele a tira do bolso do colete para você ler. Ontem: \"Coutts, às 4, buscar camafeu florentino. Não dizer a ninguém antes da sobremesa.\" É a única anotação sobre a joia."
      ]
     ]
    },
@@ -1740,12 +1732,12 @@
    },
    {
     "id": "hospedes",
-    "nome": "Quarto de hóspedes",
+    "nome": "Sala de bilhar",
     "x": 650,
     "y": 290,
     "w": 190,
     "h": 170,
-    "texto": "Uma cama feita, uma bacia e um jarro.",
+    "texto": "Uma mesa de bilhar coberta com um pano verde e os tacos na parede.",
     "objetos": [
      [
       "A janela",
@@ -1801,11 +1793,11 @@
     ],
     "end": "Posto central de telégrafo · Charing Cross",
     "pessoa": "Chefetelegrafo",
-    "texto": "Um salão de balcões numerados e o tique-taque dos aparelhos. O chefe de turno guarda o livro de serviço noturno.",
+    "texto": "Um salão de balcões numerados e o tique-taque dos aparelhos. O chefe de turno guarda o livro de serviço noturno. Na porta, a tabela dos cabriolés: daqui a Eaton Place, 25 minutos.",
     "objetos": [
      [
       "O livro de serviço noturno",
-      "Ontem. Telegrama urgente para Bombaim; o remetente aguardou a resposta no balcão 3: Dr. Owen Hale: presente das 20:30 às 21:00."
+      "Ontem. Telegrama urgente para Bombaim; o remetente aguardou a resposta no balcão 3, à vista do chefe de turno: Dr. Owen Hale: presente das 20:35 às 21:00, sem deixar o salão."
      ]
     ]
    },
@@ -1820,11 +1812,11 @@
     ],
     "end": "Langham Hotel · Portland Place, 1c",
     "pessoa": "Recephotel",
-    "texto": "Um saguão de espelhos, palmeiras em vasos e carregadores de libré. O recepcionista mantém o livro de visitantes.",
+    "texto": "Um saguão de espelhos, palmeiras em vasos e carregadores de libré. O recepcionista mantém o livro de visitantes. Na porta, a tabela dos cabriolés: daqui a Eaton Place, 20 minutos.",
     "objetos": [
      [
       "O livro de visitantes",
-      "Ontem à noite. Visitante para o apartamento 14 (Mr. e Mrs. Delacroix, de Paris): Mr. Felix Crowe: presente das 20:25 às 23:40, assinado na entrada e na saída."
+      "Ontem à noite. Visitante para o apartamento 14 (Mr. e Mrs. Delacroix, de Paris): Mr. Felix Crowe: presente das 20:35 às 23:40, assinado na entrada e na saída. O hotel tem uma só porta para a rua, a da recepção."
      ]
     ]
    },
@@ -1840,11 +1832,11 @@
     ],
     "end": "Ponto de cabriolés de Sloane Square · livro do capataz",
     "pessoa": "Capatazcocheiro",
-    "texto": "Uma fila de cabriolés sob a garoa e um abrigo de madeira onde o capataz anota as corridas contratadas por hora.",
+    "texto": "Uma fila de cabriolés sob a garoa e um abrigo de madeira onde o capataz anota as corridas contratadas por hora. Na porta, a tabela dos cabriolés: daqui a Eaton Place, 25 minutos.",
     "objetos": [
      [
       "O livro de corridas",
-      "Ontem. Corrida por hora, cabriolé 31, contratada em nome de Mr. Ivo Dunmore, ao Hospital St. George, sem descer do carro senão lá: Mr. Ivo Dunmore: presente das 20:20 às 23:25, ida e volta."
+      "Ontem. Corrida por hora, cabriolé 31, contratada em nome de Mr. Ivo Dunmore, ao Hospital St. George e de volta. O cocheiro esperou à porta do hospital e trouxe o mesmo passageiro. Anexo, o bilhete do porteiro do hospital, com entrada e saída: Mr. Ivo Dunmore: presente das 20:35 às 23:40, entre o cabriolé e a enfermaria."
      ]
     ]
    },
@@ -1859,11 +1851,11 @@
     ],
     "end": "Lyceum Theatre · Wellington Street, Strand",
     "pessoa": "Caixateatro",
-    "texto": "O saguão vermelho e dourado ainda cheira a gás. Na bilheteria, o caixa folheia o livro de camarotes.",
+    "texto": "O saguão vermelho e dourado ainda cheira a gás. Na bilheteria, o caixa folheia o livro de camarotes. Na porta, a tabela dos cabriolés: daqui a Eaton Place, 15 minutos.",
     "objetos": [
      [
       "O livro de camarotes",
-      "Ontem, Fausto. Camarote 6, em nome de Mr. Basil Thorpe. O lanterninha marca à margem: Mr. Basil Thorpe: presente das 20:25 às 23:25, entrada e saída pela porta do camarote."
+      "Ontem, Fausto. Camarote 6, em nome de Mr. Basil Thorpe. O lanterninha marca à margem: Mr. Basil Thorpe: presente das 20:40 às 23:25. O porteiro da entrada do teatro anota quem sai durante a récita: nenhuma outra saída nesse nome."
      ]
     ]
    }
@@ -1935,15 +1927,15 @@
   ],
   "elimina": {
    "Hale": {
-    "m": "Estava no cartão de lugares e viu o camafeu florentino na sobremesa. Disse que ficou fora a noite toda, mas o registro marca a presença só das 20:30 às 21:00: saiu no meio da janela, e o resto dela fica sem ninguém que o confirme.",
+    "m": "Estava no cartão de lugares e viu o camafeu florentino na sobremesa. Disse que ficou fora a noite toda, mas o registro marca a presença só das 20:35 às 21:00: saiu no meio da janela, e o resto dela fica sem ninguém que o confirme.",
     "f": "Telégrafo de Charing Cross: o livro de serviço noturno · Sala de jantar: o cartão de lugares · Biblioteca: o livro da casa · Dr. Owen Hale"
    },
    "Felix": {
-    "m": "Jantou e viu a peça, mas o registro marca presença longe da casa das 20:25 às 23:40, a janela inteira das 20:45 às 22:30. O registro é de um funcionário que não tem nada com o caso.",
+    "m": "Jantou e viu a peça, mas o registro marca presença longe da casa das 20:35 às 23:40, a janela inteira das 20:45 às 22:30. O registro é de um funcionário que não tem nada com o caso.",
     "f": "Langham Hotel: o livro de visitantes"
    },
    "Ivo": {
-    "m": "Jantou e viu a peça, mas o registro marca presença longe da casa das 20:20 às 23:25, a janela inteira das 20:45 às 22:30. O registro é de um funcionário que não tem nada com o caso.",
+    "m": "Jantou e viu a peça, mas o registro marca presença longe da casa das 20:35 às 23:40, a janela inteira das 20:45 às 22:30. O registro é de um funcionário que não tem nada com o caso.",
     "f": "Ponto de cabriolés: o livro de corridas"
    },
    "Edith": {
@@ -1951,7 +1943,7 @@
     "f": "Sala de jantar: o cartão de lugares · Biblioteca: a agenda do anfitrião · Mr. Lionel Fairfax"
    },
    "Basil": {
-    "m": "Nem estava no jantar, e além disso o registro marca presença longe da casa das 20:25 às 23:25, a janela inteira das 20:45 às 22:30. O registro é de um funcionário que não tem nada com o caso.",
+    "m": "Nem estava no jantar, e além disso o registro marca presença longe da casa das 20:40 às 23:25, a janela inteira das 20:45 às 22:30. O registro é de um funcionário que não tem nada com o caso.",
     "f": "Teatro Lyceum: o livro de camarotes · Sala de jantar: o cartão de lugares"
    }
   },
@@ -1967,7 +1959,7 @@
      "alibi": "derruba",
      "registro": [
       "telegrafo",
-      "20:30",
+      "20:35",
       "21:00"
      ]
     },
@@ -1976,7 +1968,7 @@
      "alibi": "confirma",
      "registro": [
       "hotel",
-      "20:25",
+      "20:35",
       "23:40"
      ]
     },
@@ -1985,8 +1977,8 @@
      "alibi": "confirma",
      "registro": [
       "cocheiro",
-      "20:20",
-      "23:25"
+      "20:35",
+      "23:40"
      ]
     },
     "Edith": {
@@ -1999,7 +1991,7 @@
      "alibi": "confirma",
      "registro": [
       "teatro",
-      "20:25",
+      "20:40",
       "23:25"
      ]
     }
@@ -2064,7 +2056,8 @@
     "abre": "Em quarenta anos, nunca entrou ladrão nesta casa. E logo a caixa de rapé com brasão!",
     "falas": {
      "noite": "Jantamos às sete e meia; os convidados saíram às oito em ponto. Eu fui deitar cedo, com a enxaqueca.",
-     "jantar": "Fui eu mesmo buscar a caixa de rapé com brasão no Banco Coutts, às quatro, sozinho, e só falei dela na sobremesa, para fazer surpresa. Antes, ninguém sabia que ela sairia do cofre do banco.",
+     "jantar": "Fui eu mesmo buscar a caixa de rapé com brasão no Banco Coutts, às quatro, sozinho, e só falei dela na sobremesa, para fazer surpresa. Não escrevi a ninguém nem contei aos criados; a única anotação é a da agenda, que anda no meu colete.",
+     "agenda": "A agenda não sai do meu colete. Pode ler.",
      "rape": "Uma caixa de rapé de prata dourada com o brasão de um duque. Mostrei na sobremesa e depois mandei pô-la na vitrine da biblioteca."
     }
    },
@@ -2080,8 +2073,8 @@
     "abre": "Está tudo no livro da casa, senhor. Anoto cada ronda desde 1868.",
     "falas": {
      "noite": "Fiz a ronda das 20:30 e a das 22:00, como manda o livro. A porta do jardim fica aberta até as onze, por ordem do patrão, para o ar da estufa.",
-     "jantar": "Servi à mesa. Eram quatro, contando o patrão: os nomes estão no cartão de lugares, que ficou na sala de jantar.",
-     "vidro": "O vidro? A criada quebrou com a escada às sete e dez, antes do jantar. Está no livro da casa, e o vidraceiro vem amanhã."
+     "agenda": "O patrão leva a agenda no bolso do colete, dia e noite. Nunca a vi largada pela casa.",
+     "jantar": "Servi à mesa. Eram quatro, contando o patrão: os nomes estão no cartão de lugares, que ficou na sala de jantar."
     }
    },
    "Cook": {
@@ -2158,7 +2151,8 @@
     "falas": {
      "noite": "Fui do jantar para o Athenaeum, o clube, em Pall Mall. Fiquei lá jogando whist até as 22:55.",
      "jantar": "Jantei com Sir Reginald Ashcombe, sim; saí às oito, com os outros. Na sobremesa ele nos mostrou a caixa de rapé com brasão.",
-     "rape": "Vi na sobremesa, como todos à mesa. Uma peça linda."
+     "rape": "Vi na sobremesa, como todos à mesa. Uma peça linda.",
+     "penhor": "A cautela? É do meu relógio de prata. Coisa antiga, e não é da conta de ninguém."
     }
    },
    "Recephotel": {
@@ -2185,7 +2179,7 @@
       "gravata"
      ]
     },
-    "abre": "Já disse tudo ao inspetor, mas repito, se for preciso.",
+    "abre": "Que coisa terrível. Pergunte o que quiser.",
     "falas": {
      "noite": "Fui visitar uns amigos de Paris hospedados no Langham, o hotel de Portland Place. Fiquei até as 22:55.",
      "jantar": "Jantei com Sir Reginald Ashcombe, sim; saí às oito, com os outros. Na sobremesa ele nos mostrou a caixa de rapé com brasão.",
@@ -2203,8 +2197,8 @@
     },
     "abre": "O inspetor mandou chamar todos nós. Espero que seja rápido.",
     "falas": {
-     "noite": "Fiquei em casa, em Flood Street, lendo. Sozinho; a criada tem folga às segundas.",
-     "jantar": "Não fui convidado ontem. Só soube do jantar hoje, pelo inspetor.",
+     "noite": "Fiquei em casa, em Flood Street, lendo. Sozinha; a criada tem folga às segundas.",
+     "jantar": "Não fui convidada ontem. Só soube do jantar hoje, pelo inspetor.",
      "rape": "Nem sabia que a caixa de rapé com brasão estava fora do banco. Ele nunca a tira de lá."
     }
    },
@@ -2234,8 +2228,8 @@
     },
     "abre": "O inspetor mandou chamar todos nós. Espero que seja rápido.",
     "falas": {
-     "noite": "Contratei um cabriolé por hora no ponto de Sloane Square e fui ao Hospital St. George ver um doente. Voltei pelas 22:55.",
-     "jantar": "Ontem não jantei aqui. Estava indisposto, e mandei um bilhete pela manhã.",
+     "noite": "Contratei um cabriolé por hora no ponto de Sloane Square e fui ao Hospital St. George ver um doente. Voltei pelas 22:25.",
+     "jantar": "Ontem não jantei aqui. Estava indisposta, e mandei um bilhete pela manhã.",
      "rape": "Nem sabia que a caixa de rapé com brasão estava fora do banco. Ele nunca a tira de lá."
     }
    }
@@ -2243,9 +2237,11 @@
   "assuntosBase": [
    "noite",
    "jantar",
+   "agenda",
    "rape"
   ],
   "rotulos": {
+   "agenda": "A agenda",
    "jantar": "O jantar",
    "rape": "A caixa de rapé com brasão",
    "vidro": "A vidraça",
@@ -2264,6 +2260,10 @@
      [
       "O portão",
       "Destrancado. Dá para o jardim, que contorna a casa até a porta do jardim de inverno."
+     ],
+     [
+      "Um globo terrestre",
+      "Um globo de 1860. A Índia está gasta de tanto dedo."
      ]
     ],
     "pessoa": null
@@ -2279,8 +2279,9 @@
     "texto": "Piso xadrez, um cabideiro e a escada de mogno.",
     "objetos": [
      [
-      "A janela",
-      "Dá para a praça, embaçada da garoa."
+      "Uma cautela no cabideiro",
+      "Uma cautela de penhor no bolso de um sobretudo: \"Attenborough, penhorista, Fleet Street, 193\". O sobretudo é de Dr. Owen Hale.",
+      "penhor"
      ]
     ]
    },
@@ -2294,11 +2295,11 @@
     "texto": "Poltronas de chintz e o retrato da falecida esposa do anfitrião.",
     "objetos": [
      [
-      "Um vaso chinês",
-      "Azul e branco, com uma rachadura antiga, colada com cuidado."
+      "Um corvo empalhado",
+      "Sobre a estante, um corvo com plaqueta de latão: presente de um cliente de Baltimore, 1849."
      ]
     ],
-    "pessoa": "Edith"
+    "pessoa": "Basil"
    },
    {
     "id": "biblioteca",
@@ -2320,7 +2321,7 @@
      ],
      [
       "A agenda do anfitrião",
-      "Ontem: \"Coutts, às 4, buscar caixa de rapé com brasão. Não dizer a ninguém antes da sobremesa.\""
+      "Ele a tira do bolso do colete para você ler. Ontem: \"Coutts, às 4, buscar caixa de rapé com brasão. Não dizer a ninguém antes da sobremesa.\" É a única anotação sobre a joia."
      ]
     ]
    },
@@ -2334,11 +2335,11 @@
     "texto": "Uma escrivaninha arrumada, pilhas de cartas e um tinteiro seco.",
     "objetos": [
      [
-      "O relógio de pêndulo",
-      "Parado às três e vinte. A corda acabou: a chave está no gancho, coberta de pó."
+      "A janela",
+      "Dá para a praça, embaçada da garoa."
      ]
     ],
-    "pessoa": "Basil"
+    "pessoa": "Hale"
    },
    {
     "id": "jantar",
@@ -2352,7 +2353,7 @@
     "objetos": [
      [
       "O cartão de lugares",
-      "Na letra do anfitrião: \"Segunda-feira. Cabeceira: eu. À direita: Mr. Basil Thorpe. À esquerda: Dr. Owen Hale. Em frente: Mr. Ivo Dunmore.\""
+      "Na letra do anfitrião: \"Segunda-feira. Cabeceira: eu. À direita: Mr. Basil Thorpe. À esquerda: Mr. Ivo Dunmore. Em frente: Dr. Owen Hale.\""
      ]
     ]
    },
@@ -2387,28 +2388,27 @@
     "texto": "Samambaias, palmeiras e uma porta de vidro para o jardim, por onde se chega à praça.",
     "objetos": [
      [
-      "A vidraça",
-      "Um vidro quebrado na porta do jardim de inverno. Os cacos estão do lado de dentro.",
-      "vidro"
+      "O relógio de pêndulo",
+      "Parado às três e vinte. A corda acabou: a chave está no gancho, coberta de pó."
      ]
     ],
-    "pessoa": "Ivo"
+    "pessoa": "Edith"
    },
    {
     "id": "hospedes",
-    "nome": "Quarto de hóspedes",
+    "nome": "Sala de bilhar",
     "x": 650,
     "y": 290,
     "w": 190,
     "h": 170,
-    "texto": "Uma cama feita, uma bacia e um jarro.",
+    "texto": "Uma mesa de bilhar coberta com um pano verde e os tacos na parede.",
     "objetos": [
      [
-      "Um globo terrestre",
-      "Um globo de 1860. A Índia está gasta de tanto dedo."
+      "A janela",
+      "Dá para a praça, embaçada da garoa."
      ]
     ],
-    "pessoa": "Hale"
+    "pessoa": "Ivo"
    }
   ],
   "lugares": [
@@ -2456,11 +2456,11 @@
     ],
     "end": "Lyceum Theatre · Wellington Street, Strand",
     "pessoa": "Caixateatro",
-    "texto": "O saguão vermelho e dourado ainda cheira a gás. Na bilheteria, o caixa folheia o livro de camarotes.",
+    "texto": "O saguão vermelho e dourado ainda cheira a gás. Na bilheteria, o caixa folheia o livro de camarotes. Na porta, a tabela dos cabriolés: daqui a Cadogan Square, 25 minutos.",
     "objetos": [
      [
       "O livro de camarotes",
-      "Ontem, Fausto. Camarote 6, em nome de Mr. Ivo Dunmore. O lanterninha marca à margem: Mr. Ivo Dunmore: presente das 20:15 às 20:55, entrada e saída pela porta do camarote."
+      "Ontem, Fausto. Camarote 6, em nome de Mr. Ivo Dunmore. O lanterninha marca à margem: Mr. Ivo Dunmore: presente das 20:25 às 20:55. O porteiro da entrada do teatro anota quem sai durante a récita: nenhuma outra saída nesse nome."
      ]
     ]
    },
@@ -2475,11 +2475,11 @@
     ],
     "end": "Athenaeum Club · Pall Mall, 107",
     "pessoa": "Porterclube",
-    "texto": "Um saguão de colunas e silêncio de biblioteca. O porteiro guarda o livro de entradas sobre o balcão.",
+    "texto": "Um saguão de colunas e silêncio de biblioteca. O porteiro guarda o livro de entradas sobre o balcão. Na porta, a tabela dos cabriolés: daqui a Cadogan Square, 25 minutos.",
     "objetos": [
      [
       "O livro do porteiro",
-      "Na noite de ontem, à mão do porteiro: Dr. Owen Hale: presente das 20:05 às 22:55. Sem outra saída anotada."
+      "Na noite de ontem, à mão do porteiro: Dr. Owen Hale: presente das 20:25 às 22:55. Sem outra saída anotada."
      ]
     ]
    },
@@ -2494,11 +2494,11 @@
     ],
     "end": "Langham Hotel · Portland Place, 1c",
     "pessoa": "Recephotel",
-    "texto": "Um saguão de espelhos, palmeiras em vasos e carregadores de libré. O recepcionista mantém o livro de visitantes.",
+    "texto": "Um saguão de espelhos, palmeiras em vasos e carregadores de libré. O recepcionista mantém o livro de visitantes. Na porta, a tabela dos cabriolés: daqui a Cadogan Square, 15 minutos.",
     "objetos": [
      [
       "O livro de visitantes",
-      "Ontem à noite. Visitante para o apartamento 14 (Mr. e Mrs. Delacroix, de Paris): Mr. Basil Thorpe: presente das 20:20 às 22:55, assinado na entrada e na saída."
+      "Ontem à noite. Visitante para o apartamento 14 (Mr. e Mrs. Delacroix, de Paris): Mr. Basil Thorpe: presente das 20:25 às 22:55, assinado na entrada e na saída. O hotel tem uma só porta para a rua, a da recepção."
      ]
     ]
    },
@@ -2514,11 +2514,30 @@
     ],
     "end": "Ponto de cabriolés de Sloane Square · livro do capataz",
     "pessoa": "Capatazcocheiro",
-    "texto": "Uma fila de cabriolés sob a garoa e um abrigo de madeira onde o capataz anota as corridas contratadas por hora.",
+    "texto": "Uma fila de cabriolés sob a garoa e um abrigo de madeira onde o capataz anota as corridas contratadas por hora. Na porta, a tabela dos cabriolés: daqui a Cadogan Square, 20 minutos.",
     "objetos": [
      [
       "O livro de corridas",
-      "Ontem. Corrida por hora, cabriolé 31, contratada em nome de Miss Clara Wynn, ao Hospital St. George, sem descer do carro senão lá: Miss Clara Wynn: presente das 20:20 às 22:55, ida e volta."
+      "Ontem. Corrida por hora, cabriolé 31, contratada em nome de Miss Clara Wynn, ao Hospital St. George e de volta. O cocheiro esperou à porta do hospital e trouxe o mesmo passageiro. Anexo, o bilhete do porteiro do hospital, com entrada e saída: Miss Clara Wynn: presente das 20:25 às 22:25, entre o cabriolé e a enfermaria."
+     ]
+    ]
+   },
+   {
+    "id": "penhor",
+    "nome": "Attenborough",
+    "x": 600,
+    "y": 300,
+    "k": [
+     "attenborough",
+     "penhor"
+    ],
+    "end": "Attenborough, penhorista · Fleet Street, 193",
+    "pessoa": null,
+    "texto": "Um balcão alto, grades nas janelas e prateleiras de relógios e castiçais com etiqueta.",
+    "objetos": [
+     [
+      "O livro de penhores",
+      "Agosto passado: um relógio de prata, de bolso, em nome de Dr. Owen Hale. Desde então, nada novo nesse nome."
      ]
     ]
    }
@@ -2590,15 +2609,15 @@
   ],
   "elimina": {
    "Ivo": {
-    "m": "Estava no cartão de lugares e viu a caixa de rapé com brasão na sobremesa. Disse que ficou fora a noite toda, mas o registro marca a presença só das 20:15 às 20:55: saiu no meio da janela, e o resto dela fica sem ninguém que o confirme.",
+    "m": "Estava no cartão de lugares e viu a caixa de rapé com brasão na sobremesa. Disse que ficou fora a noite toda, mas o registro marca a presença só das 20:25 às 20:55: saiu no meio da janela, e o resto dela fica sem ninguém que o confirme.",
     "f": "Teatro Lyceum: o livro de camarotes · Sala de jantar: o cartão de lugares · Biblioteca: o livro da casa · Mr. Ivo Dunmore"
    },
    "Hale": {
-    "m": "Jantou e viu a peça, mas o registro marca presença longe da casa das 20:05 às 22:55, a janela inteira das 20:30 às 22:00. O registro é de um funcionário que não tem nada com o caso.",
+    "m": "Jantou e viu a peça, mas o registro marca presença longe da casa das 20:25 às 22:55, a janela inteira das 20:30 às 22:00. O registro é de um funcionário que não tem nada com o caso.",
     "f": "Clube Athenaeum: o livro do porteiro"
    },
    "Basil": {
-    "m": "Jantou e viu a peça, mas o registro marca presença longe da casa das 20:20 às 22:55, a janela inteira das 20:30 às 22:00. O registro é de um funcionário que não tem nada com o caso.",
+    "m": "Jantou e viu a peça, mas o registro marca presença longe da casa das 20:25 às 22:55, a janela inteira das 20:30 às 22:00. O registro é de um funcionário que não tem nada com o caso.",
     "f": "Langham Hotel: o livro de visitantes"
    },
    "Edith": {
@@ -2606,7 +2625,7 @@
     "f": "Sala de jantar: o cartão de lugares · Biblioteca: a agenda do anfitrião · Sir Reginald Ashcombe"
    },
    "Clara": {
-    "m": "Nem estava no jantar, e além disso o registro marca presença longe da casa das 20:20 às 22:55, a janela inteira das 20:30 às 22:00. O registro é de um funcionário que não tem nada com o caso.",
+    "m": "Nem estava no jantar, e além disso o registro marca presença longe da casa das 20:25 às 22:25, a janela inteira das 20:30 às 22:00. O registro é de um funcionário que não tem nada com o caso.",
     "f": "Ponto de cabriolés: o livro de corridas · Sala de jantar: o cartão de lugares"
    }
   },
@@ -2622,7 +2641,7 @@
      "alibi": "derruba",
      "registro": [
       "teatro",
-      "20:15",
+      "20:25",
       "20:55"
      ]
     },
@@ -2631,7 +2650,7 @@
      "alibi": "confirma",
      "registro": [
       "clube",
-      "20:05",
+      "20:25",
       "22:55"
      ]
     },
@@ -2640,7 +2659,7 @@
      "alibi": "confirma",
      "registro": [
       "hotel",
-      "20:20",
+      "20:25",
       "22:55"
      ]
     },
@@ -2654,11 +2673,12 @@
      "alibi": "confirma",
      "registro": [
       "cocheiro",
-      "20:20",
-      "22:55"
+      "20:25",
+      "22:25"
      ]
     }
-   }
+   },
+   "isca_penhor": "Hale"
   },
   "_seed": 44
  },
@@ -2719,7 +2739,8 @@
     "abre": "Em quarenta anos, nunca entrou ladrão nesta casa. E logo a miniatura de esmalte!",
     "falas": {
      "noite": "Jantamos às sete e meia; os convidados saíram às oito em ponto. Eu fui deitar cedo, com a enxaqueca.",
-     "jantar": "Fui eu mesmo buscar a miniatura de esmalte no Banco Coutts, às quatro, sozinho, e só falei dela na sobremesa, para fazer surpresa. Antes, ninguém sabia que ela sairia do cofre do banco.",
+     "jantar": "Fui eu mesmo buscar a miniatura de esmalte no Banco Coutts, às quatro, sozinho, e só falei dela na sobremesa, para fazer surpresa. Não escrevi a ninguém nem contei aos criados; a única anotação é a da agenda, que anda no meu colete.",
+     "agenda": "A agenda não sai do meu colete. Pode ler.",
      "miniatura": "Uma miniatura de esmalte, retrato da avó do anfitrião, com moldura de pérolas. Mostrei na sobremesa e depois mandei pô-la na vitrine da biblioteca."
     }
    },
@@ -2735,7 +2756,9 @@
     "abre": "Está tudo no livro da casa, senhor. Anoto cada ronda desde 1868.",
     "falas": {
      "noite": "Fiz a ronda das 21:00 e a das 22:45, como manda o livro. A porta do jardim fica aberta até as onze, por ordem do patrão, para o ar da estufa.",
-     "jantar": "Servi à mesa. Eram quatro, contando o patrão: os nomes estão no cartão de lugares, que ficou na sala de jantar."
+     "agenda": "O patrão leva a agenda no bolso do colete, dia e noite. Nunca a vi largada pela casa.",
+     "jantar": "Servi à mesa. Eram quatro, contando o patrão: os nomes estão no cartão de lugares, que ficou na sala de jantar.",
+     "vidro": "O vidro? A criada quebrou com a escada às sete e dez, antes do jantar. Está no livro da casa, e o vidraceiro vem amanhã."
     }
    },
    "Cook": {
@@ -2807,12 +2830,11 @@
       "rendas"
      ]
     },
-    "abre": "O inspetor mandou chamar todos nós. Espero que seja rápido.",
+    "abre": "Já disse tudo ao inspetor, mas repito, se for preciso.",
     "falas": {
-     "noite": "Fui do jantar para o Athenaeum, o clube, em Pall Mall. Fiquei lá jogando whist até as 23:40.",
+     "noite": "Fui do jantar para o Athenaeum, o clube, em Pall Mall. Fiquei lá jogando whist até as 23:10.",
      "jantar": "Jantei com Mr. Lionel Fairfax, sim; saí às oito, com os outros. Na sobremesa ele nos mostrou a miniatura de esmalte.",
-     "miniatura": "Vi na sobremesa, como todos à mesa. Uma peça linda.",
-     "penhor": "A cautela? É do meu relógio de prata. Coisa antiga, e não é da conta de ninguém."
+     "miniatura": "Vi na sobremesa, como todos à mesa. Uma peça linda."
     }
    },
    "Caixateatro": {
@@ -2856,8 +2878,8 @@
     },
     "abre": "Isto é um insulto, mas vou responder.",
     "falas": {
-     "noite": "Fiquei em casa, em Flood Street, lendo. Sozinho; a criada tem folga às segundas.",
-     "jantar": "Não fui convidado ontem. Só soube do jantar hoje, pelo inspetor.",
+     "noite": "Fiquei em casa, em Flood Street, lendo. Sozinha; a criada tem folga às segundas.",
+     "jantar": "Não fui convidada ontem. Só soube do jantar hoje, pelo inspetor.",
      "miniatura": "Nem sabia que a miniatura de esmalte estava fora do banco. Ele nunca a tira de lá."
     }
    },
@@ -2887,8 +2909,8 @@
     },
     "abre": "Que coisa terrível. Pergunte o que quiser.",
     "falas": {
-     "noite": "Passei a noite no telégrafo de Charing Cross, esperando resposta de Bombaim. Saí às 23:10.",
-     "jantar": "Ontem não jantei aqui. Estava indisposto, e mandei um bilhete pela manhã.",
+     "noite": "Passei a noite no telégrafo de Charing Cross, esperando resposta de Bombaim. Saí às 23:55.",
+     "jantar": "Não fui convidado ontem. Só soube do jantar hoje, pelo inspetor.",
      "miniatura": "Nem sabia que a miniatura de esmalte estava fora do banco. Ele nunca a tira de lá."
     }
    }
@@ -2896,9 +2918,11 @@
   "assuntosBase": [
    "noite",
    "jantar",
+   "agenda",
    "miniatura"
   ],
   "rotulos": {
+   "agenda": "A agenda",
    "jantar": "O jantar",
    "miniatura": "A miniatura de esmalte",
    "vidro": "A vidraça",
@@ -2919,8 +2943,8 @@
       "Destrancado. Dá para o jardim, que contorna a casa até a porta do jardim de inverno."
      ],
      [
-      "Um globo terrestre",
-      "Um globo de 1860. A Índia está gasta de tanto dedo."
+      "Um vaso chinês",
+      "Azul e branco, com uma rachadura antiga, colada com cuidado."
      ]
     ],
     "pessoa": null
@@ -2936,9 +2960,8 @@
     "texto": "Piso xadrez, um cabideiro e a escada de mogno.",
     "objetos": [
      [
-      "Uma cautela no cabideiro",
-      "Uma cautela de penhor no bolso de um sobretudo: \"Attenborough, penhorista, Fleet Street, 193\". O sobretudo é de Mrs. Agatha Lowe.",
-      "penhor"
+      "A janela",
+      "Dá para a praça, embaçada da garoa."
      ]
     ]
    },
@@ -2952,11 +2975,11 @@
     "texto": "Poltronas de chintz e o retrato da falecida esposa do anfitrião.",
     "objetos": [
      [
-      "O relógio de pêndulo",
-      "Parado às três e vinte. A corda acabou: a chave está no gancho, coberta de pó."
+      "O piano",
+      "Fechado. Sobre ele, a partitura de uma valsa de Strauss."
      ]
     ],
-    "pessoa": "Agatha"
+    "pessoa": "Edith"
    },
    {
     "id": "biblioteca",
@@ -2978,7 +3001,7 @@
      ],
      [
       "A agenda do anfitrião",
-      "Ontem: \"Coutts, às 4, buscar miniatura de esmalte. Não dizer a ninguém antes da sobremesa.\""
+      "Ele a tira do bolso do colete para você ler. Ontem: \"Coutts, às 4, buscar miniatura de esmalte. Não dizer a ninguém antes da sobremesa.\" É a única anotação sobre a joia."
      ]
     ]
    },
@@ -2992,8 +3015,8 @@
     "texto": "Uma escrivaninha arrumada, pilhas de cartas e um tinteiro seco.",
     "objetos": [
      [
-      "O piano",
-      "Fechado. Sobre ele, a partitura de uma valsa de Strauss."
+      "Um globo terrestre",
+      "Um globo de 1860. A Índia está gasta de tanto dedo."
      ]
     ],
     "pessoa": "Basil"
@@ -3010,7 +3033,7 @@
     "objetos": [
      [
       "O cartão de lugares",
-      "Na letra do anfitrião: \"Segunda-feira. Cabeceira: eu. À direita: Mr. Ivo Dunmore. À esquerda: Miss Edith Marsh. Em frente: Mrs. Agatha Lowe.\""
+      "Na letra do anfitrião: \"Segunda-feira. Cabeceira: eu. À direita: Miss Edith Marsh. À esquerda: Mr. Ivo Dunmore. Em frente: Mrs. Agatha Lowe.\""
      ]
     ]
    },
@@ -3041,27 +3064,32 @@
     "texto": "Samambaias, palmeiras e uma porta de vidro para o jardim, por onde se chega à praça.",
     "objetos": [
      [
+      "A vidraça",
+      "Um vidro quebrado na porta do jardim de inverno. Os cacos estão do lado de dentro.",
+      "vidro"
+     ],
+     [
       "Um gato cinzento",
       "Dorme numa almofada e não se digna a abrir os olhos."
      ]
     ],
-    "pessoa": "Edith"
+    "pessoa": "Clara"
    },
    {
     "id": "hospedes",
-    "nome": "Quarto de hóspedes",
+    "nome": "Sala de bilhar",
     "x": 650,
     "y": 290,
     "w": 190,
     "h": 170,
-    "texto": "Uma cama feita, uma bacia e um jarro.",
+    "texto": "Uma mesa de bilhar coberta com um pano verde e os tacos na parede.",
     "objetos": [
      [
       "A janela",
       "Dá para a praça, embaçada da garoa."
      ]
     ],
-    "pessoa": "Clara"
+    "pessoa": "Agatha"
    }
   ],
   "lugares": [
@@ -3109,11 +3137,11 @@
     ],
     "end": "Langham Hotel · Portland Place, 1c",
     "pessoa": "Recephotel",
-    "texto": "Um saguão de espelhos, palmeiras em vasos e carregadores de libré. O recepcionista mantém o livro de visitantes.",
+    "texto": "Um saguão de espelhos, palmeiras em vasos e carregadores de libré. O recepcionista mantém o livro de visitantes. Na porta, a tabela dos cabriolés: daqui a Eaton Place, 20 minutos.",
     "objetos": [
      [
       "O livro de visitantes",
-      "Ontem à noite. Visitante para o apartamento 14 (Mr. e Mrs. Delacroix, de Paris): Mr. Ivo Dunmore: presente das 20:50 às 21:30, assinado na entrada e na saída."
+      "Ontem à noite. Visitante para o apartamento 14 (Mr. e Mrs. Delacroix, de Paris): Mr. Ivo Dunmore: presente das 20:50 às 21:30, assinado na entrada e na saída. O hotel tem uma só porta para a rua, a da recepção."
      ]
     ]
    },
@@ -3128,11 +3156,11 @@
     ],
     "end": "Athenaeum Club · Pall Mall, 107",
     "pessoa": "Porterclube",
-    "texto": "Um saguão de colunas e silêncio de biblioteca. O porteiro guarda o livro de entradas sobre o balcão.",
+    "texto": "Um saguão de colunas e silêncio de biblioteca. O porteiro guarda o livro de entradas sobre o balcão. Na porta, a tabela dos cabriolés: daqui a Eaton Place, 25 minutos.",
     "objetos": [
      [
       "O livro do porteiro",
-      "Na noite de ontem, à mão do porteiro: Mrs. Agatha Lowe: presente das 20:50 às 23:40. Sem outra saída anotada."
+      "Na noite de ontem, à mão do porteiro: Mrs. Agatha Lowe: presente das 20:50 às 23:10. Sem outra saída anotada."
      ]
     ]
    },
@@ -3147,11 +3175,11 @@
     ],
     "end": "Lyceum Theatre · Wellington Street, Strand",
     "pessoa": "Caixateatro",
-    "texto": "O saguão vermelho e dourado ainda cheira a gás. Na bilheteria, o caixa folheia o livro de camarotes.",
+    "texto": "O saguão vermelho e dourado ainda cheira a gás. Na bilheteria, o caixa folheia o livro de camarotes. Na porta, a tabela dos cabriolés: daqui a Eaton Place, 15 minutos.",
     "objetos": [
      [
       "O livro de camarotes",
-      "Ontem, Fausto. Camarote 6, em nome de Miss Edith Marsh. O lanterninha marca à margem: Miss Edith Marsh: presente das 20:45 às 23:10, entrada e saída pela porta do camarote."
+      "Ontem, Fausto. Camarote 6, em nome de Miss Edith Marsh. O lanterninha marca à margem: Miss Edith Marsh: presente das 21:00 às 23:10. O porteiro da entrada do teatro anota quem sai durante a récita: nenhuma outra saída nesse nome."
      ]
     ]
    },
@@ -3167,30 +3195,11 @@
     ],
     "end": "Posto central de telégrafo · Charing Cross",
     "pessoa": "Chefetelegrafo",
-    "texto": "Um salão de balcões numerados e o tique-taque dos aparelhos. O chefe de turno guarda o livro de serviço noturno.",
+    "texto": "Um salão de balcões numerados e o tique-taque dos aparelhos. O chefe de turno guarda o livro de serviço noturno. Na porta, a tabela dos cabriolés: daqui a Eaton Place, 15 minutos.",
     "objetos": [
      [
       "O livro de serviço noturno",
-      "Ontem. Telegrama urgente para Bombaim; o remetente aguardou a resposta no balcão 3: Mr. Basil Thorpe: presente das 20:45 às 23:10."
-     ]
-    ]
-   },
-   {
-    "id": "penhor",
-    "nome": "Attenborough",
-    "x": 600,
-    "y": 300,
-    "k": [
-     "attenborough",
-     "penhor"
-    ],
-    "end": "Attenborough, penhorista · Fleet Street, 193",
-    "pessoa": null,
-    "texto": "Um balcão alto, grades nas janelas e prateleiras de relógios e castiçais com etiqueta.",
-    "objetos": [
-     [
-      "O livro de penhores",
-      "Agosto passado: um relógio de prata, de bolso, em nome de Mrs. Agatha Lowe. Desde então, nada novo nesse nome."
+      "Ontem. Telegrama urgente para Bombaim; o remetente aguardou a resposta no balcão 3, à vista do chefe de turno: Mr. Basil Thorpe: presente das 21:00 às 23:55, sem deixar o salão."
      ]
     ]
    }
@@ -3266,11 +3275,11 @@
     "f": "Langham Hotel: o livro de visitantes · Sala de jantar: o cartão de lugares · Biblioteca: o livro da casa · Mr. Ivo Dunmore"
    },
    "Agatha": {
-    "m": "Jantou e viu a peça, mas o registro marca presença longe da casa das 20:50 às 23:40, a janela inteira das 21:00 às 22:45. O registro é de um funcionário que não tem nada com o caso.",
+    "m": "Jantou e viu a peça, mas o registro marca presença longe da casa das 20:50 às 23:10, a janela inteira das 21:00 às 22:45. O registro é de um funcionário que não tem nada com o caso.",
     "f": "Clube Athenaeum: o livro do porteiro"
    },
    "Edith": {
-    "m": "Jantou e viu a peça, mas o registro marca presença longe da casa das 20:45 às 23:10, a janela inteira das 21:00 às 22:45. O registro é de um funcionário que não tem nada com o caso.",
+    "m": "Jantou e viu a peça, mas o registro marca presença longe da casa das 21:00 às 23:10, a janela inteira das 21:00 às 22:45. O registro é de um funcionário que não tem nada com o caso.",
     "f": "Teatro Lyceum: o livro de camarotes"
    },
    "Clara": {
@@ -3278,7 +3287,7 @@
     "f": "Sala de jantar: o cartão de lugares · Biblioteca: a agenda do anfitrião · Mr. Lionel Fairfax"
    },
    "Basil": {
-    "m": "Nem estava no jantar, e além disso o registro marca presença longe da casa das 20:45 às 23:10, a janela inteira das 21:00 às 22:45. O registro é de um funcionário que não tem nada com o caso.",
+    "m": "Nem estava no jantar, e além disso o registro marca presença longe da casa das 21:00 às 23:55, a janela inteira das 21:00 às 22:45. O registro é de um funcionário que não tem nada com o caso.",
     "f": "Telégrafo de Charing Cross: o livro de serviço noturno · Sala de jantar: o cartão de lugares"
    }
   },
@@ -3304,7 +3313,7 @@
      "registro": [
       "clube",
       "20:50",
-      "23:40"
+      "23:10"
      ]
     },
     "Edith": {
@@ -3312,7 +3321,7 @@
      "alibi": "confirma",
      "registro": [
       "teatro",
-      "20:45",
+      "21:00",
       "23:10"
      ]
     },
@@ -3326,12 +3335,11 @@
      "alibi": "confirma",
      "registro": [
       "telegrafo",
-      "20:45",
-      "23:10"
+      "21:00",
+      "23:55"
      ]
     }
-   },
-   "isca_penhor": "Agatha"
+   }
   },
   "_seed": 55
  }

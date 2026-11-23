@@ -53,6 +53,36 @@ def verificar(k):
                 vis += [l["texto"]] + [o[1] for o in l.get("objetos", [])]
                 if l.get("pessoa"): vis += list(P[l["pessoa"]]["falas"].values())
     for l in pend: erros.append(f"lugar inalcançável: {l['nome']}")
+    # 1b. tempo de viagem: o culpado sai do registro cedo o bastante para chegar à casa dentro da janela
+    rua = k["comodos"][0]["nome"]
+    for l in containers:
+        for o in l.get("objetos", []):
+            for a, b in re.findall(re.escape(nome[cul]) + r": presente das (\d\d:\d\d) às (\d\d:\d\d)", o[1]):
+                m = re.search(r"daqui a " + re.escape(rua) + r", (\d+) minutos", l.get("texto", ""))
+                if not m: erros.append("sem tempo de viagem no registro do culpado")
+                elif mins(b) + int(m.group(1)) > fim - 10: erros.append("culpado não chega à casa a tempo")
+    # 1c. quem jantou (saída às 20:00) não pode estar num registro antes de 20:00 + viagem
+    for l in containers:
+        m = re.search(r"daqui a " + re.escape(rua) + r", (\d+) minutos", l.get("texto", ""))
+        if not m: continue
+        for o in l.get("objetos", []):
+            for s in sus:
+                if not jantou[s]: continue
+                for a, b in re.findall(re.escape(nome[s]) + r": presente das (\d\d:\d\d) às (\d\d:\d\d)", o[1]):
+                    if mins(a) < 20*60 + int(m.group(1)): erros.append(f"{s} chega ao registro antes de poder sair do jantar")
+    # 2b. conhecimento sem rota alternativa: a agenda fica no colete do dono
+    agenda = next((o[1] for c in k["comodos"] for o in c["objetos"] if o[0] == "A agenda do anfitrião"), "")
+    if "colete" not in agenda or "única anotação" not in agenda: erros.append("agenda sem fechar a rota de leitura")
+    # 3b. registro de cabriolé precisa dizer que o cocheiro esperou e trouxe o mesmo passageiro
+    for l in containers:
+        for o in l.get("objetos", []):
+            if "cabriolé 31" in o[1] and "esperou à porta" not in o[1]: erros.append("cabriolé sem fechar a saída")
+    # 5. concordância: palavra masculina na boca de mulher vira pista falsa (DeepSeek, 23/11)
+    for pid, p in P.items():
+        if p["nome"].startswith(("Miss", "Mrs")):
+            t = " ".join([p["abre"]] + list(p["falas"].values())).lower()
+            for w in ("sozinho", "convidado", "indisposto"):
+                if re.search(r"\b" + w + r"\b", t): erros.append(f"concordância: {pid} diz '{w}'")
     # 4. atalho
     so_alibi = [s for s in sus if not alibi[s]]; so_jantar = [s for s in sus if jantou[s]]
     if len(so_alibi) < 2: erros.append("atalho: só a exigência do álibi já resolve")
