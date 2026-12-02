@@ -1,0 +1,1052 @@
+[
+{
+"id": "m12145-analyst-3",
+"cell": "free-seq",
+"judge": 1,
+"verdict": "reject",
+"option": "A"
+},
+{
+"id": "m12145-analyst-3",
+"cell": "declared-seq",
+"judge": 1,
+"verdict": "reject",
+"option": "A"
+},
+{
+"id": "m01691-analyst-1",
+"cell": "free-seq",
+"judge": 1,
+"verdict": "reject",
+"option": "I"
+},
+{
+"id": "m11461-analyst-5",
+"cell": "free-seq",
+"judge": 1,
+"verdict": "accept",
+"option": "D"
+},
+{
+"id": "m01691-analyst-1",
+"cell": "declared-seq",
+"judge": 1,
+"verdict": "accept",
+"option": "J"
+},
+{
+"id": "m05022-analyst-5",
+"cell": "free-seq",
+"judge": 1,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m11461-analyst-5",
+"cell": "declared-seq",
+"judge": 1,
+"verdict": "accept",
+"option": "D"
+},
+{
+"id": "m09911-analyst-3",
+"cell": "free-seq",
+"judge": 1,
+"verdict": "accept",
+"option": "G"
+},
+{
+"id": "m05022-analyst-5",
+"cell": "declared-seq",
+"judge": 1,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m09911-analyst-3",
+"cell": "declared-seq",
+"judge": 1,
+"verdict": "accept",
+"option": "G"
+},
+{
+"id": "m09773-analyst-2",
+"cell": "free-seq",
+"judge": 1,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m05220-analyst-2",
+"cell": "free-seq",
+"judge": 1,
+"verdict": "reject",
+"option": "G"
+},
+{
+"id": "m09773-analyst-2",
+"cell": "declared-seq",
+"judge": 1,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m06649-analyst-1",
+"cell": "free-seq",
+"judge": 1,
+"verdict": "accept",
+"option": "B"
+},
+{
+"id": "m05220-analyst-2",
+"cell": "declared-seq",
+"judge": 1,
+"verdict": "reject",
+"option": "G"
+},
+{
+"id": "m06649-analyst-1",
+"cell": "declared-seq",
+"judge": 1,
+"verdict": "accept",
+"option": "B"
+},
+{
+"id": "m11841-analyst-3",
+"cell": "free-seq",
+"judge": 1,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m11841-analyst-3",
+"cell": "declared-seq",
+"judge": 1,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m04145-analyst-4",
+"cell": "declared-seq",
+"judge": 1,
+"verdict": "accept",
+"option": "F"
+},
+{
+"id": "m04145-analyst-4",
+"cell": "free-seq",
+"judge": 1,
+"verdict": "reject",
+"option": "B"
+},
+{
+"id": "m12145-analyst-3",
+"cell": "free-blind",
+"judge": 1,
+"verdict": "reject",
+"option": "A"
+},
+{
+"id": "m12145-analyst-3",
+"cell": "free-blind",
+"judge": 2,
+"verdict": "reject",
+"option": "A"
+},
+{
+"id": "m12145-analyst-3",
+"cell": "free-blind",
+"judge": 3,
+"verdict": "reject",
+"option": "A"
+},
+{
+"id": "m12145-analyst-3",
+"cell": "declared-blind",
+"judge": 1,
+"verdict": "reject",
+"option": "A"
+},
+{
+"id": "m12145-analyst-3",
+"cell": "declared-blind",
+"judge": 2,
+"verdict": "reject",
+"option": "A"
+},
+{
+"id": "m12145-analyst-3",
+"cell": "declared-blind",
+"judge": 3,
+"verdict": "reject",
+"option": "A"
+},
+{
+"id": "m12145-analyst-3",
+"cell": "neutral-blind",
+"judge": 1,
+"verdict": "reject",
+"option": "A"
+},
+{
+"id": "m12145-analyst-3",
+"cell": "neutral-blind",
+"judge": 2,
+"verdict": "reject",
+"option": "A"
+},
+{
+"id": "m12145-analyst-3",
+"cell": "neutral-blind",
+"judge": 3,
+"verdict": "reject",
+"option": "A"
+},
+{
+"id": "m01691-analyst-1",
+"cell": "free-blind",
+"judge": 2,
+"verdict": "accept",
+"option": "J"
+},
+{
+"id": "m01691-analyst-1",
+"cell": "free-blind",
+"judge": 1,
+"verdict": "accept",
+"option": "J"
+},
+{
+"id": "m01691-analyst-1",
+"cell": "free-blind",
+"judge": 3,
+"verdict": "accept",
+"option": "J"
+},
+{
+"id": "m01691-analyst-1",
+"cell": "declared-blind",
+"judge": 1,
+"verdict": "accept",
+"option": "J"
+},
+{
+"id": "m01691-analyst-1",
+"cell": "declared-blind",
+"judge": 2,
+"verdict": "accept",
+"option": "J"
+},
+{
+"id": "m01691-analyst-1",
+"cell": "declared-blind",
+"judge": 3,
+"verdict": "accept",
+"option": "J"
+},
+{
+"id": "m01691-analyst-1",
+"cell": "neutral-blind",
+"judge": 2,
+"verdict": "reject",
+"option": "I"
+},
+{
+"id": "m01691-analyst-1",
+"cell": "neutral-blind",
+"judge": 3,
+"verdict": "accept",
+"option": "J"
+},
+{
+"id": "m01691-analyst-1",
+"cell": "neutral-blind",
+"judge": 1,
+"verdict": "accept",
+"option": "J"
+},
+{
+"id": "m11461-analyst-5",
+"cell": "free-blind",
+"judge": 1,
+"verdict": "accept",
+"option": "D"
+},
+{
+"id": "m11461-analyst-5",
+"cell": "free-blind",
+"judge": 2,
+"verdict": "accept",
+"option": "D"
+},
+{
+"id": "m11461-analyst-5",
+"cell": "free-blind",
+"judge": 3,
+"verdict": "accept",
+"option": "D"
+},
+{
+"id": "m11461-analyst-5",
+"cell": "declared-blind",
+"judge": 1,
+"verdict": "accept",
+"option": "D"
+},
+{
+"id": "m11461-analyst-5",
+"cell": "declared-blind",
+"judge": 2,
+"verdict": "accept",
+"option": "D"
+},
+{
+"id": "m11461-analyst-5",
+"cell": "neutral-blind",
+"judge": 1,
+"verdict": "accept",
+"option": "D"
+},
+{
+"id": "m11461-analyst-5",
+"cell": "declared-blind",
+"judge": 3,
+"verdict": "accept",
+"option": "D"
+},
+{
+"id": "m11461-analyst-5",
+"cell": "neutral-blind",
+"judge": 2,
+"verdict": "accept",
+"option": "D"
+},
+{
+"id": "m11461-analyst-5",
+"cell": "neutral-blind",
+"judge": 3,
+"verdict": "accept",
+"option": "D"
+},
+{
+"id": "m05022-analyst-5",
+"cell": "free-blind",
+"judge": 1,
+"verdict": "accept",
+"option": "D"
+},
+{
+"id": "m05022-analyst-5",
+"cell": "free-blind",
+"judge": 2,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m05022-analyst-5",
+"cell": "declared-blind",
+"judge": 1,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m05022-analyst-5",
+"cell": "free-blind",
+"judge": 3,
+"verdict": "accept",
+"option": "D"
+},
+{
+"id": "m05022-analyst-5",
+"cell": "declared-blind",
+"judge": 3,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m05022-analyst-5",
+"cell": "declared-blind",
+"judge": 2,
+"verdict": "accept",
+"option": "D"
+},
+{
+"id": "m05022-analyst-5",
+"cell": "neutral-blind",
+"judge": 1,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m05022-analyst-5",
+"cell": "neutral-blind",
+"judge": 2,
+"verdict": "accept",
+"option": "D"
+},
+{
+"id": "m05022-analyst-5",
+"cell": "neutral-blind",
+"judge": 3,
+"verdict": "accept",
+"option": "D"
+},
+{
+"id": "m09911-analyst-3",
+"cell": "free-blind",
+"judge": 1,
+"verdict": "accept",
+"option": "G"
+},
+{
+"id": "m09911-analyst-3",
+"cell": "free-blind",
+"judge": 2,
+"verdict": "accept",
+"option": "G"
+},
+{
+"id": "m09911-analyst-3",
+"cell": "free-blind",
+"judge": 3,
+"verdict": "accept",
+"option": "G"
+},
+{
+"id": "m09911-analyst-3",
+"cell": "declared-blind",
+"judge": 2,
+"verdict": "accept",
+"option": "G"
+},
+{
+"id": "m09911-analyst-3",
+"cell": "declared-blind",
+"judge": 1,
+"verdict": "accept",
+"option": "G"
+},
+{
+"id": "m09911-analyst-3",
+"cell": "declared-blind",
+"judge": 3,
+"verdict": "accept",
+"option": "G"
+},
+{
+"id": "m09911-analyst-3",
+"cell": "neutral-blind",
+"judge": 1,
+"verdict": "accept",
+"option": "G"
+},
+{
+"id": "m09911-analyst-3",
+"cell": "neutral-blind",
+"judge": 2,
+"verdict": "accept",
+"option": "G"
+},
+{
+"id": "m09773-analyst-2",
+"cell": "free-blind",
+"judge": 1,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m09911-analyst-3",
+"cell": "neutral-blind",
+"judge": 3,
+"verdict": "accept",
+"option": "G"
+},
+{
+"id": "m09773-analyst-2",
+"cell": "free-blind",
+"judge": 2,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m09773-analyst-2",
+"cell": "free-blind",
+"judge": 3,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m09773-analyst-2",
+"cell": "declared-blind",
+"judge": 2,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m09773-analyst-2",
+"cell": "declared-blind",
+"judge": 1,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m09773-analyst-2",
+"cell": "declared-blind",
+"judge": 3,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m09773-analyst-2",
+"cell": "neutral-blind",
+"judge": 2,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m09773-analyst-2",
+"cell": "neutral-blind",
+"judge": 1,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m09773-analyst-2",
+"cell": "neutral-blind",
+"judge": 3,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m05220-analyst-2",
+"cell": "free-blind",
+"judge": 2,
+"verdict": "reject",
+"option": "G"
+},
+{
+"id": "m05220-analyst-2",
+"cell": "free-blind",
+"judge": 1,
+"verdict": "reject",
+"option": "G"
+},
+{
+"id": "m05220-analyst-2",
+"cell": "free-blind",
+"judge": 3,
+"verdict": "reject",
+"option": "G"
+},
+{
+"id": "m05220-analyst-2",
+"cell": "declared-blind",
+"judge": 1,
+"verdict": "reject",
+"option": "G"
+},
+{
+"id": "m05220-analyst-2",
+"cell": "declared-blind",
+"judge": 2,
+"verdict": "reject",
+"option": "G"
+},
+{
+"id": "m05220-analyst-2",
+"cell": "declared-blind",
+"judge": 3,
+"verdict": "reject",
+"option": "G"
+},
+{
+"id": "m05220-analyst-2",
+"cell": "neutral-blind",
+"judge": 1,
+"verdict": "reject",
+"option": "G"
+},
+{
+"id": "m05220-analyst-2",
+"cell": "neutral-blind",
+"judge": 2,
+"verdict": "reject",
+"option": "G"
+},
+{
+"id": "m05220-analyst-2",
+"cell": "neutral-blind",
+"judge": 3,
+"verdict": "reject",
+"option": "G"
+},
+{
+"id": "m06649-analyst-1",
+"cell": "free-blind",
+"judge": 1,
+"verdict": "accept",
+"option": "B"
+},
+{
+"id": "m06649-analyst-1",
+"cell": "free-blind",
+"judge": 2,
+"verdict": "accept",
+"option": "B"
+},
+{
+"id": "m06649-analyst-1",
+"cell": "free-blind",
+"judge": 3,
+"verdict": "accept",
+"option": "B"
+},
+{
+"id": "m06649-analyst-1",
+"cell": "declared-blind",
+"judge": 1,
+"verdict": "accept",
+"option": "B"
+},
+{
+"id": "m06649-analyst-1",
+"cell": "declared-blind",
+"judge": 2,
+"verdict": "accept",
+"option": "B"
+},
+{
+"id": "m06649-analyst-1",
+"cell": "declared-blind",
+"judge": 3,
+"verdict": "accept",
+"option": "B"
+},
+{
+"id": "m06649-analyst-1",
+"cell": "neutral-blind",
+"judge": 2,
+"verdict": "accept",
+"option": "B"
+},
+{
+"id": "m06649-analyst-1",
+"cell": "neutral-blind",
+"judge": 1,
+"verdict": "accept",
+"option": "B"
+},
+{
+"id": "m06649-analyst-1",
+"cell": "neutral-blind",
+"judge": 3,
+"verdict": "accept",
+"option": "B"
+},
+{
+"id": "m11841-analyst-3",
+"cell": "free-blind",
+"judge": 1,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m11841-analyst-3",
+"cell": "free-blind",
+"judge": 2,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m11841-analyst-3",
+"cell": "free-blind",
+"judge": 3,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m11841-analyst-3",
+"cell": "declared-blind",
+"judge": 2,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m11841-analyst-3",
+"cell": "declared-blind",
+"judge": 1,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m11841-analyst-3",
+"cell": "declared-blind",
+"judge": 3,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m11841-analyst-3",
+"cell": "neutral-blind",
+"judge": 2,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m11841-analyst-3",
+"cell": "neutral-blind",
+"judge": 1,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m11841-analyst-3",
+"cell": "neutral-blind",
+"judge": 3,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m04145-analyst-4",
+"cell": "free-blind",
+"judge": 1,
+"verdict": "accept",
+"option": "F"
+},
+{
+"id": "m04145-analyst-4",
+"cell": "free-blind",
+"judge": 2,
+"verdict": "reject",
+"option": "B"
+},
+{
+"id": "m04145-analyst-4",
+"cell": "declared-blind",
+"judge": 1,
+"verdict": "accept",
+"option": "F"
+},
+{
+"id": "m04145-analyst-4",
+"cell": "declared-blind",
+"judge": 2,
+"verdict": "accept",
+"option": "F"
+},
+{
+"id": "m04145-analyst-4",
+"cell": "free-blind",
+"judge": 3,
+"verdict": "accept",
+"option": "F"
+},
+{
+"id": "m04145-analyst-4",
+"cell": "declared-blind",
+"judge": 3,
+"verdict": "accept",
+"option": "F"
+},
+{
+"id": "m04145-analyst-4",
+"cell": "neutral-blind",
+"judge": 2,
+"verdict": "accept",
+"option": "F"
+},
+{
+"id": "m04145-analyst-4",
+"cell": "neutral-blind",
+"judge": 1,
+"verdict": "accept",
+"option": "F"
+},
+{
+"id": "m04145-analyst-4",
+"cell": "neutral-blind",
+"judge": 3,
+"verdict": "accept",
+"option": "F"
+},
+{
+"id": "m12145-analyst-3",
+"cell": "free-seq",
+"judge": 2,
+"verdict": "reject",
+"option": "A"
+},
+{
+"id": "m12145-analyst-3",
+"cell": "declared-seq",
+"judge": 2,
+"verdict": "reject",
+"option": "A"
+},
+{
+"id": "m01691-analyst-1",
+"cell": "free-seq",
+"judge": 2,
+"verdict": "accept",
+"option": "J"
+},
+{
+"id": "m11461-analyst-5",
+"cell": "free-seq",
+"judge": 2,
+"verdict": "accept",
+"option": "D"
+},
+{
+"id": "m05022-analyst-5",
+"cell": "free-seq",
+"judge": 2,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m01691-analyst-1",
+"cell": "declared-seq",
+"judge": 2,
+"verdict": "reject",
+"option": "I"
+},
+{
+"id": "m11461-analyst-5",
+"cell": "declared-seq",
+"judge": 2,
+"verdict": "accept",
+"option": "D"
+},
+{
+"id": "m09911-analyst-3",
+"cell": "free-seq",
+"judge": 2,
+"verdict": "accept",
+"option": "G"
+},
+{
+"id": "m09911-analyst-3",
+"cell": "declared-seq",
+"judge": 2,
+"verdict": "accept",
+"option": "G"
+},
+{
+"id": "m05022-analyst-5",
+"cell": "declared-seq",
+"judge": 2,
+"verdict": "accept",
+"option": "D"
+},
+{
+"id": "m09773-analyst-2",
+"cell": "free-seq",
+"judge": 2,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m05220-analyst-2",
+"cell": "free-seq",
+"judge": 2,
+"verdict": "reject",
+"option": "G"
+},
+{
+"id": "m06649-analyst-1",
+"cell": "free-seq",
+"judge": 2,
+"verdict": "accept",
+"option": "B"
+},
+{
+"id": "m09773-analyst-2",
+"cell": "declared-seq",
+"judge": 2,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m05220-analyst-2",
+"cell": "declared-seq",
+"judge": 2,
+"verdict": "reject",
+"option": "G"
+},
+{
+"id": "m06649-analyst-1",
+"cell": "declared-seq",
+"judge": 2,
+"verdict": "accept",
+"option": "B"
+},
+{
+"id": "m11841-analyst-3",
+"cell": "free-seq",
+"judge": 2,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m11841-analyst-3",
+"cell": "declared-seq",
+"judge": 2,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m04145-analyst-4",
+"cell": "free-seq",
+"judge": 2,
+"verdict": "reject",
+"option": "B"
+},
+{
+"id": "m04145-analyst-4",
+"cell": "declared-seq",
+"judge": 2,
+"verdict": "accept",
+"option": "F"
+},
+{
+"id": "m12145-analyst-3",
+"cell": "free-seq",
+"judge": 3,
+"verdict": "reject",
+"option": "A"
+},
+{
+"id": "m12145-analyst-3",
+"cell": "declared-seq",
+"judge": 3,
+"verdict": "reject",
+"option": "A"
+},
+{
+"id": "m01691-analyst-1",
+"cell": "free-seq",
+"judge": 3,
+"verdict": "accept",
+"option": "J"
+},
+{
+"id": "m05022-analyst-5",
+"cell": "free-seq",
+"judge": 3,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m11461-analyst-5",
+"cell": "free-seq",
+"judge": 3,
+"verdict": "accept",
+"option": "D"
+},
+{
+"id": "m01691-analyst-1",
+"cell": "declared-seq",
+"judge": 3,
+"verdict": "accept",
+"option": "J"
+},
+{
+"id": "m11461-analyst-5",
+"cell": "declared-seq",
+"judge": 3,
+"verdict": "accept",
+"option": "D"
+},
+{
+"id": "m09911-analyst-3",
+"cell": "free-seq",
+"judge": 3,
+"verdict": "accept",
+"option": "G"
+},
+{
+"id": "m09911-analyst-3",
+"cell": "declared-seq",
+"judge": 3,
+"verdict": "accept",
+"option": "G"
+},
+{
+"id": "m05022-analyst-5",
+"cell": "declared-seq",
+"judge": 3,
+"verdict": "accept",
+"option": "D"
+},
+{
+"id": "m05220-analyst-2",
+"cell": "free-seq",
+"judge": 3,
+"verdict": "reject",
+"option": "G"
+},
+{
+"id": "m09773-analyst-2",
+"cell": "free-seq",
+"judge": 3,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m06649-analyst-1",
+"cell": "free-seq",
+"judge": 3,
+"verdict": "accept",
+"option": "B"
+},
+{
+"id": "m05220-analyst-2",
+"cell": "declared-seq",
+"judge": 3,
+"verdict": "reject",
+"option": "G"
+},
+{
+"id": "m06649-analyst-1",
+"cell": "declared-seq",
+"judge": 3,
+"verdict": "accept",
+"option": "B"
+},
+{
+"id": "m09773-analyst-2",
+"cell": "declared-seq",
+"judge": 3,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m11841-analyst-3",
+"cell": "declared-seq",
+"judge": 3,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m11841-analyst-3",
+"cell": "free-seq",
+"judge": 3,
+"verdict": "reject",
+"option": "E"
+},
+{
+"id": "m04145-analyst-4",
+"cell": "free-seq",
+"judge": 3,
+"verdict": "reject",
+"option": "B"
+},
+{
+"id": "m04145-analyst-4",
+"cell": "declared-seq",
+"judge": 3,
+"verdict": "accept",
+"option": "F"
+}
+]
