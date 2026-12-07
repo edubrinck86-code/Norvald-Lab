@@ -1,0 +1,171 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prévia de estética</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:wght@400;700&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap">
+<style>
+:root{--papel:#efe3c8;--tinta:#2a1f17;--couro:#5a2a1c;--sepia:#8a6f4e}
+*{box-sizing:border-box}
+body{margin:0;background:#16110d;color:var(--tinta);font-family:'IM Fell English',serif}
+.capa{position:relative;min-height:100vh;display:grid;place-items:center;overflow:hidden}
+.capa::before{content:"";position:absolute;inset:0;background:url(referencias/dore-rua-7-ajustada.jpg) center/cover;filter:brightness(.55) contrast(1.05)}
+.capa::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 35%,rgba(10,7,5,.85) 100%)}
+.miolo{position:relative;z-index:1;text-align:center;color:var(--papel);padding:24px 16px;max-width:760px}
+.miolo small{font-family:'IM Fell English SC';letter-spacing:.3em;font-size:13px;opacity:.85}
+.miolo h1{font-family:'Playfair Display SC';font-weight:700;font-size:clamp(44px,9vw,96px);margin:.15em 0 .1em;letter-spacing:.04em;text-shadow:0 2px 18px rgba(0,0,0,.7)}
+.miolo p{font-style:italic;font-size:clamp(16px,2.4vw,21px);line-height:1.5;margin:0 auto 28px;max-width:560px;text-shadow:0 1px 8px rgba(0,0,0,.8)}
+.casos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;text-align:left}
+.caso{background:rgba(239,227,200,.94);color:var(--tinta);padding:14px 16px;border:1px solid var(--sepia);box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.caso b{display:block;font-family:'IM Fell English SC';font-size:12px;letter-spacing:.15em;color:var(--couro)}
+.caso span{font-family:'Playfair Display SC';font-size:20px}
+.casa{background:#0b0806;padding:28px 16px 36px;border-top:6px solid var(--couro)}
+.quadro{position:relative;max-width:1100px;margin:0 auto;box-shadow:0 0 0 1px #3a2c20,0 20px 60px rgba(0,0,0,.8)}
+.quadro img{display:block;width:100%}
+.luz{position:absolute;width:5%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,196,110,.55),rgba(255,170,80,0) 70%);mix-blend-mode:screen;pointer-events:none}
+.ponto{position:absolute;transform:translate(-50%,-50%);width:18px;height:18px;padding:0;border-radius:50%;background:#7a2433;border:2px solid var(--papel);box-shadow:0 0 0 3px rgba(122,36,51,.35),0 2px 8px rgba(0,0,0,.7);cursor:pointer}
+.ponto b,.ponto i{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;pointer-events:none}
+.ponto b{top:22px;font:400 13px 'IM Fell English SC';letter-spacing:.12em;color:var(--papel);text-shadow:0 1px 6px #000,0 0 2px #000}
+.tab .ponto b{color:var(--papel);text-shadow:0 1px 6px #000,0 0 3px #000,0 0 2px #000}
+.tab .ponto i{color:#f0d6b0;text-shadow:0 1px 6px #000,0 0 3px #000}
+.ponto i{top:39px;font:italic 12px 'IM Fell English';color:#e8c9a0;text-shadow:0 1px 6px #000}
+.ponto:hover,.ponto:focus-visible{outline:none;box-shadow:0 0 0 6px rgba(122,36,51,.55),0 0 18px rgba(255,190,120,.6)}
+.legenda{text-align:center;color:#cdb894;font-style:italic;margin:14px 0 0}
+@media (max-width:600px){.ponto i{display:none}.ponto b{font-size:11px}}
+.tab{background:#0b0806;padding:28px 16px 40px}
+.tab svg{display:block;width:100%;max-width:1100px;margin:0 auto;box-shadow:0 20px 60px rgba(0,0,0,.8)}
+.mapa{background:url(referencias/mapa-1888-ajustada.jpg) center/cover;min-height:60vh;position:relative;border-top:6px solid var(--couro)}
+.mapa .rot{position:absolute;left:16px;top:16px;background:var(--papel);padding:8px 14px;font-family:'IM Fell English SC';letter-spacing:.2em;border:1px solid var(--sepia)}
+.mapa .pino{position:absolute;width:16px;height:16px;border-radius:50%;background:var(--couro);border:2px solid var(--papel);box-shadow:0 0 0 2px var(--couro)}
+</style>
+<section class="capa">
+  <div class="miolo">
+    <small>SCOTLAND YARD · DEPARTAMENTO DE INVESTIGAÇÃO CRIMINAL</small>
+    <h1>Casos de Londres</h1>
+    <p>Londres, 1888. A neblina não se levanta antes das dez, e os lampiões a gás ficam acesos o dia inteiro. O inspetor Thorne precisa de alguém que leia o que os outros deixam passar.</p>
+    <div class="casos">
+      <div class="caso"><b>Primeiro caso</b><span>O cofre dos Brandt</span></div>
+      <div class="caso"><b>Segundo caso</b><span>O hóspede do quarto 7</span></div>
+      <div class="caso"><b>Terceiro caso</b><span>A vitrine da biblioteca</span></div>
+    </div>
+  </div>
+</section>
+<section class="casa">
+  <div class="quadro">
+    <img src="referencias/casa-sepia.jpg" alt="A casa à noite, em gravura">
+    <span class="luz" style="left:32%;top:69%"></span><span class="luz" style="left:74%;top:68%"></span><span class="luz" style="left:57%;top:47%"></span>
+    <button class="ponto" data-ir="rua" style="left:50%;top:93%"><b>A rua</b><i>a vizinha</i></button>
+    <button class="ponto" data-ir="hall" style="left:56%;top:67%"><b>Vestíbulo</b></button>
+    <button class="ponto" data-ir="sala" style="left:32%;top:72%"><b>Sala de visitas</b><i>o sobrinho</i></button>
+    <button class="ponto" data-ir="escritorio" style="left:74%;top:72%"><b>Escritório</b><i>a secretária</i></button>
+    <button class="ponto" data-ir="cozinha" style="left:18%;top:74%"><b>Cozinha</b><i>a cozinheira</i></button>
+    <button class="ponto" data-ir="quintal" style="left:82%;top:79%"><b>Quintal e cocheira</b><i>o cocheiro</i></button>
+  </div>
+  <p class="legenda">Acacia Road, 41 · clique onde quer ir</p>
+</section>
+<style>
+.comodo{background:#0b0806;padding:28px 16px 40px;border-top:6px solid var(--couro)}
+.comodo[hidden]{display:none}
+.comodo .grade{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:18px;max-width:1180px;margin:0 auto;align-items:stretch}
+.comodo .quadro{margin:0;align-self:start}
+.cena-titulo{max-width:1180px;margin:0 auto 14px;color:var(--papel);display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.cena-titulo h2{margin:0;font:700 26px 'Playfair Display SC';letter-spacing:.04em}
+.cena-titulo p{margin:0;font-style:italic;color:#cdb894;flex:1;min-width:240px;line-height:1.45}
+.voltar{background:rgba(239,227,200,.92);border:1px solid var(--sepia);font:13px 'IM Fell English SC';letter-spacing:.12em;padding:6px 12px;cursor:pointer;color:var(--tinta)}
+.sem-gravura{aspect-ratio:4/3;display:grid;place-items:center;background:repeating-linear-gradient(35deg,#1a130e 0 3px,#120d09 3px 7px);color:#cdb894;font-style:italic;text-align:center;padding:24px;border:1px solid #3a2c20}
+.painel{display:flex;flex-direction:column;gap:14px;padding:22px 20px;background:linear-gradient(#efe3c8,#e6d6b4);border:1px solid var(--sepia);box-shadow:inset 0 0 0 6px #efe3c8,inset 0 0 0 7px #a88c64,0 20px 60px rgba(0,0,0,.8);max-height:92vh;position:sticky;top:16px}
+.ficha{text-align:center;border-bottom:1px solid #b89f78;padding-bottom:14px}
+.moldura{width:150px;margin:4px auto 10px;padding:7px;border-radius:50%;background:radial-gradient(#8a6a3e,#4a3220);box-shadow:0 4px 14px rgba(0,0,0,.45)}
+.retrato{width:136px;height:170px;border:2px solid #d9c7a4;border-radius:50%;background:#d9c7a4;overflow:hidden}
+.retrato img{width:100%;height:100%;display:block;object-fit:cover}
+.placa b{display:block;font:700 22px 'Playfair Display SC'}
+.placa small{font-style:italic;color:#5a4632;font-size:15px}
+.ninguem{font-style:italic;color:#5a4632;text-align:center;margin:30px 0}
+.conversa{flex:1;min-height:160px;overflow:auto;display:flex;flex-direction:column;gap:10px;scrollbar-width:none}
+.conversa::-webkit-scrollbar{display:none}
+.fala{margin:0;font-size:16px;line-height:1.5}
+.fala span{display:block;font:12px 'IM Fell English SC';letter-spacing:.14em;color:#7a2433}
+.fala.ela{padding-left:12px;border-left:3px solid #7a2433}
+.fala.voce{padding-left:12px;border-left:3px solid #a88c64;font-style:italic;color:#4a3828}
+.fala.voce span{color:#7d6648}
+.fala.visto{padding:8px 10px;background:rgba(122,36,51,.07);border:1px dashed #a88c64}
+.fala.visto span{color:var(--couro)}
+.perguntar{border-top:1px solid #b89f78;padding-top:12px}
+.perguntar h3{margin:0 0 8px;font:13px 'IM Fell English SC';letter-spacing:.14em;color:var(--couro)}
+.temas{display:flex;flex-wrap:wrap;gap:6px}
+.temas button,.mostrar select{font:14px 'IM Fell English';background:#e4d3b0;border:1px solid var(--sepia);padding:6px 10px;cursor:pointer;color:var(--tinta)}
+.temas button:hover,.temas button:focus-visible{background:#7a2433;color:var(--papel);outline:none}
+.mostrar{display:block;margin-top:12px;font:13px 'IM Fell English SC';letter-spacing:.1em}.mostrar select{width:100%;margin-top:4px}
+.aqui{font-size:15px}.aqui summary{cursor:pointer;font:13px 'IM Fell English SC';letter-spacing:.12em}
+.aqui ul{margin:8px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.aqui li button{font:14px 'IM Fell English';background:none;border:0;border-bottom:1px dotted var(--couro);cursor:pointer;padding:0;color:var(--tinta)}
+.casa .ponto[data-ir]{cursor:pointer}
+@media (max-width:820px){.comodo .grade{grid-template-columns:1fr}.painel{position:static;max-height:none}}
+</style>
+<section class="comodo" id="cena" hidden>
+  <div class="cena-titulo"><button class="voltar" id="voltar">← A casa</button><h2 id="c-nome"></h2><p id="c-texto"></p></div>
+  <div class="grade">
+    <div id="c-quadro"></div>
+    <aside class="painel" id="c-painel"></aside>
+  </div>
+  <p class="legenda" id="c-fonte"></p>
+</section>
+<script src="dados-previa-brandt.js?v=2"></script>
+<script>
+// Prévia: cenas dos cômodos do Brandt. Falas e objetos vêm do jogo (dados-previa-brandt.js); aqui só a posição de cada ponto na gravura.
+const CENAS={
+ rua:{img:"referencias/fachada-gerada.jpg",fonte:"Acacia Road · gerada (Gemini), em sépia",pontos:[[50,80],[20,80],[40,73]]},
+ sala:{img:"referencias/sala-gerada.jpg",fonte:"Sala de visitas · gerada (Gemini), fumaça do charuto removida",pontos:[[27,37],[65,52]]},
+ hall:{img:"referencias/vestibulo-gerado.jpg",fonte:"Vestíbulo · gerada (Gemini)",pontos:[[50,47],[67,39],[11,45]]},
+ escritorio:{img:"referencias/escritorio-gerado.jpg",fonte:"Escritório · gerada (Gemini, em sépia), aprovada em 23/11",pontos:[[90,48],[72,80],[77,71],[52,66],[14,26]]},
+ cozinha:{img:"referencias/cozinha-gerada.jpg",fonte:"Cozinha · gerada (Gemini), fechadura trocada por ferrolho",pontos:[[47,44],[40,72],[93,61]]},
+ quintal:{img:"referencias/cocheira-gerada.jpg",fonte:"Quintal e cocheira · gerada (Gemini), cavalos tirados da janela",pontos:[[27,86],[65,73],[85,86]]}
+};
+const RET={Martha:'<ellipse cx="60" cy="58" rx="22" ry="26" fill="#3a2a1e"/><path d="M38 52q2-30 22-30q20 0 22 30q-6-16-22-16q-16 0-22 16z" fill="#1e1610"/><circle cx="60" cy="24" r="9" fill="#1e1610"/>',
+ Edmund:'<ellipse cx="60" cy="62" rx="21" ry="25" fill="#3a2a1e"/><rect x="38" y="10" width="44" height="34" fill="#1e1610"/><rect x="28" y="40" width="64" height="6" fill="#1e1610"/><path d="M48 70q12 6 24 0" stroke="#1e1610" stroke-width="4" fill="none"/>',
+ Hilda:'<ellipse cx="60" cy="60" rx="23" ry="27" fill="#3a2a1e"/><path d="M32 52q-2-32 28-32q30 0 28 32q-10-12-28-12q-18 0-28 12z" fill="#efe3c8" stroke="#1e1610"/>',
+ Abel:'<ellipse cx="60" cy="60" rx="22" ry="26" fill="#3a2a1e"/><path d="M36 46q4-22 24-22q20 0 24 22z" fill="#1e1610"/><rect x="30" y="42" width="60" height="6" fill="#1e1610"/><path d="M40 70q20 30 40 0q0 26-20 26q-20 0-20-26z" fill="#1e1610"/>',
+ Cecily:'<ellipse cx="60" cy="60" rx="21" ry="26" fill="#3a2a1e"/><path d="M30 64q-4-50 30-50q34 0 30 50q-8-36-30-36q-22 0-30 36z" fill="#1e1610"/>'};
+const corpo='<defs><pattern id="hach" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="4" stroke="#7d6648"/></pattern></defs><rect width="120" height="150" fill="url(#hach)" opacity=".5"/><path d="M14 150q4-52 46-56q42 4 46 56z" fill="#2e2219"/>';
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+const rot=t=>BRANDT.rotulos[t]||t;
+const CARTAS=BRANDT.comodos.flatMap(c=>c.objetos.filter(o=>o[2]).map(o=>o));
+let atual=null;
+function abrir(id){
+ const c=BRANDT.comodos.find(x=>x.id===id),cfg=CENAS[id];atual=c;
+ document.getElementById('c-nome').textContent=c.nome;document.getElementById('c-texto').textContent=c.texto;
+ document.getElementById('c-fonte').textContent=cfg.fonte;
+ const q=document.getElementById('c-quadro');
+ q.innerHTML=cfg.img?`<div class="quadro"><img src="${cfg.img}" alt="${esc(c.nome)}, em gravura">${c.objetos.map((o,i)=>cfg.pontos[i]?`<button class="ponto" data-obj="${i}" style="left:${cfg.pontos[i][0]}%;top:${cfg.pontos[i][1]}%"><b>${esc(o[0])}</b></button>`:'').join('')}</div>`
+  :`<div class="sem-gravura">Ainda não achei uma gravura de cozinha sem gente na cena.<br>Os objetos estão na lista ao lado.</div>`;
+ painel(c);
+ const s=document.getElementById('cena');s.hidden=false;s.scrollIntoView({behavior:'smooth'});
+}
+function painel(c){
+ const p=c.pessoa&&BRANDT.pessoas[c.pessoa],el=document.getElementById('c-painel');
+ const lista=`<details class="aqui" ${p?'':'open'}><summary>O que há aqui</summary><ul>${c.objetos.map((o,i)=>`<li><button data-obj="${i}">${esc(o[0])}</button></li>`).join('')}</ul></details>`;
+ if(!p){el.innerHTML=`<p class="ninguem">Não há ninguém aqui.</p><div class="conversa" id="conv"></div>${lista}`;return}
+ const temas=BRANDT.base.filter(t=>p.falas[t]);
+ el.innerHTML=`<div class="ficha"><div class="moldura"><div class="retrato"><img src="referencias/retratos/${c.pessoa.toLowerCase()}.jpg" alt="Retrato de ${esc(p.nome)}"></div></div><div class="placa"><b>${esc(p.nome)}</b><small>${esc(p.cargo)}</small></div></div>
+ <div class="conversa" id="conv"><p class="fala ela"><span>${esc(p.nome)}</span>— ${esc(p.abre)}</p></div>
+ <div class="perguntar"><h3>Perguntar sobre</h3><div class="temas">${temas.map(t=>`<button data-tema="${t}">${esc(rot(t))}</button>`).join('')}</div>
+ <label class="mostrar">Mostrar uma carta<select id="carta"><option value="">— escolha da gaveta —</option>${CARTAS.map((o,i)=>`<option value="${i}">${esc(o[0])}</option>`).join('')}</select></label></div>${lista}`;
+}
+function diz(html){const v=document.getElementById('conv');v.insertAdjacentHTML('beforeend',html);v.scrollTop=v.scrollHeight}
+document.addEventListener('click',e=>{
+ const ir=e.target.closest('[data-ir]');if(ir){abrir(ir.dataset.ir);return}
+ const ob=e.target.closest('[data-obj]');if(ob&&atual){const o=atual.objetos[+ob.dataset.obj];diz(`<p class="fala visto"><span>${esc(o[0])}</span>${esc(o[1])}</p>`);return}
+ const t=e.target.closest('[data-tema]');if(t&&atual){const p=BRANDT.pessoas[atual.pessoa];diz(`<p class="fala voce"><span>Você</span>${esc(rot(t.dataset.tema))}?</p><p class="fala ela"><span>${esc(p.nome)}</span>— ${esc(p.falas[t.dataset.tema])}</p>`)}
+});
+document.addEventListener('change',e=>{if(e.target.id!=='carta'||!e.target.value)return;const o=CARTAS[+e.target.value],p=BRANDT.pessoas[atual.pessoa];
+ diz(`<p class="fala voce"><span>Você</span>Mostra: ${esc(o[0])}.</p><p class="fala ela"><span>${esc(p.nome)}</span>${p.falas[o[2]]?'— '+esc(p.falas[o[2]]):'Olha a carta com atenção e a devolve. — Não sei dizer nada sobre isso, senhor.'}</p>`);e.target.value=''});
+document.getElementById('voltar').onclick=()=>document.querySelector('.casa').scrollIntoView({behavior:'smooth'});
+</script>
+<section class="tab">
+  <div class="quadro">
+    <img src="referencias/bacon-1894-cores.jpg" alt="Mapa do centro de Londres, Bacon, 1894">
+    <button class="ponto" style="left:52%;top:53%"><b>Scotland Yard</b></button>
+    <button class="ponto" style="left:63%;top:24%"><b>Mr. Norris</b><i>Lincoln's Inn</i></button>
+    <button class="ponto" style="left:86%;top:30%"><b>Banco Whitcombe</b><i>a City</i></button>
+  </div>
+  <p class="legenda">Londres, 1888 · os endereços que você encontrar aparecem aqui</p>
+</section>

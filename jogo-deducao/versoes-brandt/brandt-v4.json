@@ -1,0 +1,577 @@
+{
+ "titulo": "O cofre dos Brandt",
+ "sub": "Mayfair, terça-feira, 13 de março de 1888",
+ "nivel": "Primeiro caso",
+ "resumo": "Um cofre aberto sem arrombamento numa casa de Mayfair, com o dono fora de Londres.",
+ "jornal": {
+  "cab": "The Evening Courier",
+  "data": "Londres · Terça-feira, 13 de março de 1888 · Um pêni",
+  "materias": [
+   {
+    "p": 1,
+    "t": "Roubo audacioso em Acacia Road",
+    "x": "Um gatuno de rara habilidade penetrou na residência do comerciante de tecidos Mr. Otto Brandt, que se acha em Brighton, e esvaziou o cofre do escritório, levando joias de grande valor. A Scotland Yard suspeita de uma quadrilha do East End, pois nada foi arrombado. O inspetor Thorne foi designado para o caso."
+   },
+   {
+    "t": "Neblina no Strand",
+    "x": "Três carruagens se chocaram ontem à tarde no Strand, sob a neblina mais espessa do mês. Não houve feridos graves. O cocheiro de um ônibus foi multado em dois xelins."
+   },
+   {
+    "t": "As casas de penhor sob vigilância",
+    "x": "A polícia do East End anuncia que vigiará as casas de penhor de Whitechapel e Spitalfields durante a semana, após uma série de furtos de prataria."
+   },
+   {
+    "a": 1,
+    "t": "Morris & Filho",
+    "x": "Serralheiros desde 1851 · cópias de chaves em um dia · Mount Street, 12, Mayfair"
+   },
+   {
+    "t": "Leilão em Tattersall's",
+    "x": "Vinte e dois cavalos de tiro e quatro de sela vão a leilão na segunda-feira. Destaque para uma égua baia de Mr. Hughes, de Epsom."
+   },
+   {
+    "a": 1,
+    "t": "Pílulas do Dr. Lowe",
+    "x": "Contra o mau humor, a insônia e a melancolia da primavera · um xelim a caixa"
+   }
+  ]
+ },
+ "intro": "O inspetor Thorne entrega a você o caso e um mapa de Londres. Vá a Acacia Road, 41, percorra a casa e converse com quem estiver nela. Para ir a outros lugares, procure o endereço no diretório da cidade. Na Scotland Yard, o arquivista busca os registros que você pedir.",
+ "inspetor": {
+  "lugares": 4,
+  "pesquisas": 1
+ },
+ "pessoas": {
+  "Martha": {
+   "nome": "Miss Martha Vale",
+   "cargo": "secretária, há três anos na casa",
+   "sil": {
+    "a": [
+     "coque",
+     "gola"
+    ]
+   },
+   "abre": "Voltei de Brighton no primeiro trem, quando chegou o telegrama do inspetor. Estou tentando pôr ordem nos papéis de Mr. Brandt.",
+   "falas": {
+    "noite": "Estava em Brighton com Mr. Brandt, no Grand Hotel, desde segunda à tarde. Ele precisava ditar cartas.",
+    "chave": "Da frente, não. A Mrs. Pratt abre a casa cedo, e eu chego às oito.",
+    "cofre": "Anotei a combinação nova no caderno e numa folha que lacrei para Mr. Norris, por ordem do patrão. Quem levou o envelope foi o Abel, no dia 2.",
+    "cachorro": "Rex me conhece, naturalmente. São três anos nesta casa.",
+    "gaveta": "A chave da gaveta? Levei comigo para Brighton. Está aqui no meu bolso.",
+    "luva": "Não é minha. As minhas são de pelica cinza.",
+    "charuto": "Mr. Brandt não fuma. Deve ser do sobrinho.",
+    "caderno": "É onde anoto os recados de Mr. Brandt. Nada de importante."
+   }
+  },
+  "Edmund": {
+   "nome": "Mr. Edmund Brandt",
+   "cargo": "sobrinho do patrão",
+   "sil": {
+    "a": [
+     "cartola",
+     "bigode",
+     "gravata"
+    ]
+   },
+   "abre": "O inspetor mandou me chamar. Espero que não estejam pensando o que eu acho que estão pensando.",
+   "falas": {
+    "noite": "Jantei aqui, como toda segunda, e saí antes das dez. Peguei um cabriolé para casa.",
+    "chave": "Tenho a chave da frente. Meu tio mandou fazer as cópias em fevereiro, no Morris, o serralheiro.",
+    "cofre": "Ele nunca me disse a combinação, nem a antiga. Não confia em mim para essas coisas.",
+    "cachorro": "Rex me conhece desde filhote. Abana o rabo quando eu chego.",
+    "dinheiro": "Devo ao Whitcombe, o banco, sim. E daí? Eu é que não preciso roubar o meu próprio tio.",
+    "charuto": "É meu, depois do jantar. Meu tio detesta, por isso fumo na sala.",
+    "guarda-chuva": "Esqueci ontem, com a pressa. Fui para o cabriolé correndo pela chuva."
+   }
+  },
+  "Hilda": {
+   "nome": "Mrs. Hilda Pratt",
+   "cargo": "cozinheira, contratada em janeiro",
+   "sil": {
+    "a": [
+     "touca",
+     "rendas",
+     "avental"
+    ]
+   },
+   "abre": "Fui eu que achei, Deus me valha. Abri a porta às seis e meia e o escritório estava escancarado.",
+   "falas": {
+    "noite": "Servi o jantar de Mr. Edmund e saí às nove, pela frente. Tranquei com a minha chave.",
+    "chave": "Tenho uma, sim. O patrão mandou fazer em fevereiro, para eu abrir a casa cedo.",
+    "cofre": "Nunca vi aquele cofre aberto antes de hoje.",
+    "cachorro": "Aquele bicho nunca gostou de mim. Rosna até hoje quando eu passo. O Dr. Sykes, o veterinário, diz que é assim com gente nova.",
+    "lama": "A lama foi o Abel. Abri o ferrolho dos fundos às sete e ele entrou para o chá, como todo dia.",
+    "botinas": "São do Abel. Ele não tem outras.",
+    "luva": "É minha! Perdi segunda à noite, saindo com aquela chuva.",
+    "xicaras": "Do chá de hoje cedo, a minha e a do Abel.",
+    "cinzas": "O Abel queima jornal velho todo dia para esquentar a água dos cavalos."
+   }
+  },
+  "Abel": {
+   "nome": "Abel Rook",
+   "cargo": "cocheiro, desde 1881",
+   "sil": {
+    "a": [
+     "bone",
+     "barba",
+     "lenco"
+    ]
+   },
+   "abre": "Bom dia, senhor. Estou escovando os cavalos, que o patrão volta na sexta.",
+   "falas": {
+    "noite": "Dormi cedo, lá em cima da cocheira. Ouvi a chuva e mais nada.",
+    "chave": "Tenho a da frente desde fevereiro, para entrar com as malas do patrão. E a da cocheira e do portão.",
+    "cofre": "Isso é assunto do patrão. Eu só levo e trago.",
+    "cachorro": "Comigo ele é manso. Sou eu que dou a comida dele.",
+    "lama": "A lama é minha, sim. Fui tomar chá na cozinha às sete, como sempre.",
+    "botinas": "São minhas, senhor. Tiro no pé da escada para não sujar o quarto.",
+    "cinzas": "Jornal velho. Queimo todo dia para esquentar a água dos cavalos.",
+    "xicaras": "Tomo o chá com a Mrs. Pratt todo dia, às sete. Ela faz o melhor da rua.",
+    "envelope": "Levei um envelope ao advogado no dia 2, sim. Fechado, como me deram."
+   }
+  },
+  "Cecily": {
+   "nome": "Mrs. Cecily Hartley",
+   "cargo": "vizinha da frente",
+   "sil": {
+    "a": [
+     "viuva",
+     "rendas"
+    ]
+   },
+   "abre": "Eu vi tudo daqui. Quer dizer, não vi nada, e é isso que me intriga.",
+   "falas": {
+    "noite": "Não durmo, meu senhor, é a insônia. Passei a noite à janela, com a chuva. A rua ficou deserta.",
+    "cachorro": "Aquele cachorro não deu um pio a noite toda. E ele ladra até para o carteiro, toda manhã, há anos.",
+    "chave": "Chave? Isso não sei. Sei que ninguém pulou muro, que eu teria visto."
+   }
+  },
+  "Morris": {
+   "nome": "Mr. John Morris",
+   "cargo": "serralheiro, Mount Street",
+   "sil": {
+    "a": [
+     "bone",
+     "bigode",
+     "avental"
+    ]
+   },
+   "abre": "Brandt? Lembro, sim. Tenho tudo no livro.",
+   "falas": {
+    "chave": "Três cópias da chave da frente, em 20 de fevereiro, a pedido de Mr. Brandt: uma para o sobrinho, uma para a cozinheira, uma para o cocheiro.",
+    "cofre": "Cofre não é comigo, senhor. Esses vêm de fábrica, com combinação.",
+    "gaveta": "A gaveta da direita? Troquei a fechadura em 1881. Uma chave só, e cópia nunca fiz."
+   }
+  },
+  "Sykes": {
+   "nome": "Dr. Henry Sykes",
+   "cargo": "veterinário, Shepherd Market",
+   "sil": {
+    "a": [
+     "coco",
+     "oculos",
+     "barba"
+    ]
+   },
+   "abre": "O mastim dos Brandt? Animal magnífico. Teimoso como ele só.",
+   "falas": {
+    "cachorro": "Rex aceita sem ladrar quem convive na casa há mais de um ano, e as visitas de muitos anos. Com estranhos e criados novos, ladra até se acostumar, o que leva meses.",
+    "noite": "Um mastim que não ladra à noite, senhor, viu alguém que conhecia."
+   }
+  },
+  "Norris": {
+   "nome": "Mr. Arthur Norris",
+   "cargo": "advogado, Lincoln's Inn",
+   "sil": {
+    "a": [
+     "cartola",
+     "oculos",
+     "gravata"
+    ]
+   },
+   "abre": "Um roubo na casa de um cliente. Lamentável.",
+   "falas": {
+    "testamento": "O testamento novo, Mr. Brandt guardou no cofre. Comigo ficou outra coisa: a combinação, num envelope lacrado.",
+    "envelope": "O cocheiro me trouxe o envelope no dia 2. O lacre chegou partido e colado de novo; anotei no registro e avisei Mr. Brandt por carta."
+   }
+  }
+ },
+ "assuntosBase": [
+  "noite",
+  "chave",
+  "cofre",
+  "cachorro"
+ ],
+ "comodos": [
+  {
+   "id": "rua",
+   "nome": "Acacia Road",
+   "x": 20,
+   "y": 20,
+   "w": 820,
+   "h": 74,
+   "pessoa": "Cecily",
+   "texto": "Uma rua de casas de pedra, cada uma no seu jardim, com lampiões a gás ainda acesos pela neblina. A casa dos Brandt tem portão de ferro e um jardim que a cerca até os fundos.",
+   "objetos": [
+    [
+     "O portão",
+     "Portão de ferro baixo, sem cadeado. Fecha só com trinco."
+    ],
+    [
+     "O muro",
+     "Muro de cinco pés, sem marca de quem pulou. A terra junto dele está lisa da chuva."
+    ],
+    [
+     "Uma luva no canteiro",
+     "Uma luva de lã marrom, de mulher, encharcada.",
+     "luva"
+    ]
+   ]
+  },
+  {
+   "id": "sala",
+   "nome": "Sala de visitas",
+   "x": 60,
+   "y": 150,
+   "w": 250,
+   "h": 170,
+   "pessoa": "Edmund",
+   "texto": "Cadeiras de espaldar alto, a lareira apagada sob um cortinado de veludo, louça no consolo e, na parede ao lado, o retrato da falecida Mrs. Brandt.",
+   "objetos": [
+    [
+     "O retrato",
+     "Na parede, à esquerda da lareira. Mrs. Brandt usa no retrato o colar de pérolas que estava no cofre."
+    ],
+    [
+     "O cinzeiro",
+     "No consolo da lareira, entre a louça: um charuto pela metade, apagado.",
+     "charuto"
+    ]
+   ]
+  },
+  {
+   "id": "hall",
+   "nome": "Vestíbulo",
+   "x": 310,
+   "y": 150,
+   "w": 180,
+   "h": 170,
+   "pessoa": null,
+   "texto": "Vestíbulo de lareira e lustre, com o cabideiro, a escada e um medalhão na parede. A porta da frente dá para o jardim.",
+   "objetos": [
+    [
+     "A porta da frente",
+     "A fechadura funciona normalmente. Não há marca de ferramenta na madeira nem no metal."
+    ],
+    [
+     "As janelas",
+     "As janelas do térreo têm grade. Nenhuma foi tocada."
+    ],
+    [
+     "O cabideiro",
+     "Um guarda-chuva de homem, seco, de cabo de marfim.",
+     "guarda-chuva"
+    ]
+   ]
+  },
+  {
+   "id": "escritorio",
+   "nome": "Escritório",
+   "x": 490,
+   "y": 150,
+   "w": 300,
+   "h": 170,
+   "pessoa": "Martha",
+   "texto": "Lambris de nogueira escura, estantes envidraçadas, quadros a óleo e um tapete turco. Diante da lareira, a grande escrivaninha de mogno de Mr. Brandt; a gaveta da direita é onde Miss Vale guarda os papéis do patrão. O cofre fica embutido na parede lisa à direita da lareira, atrás de uma gravura de igreja.",
+   "objetos": [
+    [
+     "O cofre",
+     "Aberto e vazio. A porta de aço e a fechadura não têm risco nem amassado. O mostrador da combinação está parado no zero.",
+     "cofre"
+    ],
+    [
+     "A gaveta de Miss Vale",
+     "Na escrivaninha do patrão, a gaveta da direita estava trancada. A fechadura não tem risco nem marca de gazua. O inspetor mandou o serralheiro abri-la: dentro, papéis de contas e um caderno de anotações.",
+     "gaveta"
+    ],
+    [
+     "O caderno da gaveta",
+     "Na letra de Miss Vale: \"1º de março. Combinação do cofre trocada a pedido de Mr. Otto Brandt. Anotada aqui e numa folha lacrada para Mr. Norris.\"",
+     "caderno"
+    ],
+    [
+     "A escrivaninha do patrão",
+     "Sobre o tampo de couro, uma agenda aberta: \"dia 12, trem para Brighton, Grand Hotel; dia 15, Mr. Norris, Lincoln's Inn\"."
+    ],
+    [
+     "Um jarro",
+     "Sobre a estante da esquerda, um jarro de porcelana com plaqueta de latão: presente de um cliente de Baltimore, 1849."
+    ]
+   ]
+  },
+  {
+   "id": "cozinha",
+   "nome": "Cozinha",
+   "x": 60,
+   "y": 320,
+   "w": 430,
+   "h": 130,
+   "pessoa": "Hilda",
+   "texto": "O fogão a carvão ainda está quente. A porta dos fundos dá para o quintal e para a cocheira.",
+   "objetos": [
+    [
+     "A porta dos fundos",
+     "Não tem fechadura, só um ferrolho por dentro. De fora, não há como abrir."
+    ],
+    [
+     "O capacho",
+     "Lama fresca, já seca nas bordas. Marcas largas de botina.",
+     "lama"
+    ],
+    [
+     "Duas xícaras na pia",
+     "Duas xícaras com restos de chá.",
+     "xicaras"
+    ]
+   ]
+  },
+  {
+   "id": "quintal",
+   "nome": "Quintal e cocheira",
+   "x": 490,
+   "y": 320,
+   "w": 300,
+   "h": 190,
+   "pessoa": "Abel",
+   "texto": "Barro por toda parte depois da chuva. A cocheira guarda a carruagem e dois cavalos; uma escada leva ao quarto do cocheiro.",
+   "objetos": [
+    [
+     "Rex",
+     "O mastim está preso na corrente durante o dia. Ladra e rosna para você até o Abel falar com ele.",
+     "cachorro"
+    ],
+    [
+     "As botinas",
+     "Um par de botinas no pé da escada, cheias de barro. Número 42.",
+     "botinas"
+    ],
+    [
+     "O fogareiro",
+     "Cinzas ainda mornas de papel queimado.",
+     "cinzas"
+    ]
+   ]
+  }
+ ],
+ "lugares": [
+  {
+   "id": "casa",
+   "nome": "Acacia Road, 41",
+   "x": 205,
+   "y": 330,
+   "casa": true
+  },
+  {
+   "id": "yard",
+   "nome": "Scotland Yard",
+   "x": 520,
+   "y": 420,
+   "yard": true
+  },
+  {
+   "id": "morris",
+   "nome": "Morris & Filho",
+   "x": 170,
+   "y": 372,
+   "k": [
+    "morris",
+    "serralheiro"
+   ],
+   "end": "Morris & Filho, serralheiros · Mount Street, 12, Mayfair",
+   "pessoa": "Morris",
+   "texto": "Uma oficina estreita, cheirando a óleo e limalha, com centenas de chaves penduradas na parede.",
+   "objetos": [
+    [
+     "O livro de encomendas",
+     "20 de fevereiro. Mr. O. Brandt, Acacia Road, 41: três cópias da chave da frente, entregues a Mr. E. Brandt, Mrs. H. Pratt e Abel Rook. Mais abaixo, de 1881: fechadura nova na gaveta da direita da escrivaninha do escritório, uma só chave, entregue em mão; cópia, nenhuma.",
+     "chave"
+    ]
+   ]
+  },
+  {
+   "id": "sykes",
+   "nome": "Dr. Sykes",
+   "x": 125,
+   "y": 410,
+   "k": [
+    "sykes",
+    "veterinário",
+    "veterinario"
+   ],
+   "end": "Dr. Henry Sykes, veterinário · Shepherd Market, 6, Mayfair",
+   "pessoa": "Sykes",
+   "texto": "Um consultório com cheiro de feno e desinfetante. Um terrier dorme numa cesta.",
+   "objetos": [
+    [
+     "A ficha de Rex",
+     "Janeiro. Rex, mastim, temperamento de guarda. Aceita sem ladrar quem convive na casa há mais de um ano. Ladra para estranhos e para criados novos durante meses.",
+     "cachorro"
+    ]
+   ]
+  },
+  {
+   "id": "norris",
+   "nome": "Mr. Norris",
+   "x": 610,
+   "y": 300,
+   "k": [
+    "norris",
+    "advogado"
+   ],
+   "end": "Mr. Arthur Norris, advogado · New Square, 4, Lincoln's Inn",
+   "pessoa": "Norris",
+   "texto": "Um escritório de painéis escuros, pilhas de processos atados com fita vermelha.",
+   "objetos": [
+    [
+     "O registro de recebimentos",
+     "2 de março. Recebido de Acacia Road, pelo cocheiro: envelope de Miss Vale com a combinação do cofre. Lacre partido e recolado. Comunicado ao cliente.",
+     "envelope"
+    ]
+   ]
+  },
+  {
+   "id": "whitcombe",
+   "nome": "Banco Whitcombe",
+   "x": 760,
+   "y": 315,
+   "k": [
+    "whitcombe",
+    "banco"
+   ],
+   "end": "Whitcombe & Filhos, banqueiros · Lombard Street, 30, City",
+   "pessoa": null,
+   "texto": "Um salão de mármore e balcões de mogno. O gerente consulta um livro grosso.",
+   "objetos": [
+    [
+     "A conta de Mr. Edmund Brandt",
+     "Empréstimo de 300 libras em atraso desde dezembro.",
+     "dinheiro"
+    ]
+   ]
+  },
+  {
+   "id": "brighton",
+   "nome": "Telégrafo para Brighton",
+   "x": 520,
+   "y": 600,
+   "k": [
+    "grand hotel",
+    "brighton",
+    "hotel"
+   ],
+   "end": "Grand Hotel, Brighton · por telegrama, do posto de Charing Cross",
+   "pessoa": null,
+   "texto": "No posto de telégrafo de Charing Cross você envia a pergunta. A resposta chega em vinte minutos.",
+   "objetos": [
+    [
+     "O telegrama",
+     "CONFIRMAMOS MR OTTO BRANDT E MISS MARTHA VALE HOSPEDADOS DESDE TARDE DE SEGUNDA 12 PT NENHUM DEIXOU O HOTEL ANTES DO TREM DAS SETE DE HOJE PT GRAND HOTEL",
+     "noite"
+    ]
+   ]
+  }
+ ],
+ "arquivo": [
+  {
+   "k": [
+    "lama",
+    "capacho",
+    "botina",
+    "pegada"
+   ],
+   "t": "Nota do inspetor Thorne",
+   "x": "As marcas no capacho são de botina de solado largo, número 42. O cocheiro calça 42."
+  },
+  {
+   "k": [
+    "joia",
+    "joias",
+    "jóia",
+    "jóias",
+    "penhor",
+    "colar",
+    "pérolas",
+    "perolas",
+    "seguro"
+   ],
+   "t": "Apólice de seguro e casas de penhor",
+   "x": "Joias avaliadas em 2.000 libras. Nenhuma peça foi oferecida nas casas de penhor de Londres até esta data."
+  },
+  {
+   "k": [
+    "martha",
+    "vale",
+    "secretária",
+    "secretaria"
+   ],
+   "t": "Ficha da criadagem",
+   "x": "Miss Martha Vale, 31 anos, solteira, mora em Carmel Street. Empregada há três anos."
+  },
+  {
+   "k": [
+    "hilda",
+    "pratt",
+    "cozinheira"
+   ],
+   "t": "Ficha da criadagem",
+   "x": "Mrs. Hilda Pratt, 48 anos, viúva. Contratada em 8 de janeiro deste ano, por indicação da paróquia."
+  },
+  {
+   "k": [
+    "abel",
+    "rook",
+    "cocheiro"
+   ],
+   "t": "Ficha da criadagem",
+   "x": "Abel Rook, 40 anos. Cocheiro da casa desde 1881."
+  },
+  {
+   "k": [
+    "edmund",
+    "sobrinho"
+   ],
+   "t": "Ficha",
+   "x": "Mr. Edmund Brandt, 29 anos, sobrinho e único parente vivo de Mr. Otto Brandt. Sem antecedentes."
+  }
+ ],
+ "suspeitos": [
+  "Martha",
+  "Abel",
+  "Edmund",
+  "Hilda"
+ ],
+ "culpado": "Abel",
+ "exigencias": [
+  "Entrou pela porta da frente sem forçá-la, portanto tinha a chave. A porta dos fundos só abre por dentro e as janelas têm grade.",
+  "Abriu o cofre sem forçá-lo, portanto sabia a combinação nova, trocada em 1º de março e guardada num caderno dentro de uma gaveta trancada.",
+  "Passou por Rex sem que ele ladrasse, portanto o cachorro o conhecia."
+ ],
+ "elimina": {
+  "Martha": {
+   "m": "Sabia a combinação e tem a chave da gaveta, mas passou a noite em Brighton, no Grand Hotel, com Mr. Brandt. O hotel confirma.",
+   "f": "Telegrama do Grand Hotel · Miss Vale"
+  },
+  "Edmund": {
+   "m": "Tem a chave e Rex o conhece, mas a combinação estava no caderno da gaveta trancada, sem marca de gazua, e a única chave foi para Brighton no bolso de Miss Vale. A outra cópia escrita estava com o advogado.",
+   "f": "Escritório: o caderno e a gaveta · Morris & Filho · Miss Vale · Mr. Norris"
+  },
+  "Hilda": {
+   "m": "Tem a chave, mas Rex não a conhece: foi contratada em janeiro. Mrs. Hartley não ouviu latido.",
+   "f": "Dr. Sykes · Yard: ficha · Mrs. Hartley"
+  },
+  "Abel": {
+   "m": "Tem a chave da frente desde fevereiro, e Rex come da mão dele. Foi ele quem levou ao advogado o envelope com a combinação, e o lacre chegou partido e recolado. Disse que o entregou fechado, como recebeu.",
+   "f": "Morris & Filho · Mr. Norris · Miss Vale · Abel"
+  }
+ }
+}

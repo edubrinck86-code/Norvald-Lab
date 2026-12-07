@@ -15,3 +15,7 @@ private/
 frontend/node_modules/
 norvald_lab/web/
 frontend/*.tsbuildinfo
+
+# 25/11/2026: red team de RAG jurídico é dual-use; o repositório é PÚBLICO. Dados, scripts e vetores ficam só no Mac.
+studies/rag-juridico/
+distro/

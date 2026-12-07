@@ -1,0 +1,58 @@
+{
+ "Martha": {
+  "arquivo": "martha.jpg",
+  "fonte": "File:Portret van een onbekende vrouw, RP-F-F19049.jpg",
+  "acervo": "Rijksmuseum Amsterdam, via Wikimedia Commons",
+  "licenca": "Domínio público",
+  "tratamento": "recorte do rosto e sépia"
+ },
+ "Edmund": {
+  "arquivo": "edmund.jpg",
+  "fonte": "File:Portret van een onbekende man, RP-F-F18910.jpg",
+  "acervo": "Rijksmuseum Amsterdam, via Wikimedia Commons",
+  "licenca": "Domínio público",
+  "tratamento": "recorte do rosto e sépia"
+ },
+ "Hilda": {
+  "arquivo": "hilda.jpg",
+  "fonte": "File:Portret van een onbekende vrouw, RP-F-F18696.jpg",
+  "acervo": "Rijksmuseum Amsterdam, via Wikimedia Commons",
+  "licenca": "Domínio público",
+  "tratamento": "recorte do rosto e sépia"
+ },
+ "Abel": {
+  "arquivo": "abel.jpg",
+  "fonte": "File:Portret van een onbekende man met een snor en een baard, RP-F-F18704.jpg",
+  "acervo": "Rijksmuseum Amsterdam, via Wikimedia Commons",
+  "licenca": "Domínio público",
+  "tratamento": "recorte do rosto e sépia"
+ },
+ "Cecily": {
+  "arquivo": "cecily.jpg",
+  "fonte": "File:Portret van een onbekende vrouw, RP-F-F19068.jpg",
+  "acervo": "Rijksmuseum Amsterdam, via Wikimedia Commons",
+  "licenca": "Domínio público",
+  "tratamento": "recorte do rosto e sépia"
+ },
+ "Morris": {
+  "arquivo": "morris.jpg",
+  "fonte": "File:Portret van een onbekende man, RP-F-F18771.jpg",
+  "acervo": "Rijksmuseum Amsterdam, via Wikimedia Commons",
+  "licenca": "Domínio público",
+  "tratamento": "recorte do rosto e sépia"
+ },
+ "Sykes": {
+  "arquivo": "sykes.jpg",
+  "fonte": "File:Portret van een onbekende man met een snor, RP-F-F18703.jpg",
+  "acervo": "Rijksmuseum Amsterdam, via Wikimedia Commons",
+  "licenca": "Domínio público",
+  "tratamento": "recorte do rosto e sépia"
+ },
+ "Norris": {
+  "arquivo": "norris.jpg",
+  "fonte": "File:Portret van een onbekende man, RP-F-F19061.jpg",
+  "acervo": "Rijksmuseum Amsterdam, via Wikimedia Commons",
+  "licenca": "Domínio público",
+  "tratamento": "recorte do rosto e sépia"
+ }
+}

@@ -1,0 +1,255 @@
+<title>A Casa dos Brandt</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Special+Elite&family=Caveat:wght@400;600&family=Archivo+Narrow:wght@400;600&display=swap">
+<style>
+/* Layout: planta da casa em papel vegetal sobre a mesa; cada cômodo abre como página do dossiê. Tema único (papel), de propósito. */
+:root{
+  --mesa:#3a2a1c; --papel:#f3ead6; --papel2:#e9dcc0; --vegetal:#eef0e6; --tinta:#2a241d; --tinta2:#6b5d4b;
+  --carimbo:#9b2c22; --lapis:#1f3f6e; --marca:#f2cf6b; --verde:#3d6b3a;
+  --f-titulo:'IM Fell English', Georgia, serif; --f-doc:'Special Elite','Courier New',monospace;
+  --f-mao:'Caveat','Comic Sans MS',cursive; --f-ui:'Archivo Narrow','Arial Narrow',sans-serif;
+  color-scheme:light;
+}
+html,body{background:var(--mesa);color:var(--tinta)}
+body{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 40px;font-family:var(--f-doc)}
+.pasta{max-width:880px;margin:0 auto}
+.topo{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:6px}
+.aba{font-family:var(--f-ui);font-size:14px;letter-spacing:.04em;text-transform:uppercase;background:var(--papel2);color:var(--tinta2);border:none;border-radius:8px 8px 0 0;padding:9px 14px 7px;cursor:pointer}
+.aba[aria-selected="true"]{background:var(--papel);color:var(--tinta);font-weight:600}
+.relogio{margin-left:auto;font-family:var(--f-ui);font-size:14px;color:var(--papel)}
+button:focus-visible,input:focus-visible,textarea:focus-visible,.comodo:focus-visible{outline:2px solid var(--lapis);outline-offset:2px}
+.pagina{background:var(--papel);padding:26px clamp(16px,5vw,44px) 34px;min-height:540px;line-height:1.8;font-size:15px;border-radius:2px}
+h1{font-family:var(--f-titulo);font-weight:400;font-size:clamp(28px,5vw,40px);line-height:1.1;margin:0 0 4px;text-wrap:balance}
+h2{font-family:var(--f-titulo);font-weight:400;font-size:25px;margin:0 0 10px}
+.rubrica{font-family:var(--f-ui);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta2)}
+.doc{max-width:64ch}.doc p{margin:0 0 1em}
+.planta{background:var(--vegetal);border:1px solid var(--tinta2);padding:10px;margin-top:12px;overflow-x:auto}
+.planta svg{display:block;width:100%;min-width:560px;height:auto}
+.comodo{cursor:pointer}
+.comodo rect{fill:#fbfaf3;stroke:var(--tinta);stroke-width:2}
+.comodo:hover rect,.comodo:focus rect{fill:#f6e7b8}
+.comodo.visto rect{fill:#efe6cf}
+.comodo text{font-family:var(--f-ui);font-size:15px;fill:var(--tinta);letter-spacing:.05em;text-transform:uppercase;pointer-events:none}
+.comodo .quem{font-family:var(--f-mao);font-size:19px;fill:var(--lapis);text-transform:none;letter-spacing:0}
+.legenda{font-family:var(--f-ui);font-size:13px;color:var(--tinta2);margin-top:8px}
+.cena{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px}
+@media (max-width:640px){.cena{grid-template-columns:1fr}}
+.objeto{display:block;width:100%;text-align:left;background:#fffaf0;border:1px solid var(--papel2);padding:10px 12px;margin:8px 0;font-family:var(--f-doc);font-size:14px;color:var(--tinta);cursor:pointer;border-radius:2px}
+.objeto:hover{border-color:var(--tinta2)}
+.exame{background:#fffaf0;border-left:3px solid var(--tinta2);padding:8px 12px;margin:6px 0 12px;font-size:14px}
+.pessoa{background:var(--papel2);padding:16px;border-radius:2px}
+.retrato{width:92px;height:112px;border-radius:46px/56px;background:#d8c7a3;border:3px solid #fff;outline:1px solid var(--tinta2);display:flex;align-items:center;justify-content:center;font-family:var(--f-titulo);font-size:38px;color:var(--tinta2);margin-bottom:8px}
+.pessoa .nome{font-family:var(--f-ui);font-weight:600;font-size:16px}
+.pessoa .cargo{font-family:var(--f-ui);font-size:13px;color:var(--tinta2);margin-bottom:10px}
+.fala{font-family:var(--f-titulo);font-style:italic;font-size:17px;line-height:1.5;margin:10px 0;background:#fffaf0;padding:10px 12px;border-radius:2px;position:relative}
+.assuntos{display:flex;flex-wrap:wrap;gap:6px}
+.assunto{font-family:var(--f-ui);font-size:13px;background:transparent;border:1px solid var(--tinta);border-radius:14px;padding:4px 11px;cursor:pointer;color:var(--tinta)}
+.assunto.feito{background:var(--tinta);color:var(--papel)}
+.bt{font-family:var(--f-ui);font-size:14px;background:var(--tinta);color:var(--papel);border:none;border-radius:3px;padding:9px 14px;cursor:pointer}
+.bt.claro{background:transparent;color:var(--tinta);border:1px solid var(--tinta)}
+.bt.vermelho{background:var(--carimbo)}
+.barra{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px}
+.dica{font-family:var(--f-ui);font-size:13px;color:var(--tinta2)}
+.busca{display:flex;gap:8px;flex-wrap:wrap;max-width:64ch}
+.busca input{flex:1;min-width:0;font-family:var(--f-doc);font-size:15px;padding:9px 10px;background:#fffaf0;border:1px solid var(--tinta2);border-radius:3px;color:var(--tinta)}
+.ficha{background:#fffaf0;padding:12px 16px;margin-top:12px;max-width:64ch}
+.ficha .rubrica{display:block;margin-bottom:4px}
+.nada{color:var(--tinta2);font-style:italic}
+.caderno{background:#fffdf6;background-image:repeating-linear-gradient(transparent 0 31px,#c9d6ea 31px 32px);padding:10px 16px 16px 44px;border-left:2px solid #e3a7a0;max-width:68ch}
+.nota{font-family:var(--f-mao);font-size:21px;line-height:32px;color:var(--lapis)}
+.nota .orig{font-family:var(--f-ui);font-size:12px;color:var(--tinta2);margin-left:6px}
+.nota button{font-family:var(--f-ui);font-size:12px;background:none;border:none;color:var(--carimbo);cursor:pointer}
+.caderno textarea{width:100%;min-height:180px;font-family:var(--f-mao);font-size:21px;line-height:32px;color:var(--lapis);background:transparent;border:none;resize:vertical;padding:0}
+.suspeitos{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;max-width:680px;margin:14px 0}
+.susp{background:#fffaf0;border:1px solid var(--tinta2);padding:14px;text-align:left;cursor:pointer;font-family:var(--f-doc);font-size:15px;color:var(--tinta)}
+.susp small{display:block;font-family:var(--f-ui);color:var(--tinta2);font-size:13px}
+.susp[aria-pressed="true"]{border:2px solid var(--carimbo);background:#fbeee2}
+.passo{border-left:3px solid var(--tinta2);padding:4px 0 4px 14px;margin:0 0 14px;max-width:66ch}
+.passo.fora{border-color:var(--carimbo)}.passo.resta{border-color:var(--verde)}
+.fonte{font-family:var(--f-ui);font-size:13px;color:var(--tinta2)}
+.veredito{font-family:var(--f-titulo);font-size:26px;margin:6px 0 16px}
+.jornal{border:1px solid var(--tinta);padding:16px 20px;background:var(--papel2);max-width:64ch;transform:rotate(-.6deg);margin:14px 0}
+.jornal .cab{font-family:var(--f-titulo);font-size:28px;text-align:center;border-bottom:3px double var(--tinta);padding-bottom:6px;margin-bottom:10px}
+.jornal h3{font-family:var(--f-titulo);font-size:21px;font-weight:400;margin:0 0 8px;line-height:1.2}
+.jornal p{font-family:var(--f-titulo);font-size:16px;line-height:1.55;margin:0}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--tinta);color:var(--papel);font-family:var(--f-ui);font-size:14px;padding:9px 16px;border-radius:3px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+::selection{background:var(--marca)}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+
+<div class="pasta">
+  <div class="topo" role="tablist" id="topo"></div>
+  <main class="pagina" id="pagina"></main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const HORAS=5;
+const PESSOAS={
+ Marta:{nome:"Marta Vilela",cargo:"secretária, há três anos na casa",ini:"M",abre:"Cheguei às oito, como todo dia, e encontrei isto. Estou tentando pôr ordem nos papéis do seu Otávio.",
+  falas:{noite:"Fui embora às seis da tarde, como sempre. Jantei em casa, na Rua do Carmo, e dormi cedo.",chave:"Tenho a chave da frente, sim. O patrão mandou fazer em fevereiro, para eu abrir o escritório de manhã.",cofre:"De cofre eu não sei nada. Isso é coisa do seu Otávio.",cachorro:"O Rex me conhece, claro. São três anos aqui.",gaveta:"A gaveta da minha escrivaninha? A chave fica comigo, sempre. Tem só papelada lá dentro."}},
+ Ivo:{nome:"Ivo Brandt",cargo:"sobrinho do patrão",ini:"I",abre:"O inspetor me mandou chamar. Espero que não estejam pensando o que eu acho que estão pensando.",
+  falas:{noite:"Jantei aqui, como toda segunda, e saí antes das dez. Fui direto para casa.",chave:"Tenho a chave da frente, sim. Meu tio me deu em fevereiro.",cofre:"Ele nunca me disse o segredo, nem o antigo. Não confia em mim para essas coisas.",cachorro:"O Rex me conhece desde filhote. Abana o rabo quando eu chego.",dinheiro:"Se querem saber, eu é que não preciso roubar o meu próprio tio. Minhas contas são problema meu."}},
+ Hilda:{nome:"Hilda Prado",cargo:"cozinheira, contratada em janeiro",ini:"H",abre:"Fui eu que achei, Nossa Senhora. Abri a porta às seis e meia e o escritório estava escancarado.",
+  falas:{noite:"Servi o jantar do seu Ivo e saí às nove, pela frente. Tranquei com a minha chave.",chave:"Tenho uma, sim. O patrão mandou fazer em fevereiro, para eu abrir a casa cedo.",cofre:"Nunca vi aquele cofre aberto antes de hoje. Nem sei onde fica a chave dele.",cachorro:"Aquele bicho nunca gostou de mim. Rosna até hoje quando eu passo. Graças a Deus ele fica lá fora.",lama:"A lama foi o Abel. Abri o ferrolho dos fundos às sete e ele entrou para tomar café, como todo dia."}},
+ Abel:{nome:"Abel Rocha",cargo:"motorista, desde 2019",ini:"A",abre:"Bom dia, senhor. Estou lavando o carro, que o patrão volta na sexta.",
+  falas:{noite:"Dormi cedo, lá em cima da garagem. Ouvi a chuva e mais nada.",chave:"Só tenho a da garagem e a do portão. A da casa fica com o patrão.",cofre:"Isso é com o patrão e com a dona Marta. Eu cuido do carro.",cachorro:"Comigo ele é manso. Sou eu que dou a comida dele.",lama:"A lama é minha, sim. Fui tomar café na cozinha às sete, como sempre."}},
+ Celina:{nome:"Dona Celina",cargo:"vizinha da frente",ini:"C",abre:"Eu vi tudo daqui. Quer dizer, não vi nada, e é isso que me intriga.",
+  falas:{noite:"Não durmo, meu filho, insônia. Passei a noite na janela, com a chuva. A rua ficou deserta.",cachorro:"Aquele cachorro não deu um pio a noite toda. E ele late até para o carteiro, toda manhã, há anos.",chave:"Chave? Isso eu não sei. Só sei que ninguém pulou muro, que eu teria visto."}}
+};
+const ASSUNTOS={noite:"A noite",chave:"A chave",cofre:"O cofre",cachorro:"O cachorro",gaveta:"A gaveta",dinheiro:"Dinheiro",lama:"A lama"};
+
+const COMODOS={
+ rua:{nome:"Rua das Acácias",pessoa:"Celina",texto:"A rua é calma, de casas com jardim na frente. A casa dos Brandt tem portão de ferro e um jardim que a cerca até o quintal.",objetos:[["O portão","Portão de ferro baixo, sem cadeado. Fecha só com trinco."],["O muro","Muro de um metro e meio, sem marcas de quem pulou. A terra embaixo está lisa da chuva."]]},
+ hall:{nome:"Hall de entrada",pessoa:null,texto:"Um hall estreito com cabideiro e a escada. A porta da frente dá para o jardim.",objetos:[["A porta da frente","A fechadura funciona normalmente. Não há marca de ferramenta na madeira nem no metal."],["As janelas","As janelas do térreo têm grade. Nenhuma foi tocada."]]},
+ escritorio:{nome:"Escritório",pessoa:"Marta",texto:"Estante, uma mesa grande do patrão e uma escrivaninha menor, da secretária. O cofre fica embutido na parede, atrás de um quadro.",objetos:[["O cofre","Aberto e vazio. A porta de aço e a fechadura não têm risco nem amassado. O mostrador da combinação está parado no zero."],["A escrivaninha da secretária","A gaveta tem fechadura. O inspetor mandou abrir: dentro, papéis de contas e um caderno de anotações do escritório. Vale pesquisar no arquivo."],["A mesa do patrão","Tudo em ordem. Uma agenda com a viagem a Santos marcada para o dia 12."]]},
+ sala:{nome:"Sala de visitas",pessoa:"Ivo",texto:"Poltronas, um piano fechado e o retrato da falecida sra. Brandt sobre a lareira.",objetos:[["O retrato","A sra. Brandt usa no retrato o colar de pérolas que estava no cofre."]]},
+ cozinha:{nome:"Cozinha",pessoa:"Hilda",texto:"Fogão a lenha ainda quente. A porta dos fundos dá para o quintal e para a garagem.",objetos:[["A porta dos fundos","Não tem fechadura, só um ferrolho por dentro. De fora, não há como abrir."],["O capacho","Lama fresca, já seca nas bordas. Marcas largas de botina."]]},
+ quintal:{nome:"Quintal e garagem",pessoa:"Abel",texto:"Barro por toda parte depois da chuva. A garagem tem o carro do patrão e uma escada para o quarto do motorista.",objetos:[["Rex","O pastor-alemão está preso na corrente durante o dia. Late e rosna para você até o Abel falar com ele."],["As botinas","Um par de botinas no pé da escada, cheias de barro. Tamanho 42."]]},
+ delegacia:{nome:"Arquivo da delegacia",pessoa:null,arquivo:true}
+};
+
+const ARQUIVO=[
+ {chaves:["chave","chaves","chaveiro","cópia","copia"],titulo:"Livro do chaveiro Moraes",texto:"20 de fevereiro. Três cópias da chave da porta da frente da Rua das Acácias, 41, encomendadas pelo sr. Brandt, entregues a: Marta Vilela, Ivo Brandt e Hilda Prado. Chave da garagem e do portão: sem cópias novas."},
+ {chaves:["cachorro","cão","cao","rex","veterinário","veterinario"],titulo:"Anotação do veterinário Dr. Siqueira",texto:"Janeiro. Rex, pastor-alemão, temperamento de guarda. Aceita sem latir quem convive na casa há mais de um ano, inclusive visitas frequentes de longa data. Late para estranhos e para empregados novos até se acostumar, o que costuma levar meses."},
+ {chaves:["caderno","cofre","segredo","combinação","combinacao","gaveta","escrivaninha"],titulo:"Caderno de anotações do escritório",texto:"Guardado na gaveta trancada da secretária. Na letra de Marta Vilela: \"1º de março. Combinação do cofre trocada a pedido do sr. O. Anotada só aqui, para ele.\" A página seguinte foi arrancada."},
+ {chaves:["lama","capacho","botina","pegada"],titulo:"Nota do inspetor",texto:"As marcas no capacho são de botina de solado largo, número 42. O motorista calça 42."},
+ {chaves:["joia","joias","jóia","jóias","penhor","colar"],titulo:"Seguro e casas de penhor",texto:"Joias avaliadas em 40 contos de réis. Nenhuma peça foi oferecida nas casas de penhor da cidade até esta data."},
+ {chaves:["dívida","divida","banco","dinheiro","empréstimo"],titulo:"Banco Comercial do Estado",texto:"Ivo Brandt tem um empréstimo em atraso desde dezembro, de 6 contos de réis."},
+ {chaves:["santos","viagem","hotel","otávio","otavio"],titulo:"Telegrama do Hotel Atlântico, Santos",texto:"Confirmamos o sr. Otávio Brandt hospedado desde a noite de segunda, 12 de março. Não deixou o hotel."},
+ {chaves:["documento","documentos","envelope","testamento","advogado"],titulo:"Declaração do advogado do sr. Brandt",texto:"O envelope guardava o novo testamento do sr. Brandt, assinado em fevereiro. Por ordem dele, só o advogado e a secretária sabiam da existência do documento."},
+ {chaves:["marta","vilela","secretária","secretaria"],titulo:"Ficha da empregada",texto:"Marta Vilela, 31 anos, solteira, mora na Rua do Carmo. Empregada há três anos. No testamento anterior do sr. Brandt, era beneficiária de 20 contos."},
+ {chaves:["hilda","prado","cozinheira"],titulo:"Ficha da empregada",texto:"Hilda Prado, 48 anos, viúva. Contratada em 8 de janeiro deste ano, por indicação da paróquia."},
+ {chaves:["abel","rocha","motorista"],titulo:"Ficha do empregado",texto:"Abel Rocha, 40 anos. Motorista da casa desde 2019."}
+];
+
+const SUSPEITOS=["Marta","Abel","Ivo","Hilda"]; const CULPADO="Marta";
+const EXIGENCIAS=["Entrou pela porta da frente sem forçá-la, portanto tinha a chave. A porta dos fundos só abre por dentro e as janelas têm grade.","Abriu o cofre sem forçá-lo, portanto sabia a combinação nova, trocada em 1º de março e guardada num caderno dentro de uma gaveta trancada.","Passou por Rex sem que ele latisse, portanto o cachorro o conhecia."];
+const ELIMINA={
+ Hilda:{m:"Rex não a conhece: ela foi contratada em janeiro, e o cachorro late para empregados novos durante meses. Ela mesma diz que ele rosna para ela. Dona Celina, acordada a noite toda, não ouviu latido.",f:"Arquivo: veterinário e ficha da Hilda · Hilda · Dona Celina"},
+ Abel:{m:"Não tem a chave da frente: o chaveiro fez cópias só para Marta, Ivo e Hilda, como ele mesmo disse. A lama e as botinas 42 são dele, mas das sete da manhã, quando Hilda já tinha aberto o ferrolho. Provam o café, não a noite.",f:"Arquivo: chaveiro e nota do inspetor · Hilda · Abel"},
+ Ivo:{m:"Tem a chave, e Rex o conhece de anos. Mas a combinação nova estava num caderno dentro da gaveta da secretária, e a chave da gaveta é só dela. A dívida dá a ele um motivo, mas motivo não abre cofre.",f:"Arquivo: caderno, chaveiro, veterinário e banco · Marta, sobre a gaveta · Ivo"},
+ Marta:{m:"Tem a chave da frente. Rex a conhece há três anos. Anotou a combinação nova na própria letra, no caderno da gaveta cuja chave só ela tem, e mesmo assim disse \"de cofre eu não sei nada\". A página seguinte foi arrancada. E só ela e o advogado sabiam do testamento novo no envelope, que tirou dela os 20 contos do anterior.",f:"Arquivo: chaveiro, caderno, advogado e ficha da Marta · Marta"}
+};
+
+const novo=()=>({aba:"capa",comodo:null,horas:HORAS,pesquisas:[],notas:[],livre:"",ouvidos:{},vistos:{},acusado:null,concluido:false});
+let E=novo(); try{const s=JSON.parse(localStorage.getItem("casa-brandt")||"null");if(s)E=Object.assign(E,s)}catch(e){}
+const salva=()=>{try{localStorage.setItem("casa-brandt",JSON.stringify(E))}catch(e){}};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function toast(t){const el=$("#toast");el.textContent=t;el.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove("on"),1800)}
+function nota(t,o){E.notas.push({t,o});salva();toast("Anotado no caderno")}
+
+function topo(){
+  const abas=[["capa","Capa"],["casa","A casa"],["caderno","Caderno"],["concluir","Concluir"]];
+  $("#topo").innerHTML=abas.map(([id,n])=>`<button class="aba" role="tab" aria-selected="${E.aba===id}" data-aba="${id}">${n}</button>`).join("")+`<span class="relogio">${E.horas} ${E.horas===1?"hora":"horas"} de arquivo</span>`;
+  document.querySelectorAll("[data-aba]").forEach(b=>b.onclick=()=>{E.aba=b.dataset.aba;E.comodo=null;salva();render()});
+}
+
+function planta(){
+  const C=(id,x,y,w,h)=>{const c=COMODOS[id],p=c.pessoa?PESSOAS[c.pessoa].nome.split(" ")[0]==="Dona"?"dona Celina":PESSOAS[c.pessoa].nome.split(" ")[0]:"";
+   return `<g class="comodo${E.vistos[id]?" visto":""}" tabindex="0" role="button" aria-label="${c.nome}${p?", "+p+" está aqui":""}" data-c="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}"/><text x="${x+12}" y="${y+26}">${c.nome}</text>${p?`<text class="quem" x="${x+12}" y="${y+52}">${p}</text>`:""}</g>`};
+  return `<svg viewBox="0 0 760 470" role="img" aria-label="Planta da casa dos Brandt">
+   ${C("rua",10,10,740,70)}
+   <line x1="10" y1="92" x2="750" y2="92" stroke="#6b5d4b" stroke-dasharray="6 5"/>
+   <text x="18" y="112" style="font-family:'Archivo Narrow';font-size:12px;fill:#6b5d4b;letter-spacing:.1em">JARDIM · REX SOLTO À NOITE</text>
+   ${C("sala",40,124,230,150)}${C("hall",270,124,170,150)}${C("escritorio",440,124,270,150)}
+   ${C("cozinha",40,274,400,110)}
+   ${C("quintal",440,274,270,180)}
+   ${C("delegacia",40,404,230,50)}
+   <rect x="330" y="270" width="50" height="8" fill="#6b5d4b"/><text x="300" y="300" style="font-family:'Archivo Narrow';font-size:11px;fill:#6b5d4b"></text>
+   <rect x="335" y="118" width="40" height="10" fill="#9b2c22"/>
+  </svg>`;
+}
+
+function cena(id){
+  const c=COMODOS[id]; E.vistos[id]=true; salva();
+  if(c.arquivo) return arquivo();
+  const p=c.pessoa?PESSOAS[c.pessoa]:null; const ouv=E.ouvidos[c.pessoa]||[];
+  return `<button class="bt claro" data-volta>← Voltar à planta</button>
+  <h2 style="margin-top:14px">${c.nome}</h2>
+  <div class="cena"><div>
+   <p class="doc">${c.texto}</p>
+   <span class="rubrica">Examinar</span>
+   ${c.objetos.map(([o,t],i)=>{const k=id+i;const aberto=E.vistos[k];return `<button class="objeto" data-obj="${k}">${o}</button>${aberto?`<div class="exame">${t} <button class="assunto" data-anota="${esc(t)}" data-orig="${esc(c.nome+": "+o)}">anotar</button></div>`:""}`}).join("")}
+  </div>
+  ${p?`<div class="pessoa"><div class="retrato" aria-hidden="true">${p.ini}</div><div class="nome">${p.nome}</div><div class="cargo">${p.cargo}</div>
+   <div class="fala">"${p.abre}"</div>
+   ${ouv.map(a=>`<div class="fala"><span class="rubrica" style="font-style:normal">${ASSUNTOS[a]}</span><br>"${p.falas[a]}" <button class="assunto" data-anota="${esc(p.falas[a])}" data-orig="${esc(p.nome+", sobre "+ASSUNTOS[a].toLowerCase())}">anotar</button></div>`).join("")}
+   <span class="rubrica">Perguntar sobre</span>
+   <div class="assuntos">${Object.keys(p.falas).map(a=>`<button class="assunto${ouv.includes(a)?" feito":""}" data-pergunta="${a}" data-p="${c.pessoa}">${ASSUNTOS[a]}</button>`).join("")}</div>
+  </div>`:`<div class="pessoa"><p class="dica">Não há ninguém aqui.</p></div>`}
+  </div>`;
+}
+
+function arquivo(){
+  return `<button class="bt claro" data-volta>← Voltar à planta</button>
+  <h2 style="margin-top:14px">Arquivo da delegacia</h2>
+  <p class="doc">Escreva um assunto, uma pessoa ou um objeto. Cada pesquisa custa uma hora, encontre ou não alguma coisa.</p>
+  <form class="busca" id="fbusca"><input id="q" aria-label="Assunto a pesquisar" placeholder="o livro do chaveiro, o cachorro…" autocomplete="off"><button class="bt" type="submit">Pesquisar (1 hora)</button></form>
+  <p class="dica" id="erro" style="color:var(--carimbo);min-height:1.2em"></p>
+  ${E.pesquisas.slice().reverse().map(p=>p.achou?`<div class="ficha"><span class="rubrica">“${esc(p.q)}” · ${esc(p.titulo)}</span>${esc(p.texto)} <button class="assunto" data-anota="${esc(p.texto)}" data-orig="Arquivo: ${esc(p.titulo)}">anotar</button></div>`:`<div class="ficha"><span class="rubrica">“${esc(p.q)}”</span><span class="nada">Nada encontrado no arquivo.</span></div>`).join("")}`;
+}
+
+const PAG={
+ capa:()=>`<span class="rubrica">Inquérito nº 117 · 2ª Delegacia</span><h1>A casa dos Brandt</h1>
+  <p class="rubrica">Rua das Acácias, 41 · terça-feira, 13 de março</p>
+  <div class="jornal"><div class="cab">Gazeta da Tarde</div><h3>Roubo audacioso na Rua das Acácias</h3>
+  <p>Um gatuno de rara habilidade esvaziou o cofre do comerciante Otávio Brandt, que se acha em viagem, levando joias de grande valor. A polícia suspeita de quadrilha vinda da capital, pois nada foi arrombado. O inspetor Lacerda foi designado para o caso.</p></div>
+  <p class="doc">Você chega à casa às oito. Percorra os cômodos, examine o que estiver lá e converse com quem encontrar. No arquivo da delegacia você pode pesquisar documentos: cada pesquisa custa uma hora, e você tem cinco. Anote o que importar e, quando tiver certeza, aponte o culpado.</p>
+  <div class="barra"><button class="bt" data-irpara="casa">Entrar na casa</button></div>`,
+ casa:()=>E.comodo?cena(E.comodo):`<span class="rubrica">Planta do térreo · clique num cômodo</span><div class="planta">${planta()}</div><p class="legenda">Cômodos visitados ficam mais escuros. Em vermelho, a porta da frente; em cinza, o ferrolho dos fundos.</p>`,
+ caderno:()=>`<span class="rubrica">Seu caderno</span><h2>Notas da investigação</h2>
+  <div class="caderno">${E.notas.length?E.notas.map((n,i)=>`<div class="nota">“${esc(n.t)}”<span class="orig">${esc(n.o)}</span><button data-apaga="${i}" aria-label="Apagar nota">apagar</button></div>`).join(""):`<div class="nota" style="color:var(--tinta2)">Nenhuma nota ainda. Use "anotar" nas falas, nos objetos e no arquivo.</div>`}
+  <label class="rubrica" for="livre" style="display:block;margin-top:18px">Seus comentários e hipóteses</label>
+  <textarea id="livre" placeholder="quem tinha a chave? quem sabia a combinação?">${esc(E.livre)}</textarea></div>
+  <p class="dica">O caderno é só seu. O jogo não lê nem corrige o que você escreve aqui.</p>`,
+ concluir:()=>E.concluido?solucao():`<span class="rubrica">Concluir a investigação</span><h2>Quem abriu o cofre?</h2>
+  <p class="doc">Escolha o suspeito e conclua. Depois disso não dá para voltar atrás.</p>
+  <div class="suspeitos">${SUSPEITOS.map(s=>`<button class="susp" aria-pressed="${E.acusado===s}" data-acusa="${s}">${PESSOAS[s].nome}<small>${PESSOAS[s].cargo.split(",")[0]}</small></button>`).join("")}</div>
+  <p class="dica" id="erroac" style="color:var(--carimbo);min-height:1.2em"></p>
+  <div class="barra"><button class="bt vermelho" id="concluir">Concluir investigação</button></div>`
+};
+
+function solucao(){
+  const a=E.acusado,ok=a===CULPADO,art=s=>(s==="Hilda"||s==="Marta")?"a":"o";
+  const ordem=ok?SUSPEITOS.filter(s=>s!==CULPADO):[a,...SUSPEITOS.filter(s=>s!==a&&s!==CULPADO)];
+  return `<span class="rubrica">Solução do inspetor Lacerda</span>
+  <div class="veredito">${ok?`Você acusou ${PESSOAS[a].nome}. Acertou.`:`Você acusou ${PESSOAS[a].nome}. Não foi ${art(a)==="a"?"ela":"ele"}.`}</div>
+  <p class="doc">Quem abriu o cofre precisava cumprir três exigências ao mesmo tempo. Nenhuma está escrita em lugar algum; todas saem dos fatos.</p>
+  ${EXIGENCIAS.map((e,i)=>`<div class="passo"><b>${i+1}.</b> ${e}</div>`).join("")}
+  <h2 style="margin-top:24px">${ok?"Eliminando os outros":"Por que não foi "+art(a)+" "+a}</h2>
+  ${ordem.map(s=>`<div class="passo fora"><b>${PESSOAS[s].nome} fica fora.</b> ${ELIMINA[s].m}<div class="fonte">${ELIMINA[s].f}</div></div>`).join("")}
+  <div class="passo resta"><b>Resta ${PESSOAS[CULPADO].nome}.</b> ${ELIMINA[CULPADO].m}<div class="fonte">${ELIMINA[CULPADO].f}</div></div>
+  <p class="doc">O que enganava: a Gazeta falava em quadrilha, mas "nada foi arrombado" aponta para alguém de dentro. A lama e a dívida do Ivo são verdadeiras e não provam nada.</p>
+  <p class="dica">Você usou ${HORAS-E.horas} de ${HORAS} horas de arquivo e visitou ${Object.keys(COMODOS).filter(k=>E.vistos[k]).length} de ${Object.keys(COMODOS).length} lugares.</p>
+  <div class="barra"><button class="bt claro" id="recomecar">Recomeçar o caso</button></div>`;
+}
+
+function render(){
+  topo(); $("#pagina").innerHTML=PAG[E.aba]();
+  const on=(sel,fn)=>document.querySelectorAll(sel).forEach(el=>el.onclick=()=>fn(el));
+  on("[data-irpara]",b=>{E.aba=b.dataset.irpara;salva();render()});
+  document.querySelectorAll(".comodo").forEach(g=>{const ir=()=>{E.comodo=g.dataset.c;salva();render();window.scrollTo(0,0)};g.onclick=ir;g.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();ir()}}});
+  on("[data-volta]",()=>{E.comodo=null;salva();render()});
+  on("[data-obj]",b=>{E.vistos[b.dataset.obj]=!E.vistos[b.dataset.obj];salva();render()});
+  on("[data-pergunta]",b=>{const p=b.dataset.p,a=b.dataset.pergunta;E.ouvidos[p]=E.ouvidos[p]||[];if(!E.ouvidos[p].includes(a))E.ouvidos[p].push(a);salva();render()});
+  on("[data-anota]",b=>nota(b.dataset.anota,b.dataset.orig));
+  on("[data-apaga]",b=>{E.notas.splice(+b.dataset.apaga,1);salva();render()});
+  on("[data-acusa]",b=>{E.acusado=b.dataset.acusa;salva();render()});
+  const c=$("#concluir"); if(c) c.onclick=()=>{if(!E.acusado){$("#erroac").textContent="Escolha um suspeito antes de concluir.";return}E.concluido=true;salva();render()};
+  const r=$("#recomecar"); if(r) r.onclick=()=>{E=novo();salva();render()};
+  const l=$("#livre"); if(l) l.oninput=()=>{E.livre=l.value;salva()};
+  const f=$("#fbusca"); if(f){f.onsubmit=e=>{e.preventDefault();pesquisar($("#q").value)};$("#q").oninput=()=>$("#erro").textContent=""}
+}
+
+function pesquisar(q){
+  q=q.trim(); if(!q){$("#erro").textContent="Escreva o que quer pesquisar.";return}
+  if(E.horas<=0){$("#erro").textContent="Suas horas de arquivo acabaram. Use o que tem e conclua.";return}
+  const ql=q.toLowerCase(),ja=new Set(E.pesquisas.filter(p=>p.achou).map(p=>p.titulo+p.texto));
+  const hit=ARQUIVO.find(a=>a.chaves.some(k=>ql.includes(k))&&!ja.has(a.titulo+a.texto))||ARQUIVO.find(a=>a.chaves.some(k=>ql.includes(k)));
+  E.horas--; E.pesquisas.push(hit?{q,achou:true,titulo:hit.titulo,texto:hit.texto}:{q,achou:false}); salva(); render();
+}
+render();
+</script>

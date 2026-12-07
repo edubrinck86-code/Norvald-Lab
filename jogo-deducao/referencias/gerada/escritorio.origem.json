@@ -1,0 +1,19 @@
+{
+ "arquivo": "escritorio.png",
+ "gerada_por": "google/gemini-2.5-flash-image",
+ "via": "OpenRouter (chave do Lab)",
+ "prompt": "Victorian steel engraving, London 1888, fine cross-hatching and dense line work like an 1880s illustrated book plate, printed in dark sepia ink on aged paper. Dim, gloomy light from a grey foggy window, deep shadows, dark overall tone. High detail. No people, no animals unless stated, no text, no captions, no frame, no signature. Nothing lying on the floor; the room is tidy.\nScene: the opulent study of a rich London merchant, seen from the doorway. Dark carved walnut panelling, heavy velvet curtains, brass gas lamps, gilt-framed oil paintings, a thick Turkish carpet.\nBack wall, from left to right:\n- LEFT: tall glazed mahogany bookcases full of leather-bound books; a porcelain jar stands on top of the left bookcase.\n- CENTRE: a carved marble fireplace with a cold grate; a large gilt-framed oil landscape hangs above the mantelpiece.\n- RIGHT: a stretch of plain panelled wall with no furniture against it. Set flush into this wall at chest height, a small square steel safe with its thick door standing wide open, empty inside. A framed engraving of a church, hinged on the wall on the safe's left side, has been swung open toward the viewer so it sticks out from the wall at a right angle, showing only the plain wooden back of the frame.\nMiddle of the room, in front of the fireplace: a large mahogany pedestal desk with a green leather top; a small diary lies open on it. The desk's right-hand drawer is pulled open, with papers and a notebook inside. A leather desk chair behind the desk.\nEverything is orderly and undamaged.",
+ "aspecto": "4:3",
+ "custo_usd": 0.0388256,
+ "data": "2026-11-23",
+ "edicoes": [
+  {
+   "instrucao": "Edit ONLY the right wall area where the church picture and the safe are. Keep everything else in the image identical: desk, fireplace, paintings, bookcase, jar, carpet, colours, style.\nIn that spot, show this clearly:\n- A small square steel safe set flush into the panelled wall, its thick round-cornered steel door swung fully OPEN to the right, so we look straight into the safe and see it is EMPTY inside (dark empty interior with a shelf).\n- The framed church engraving that covers the safe is attached to the wall by hinges on its LEFT edge and has been swung open like a cupboard door, perpendicular to the wall, pointing toward the viewer. Because it is turned, we see it edge-on and slightly from behind: only the thin frame edge and the plain brown wooden backing board, NOT the church picture.\n- No other picture or panel next to the safe.",
+   "custo_usd": 0.139504
+  },
+  {
+   "instrucao": "Edit only the desk chair. Keep everything else identical: the desk with its open right-hand drawer facing us, the safe, the hinged picture, fireplace, paintings, bookcase, jar, carpet, colours, style.\nMove the leather desk chair from behind the desk (the fireplace side) to the near side of the desk, the side facing the viewer, where the drawers are: the chair stands in the foreground, pulled slightly back from the desk, seen from behind (we see the back of the chair). The space between the desk and the fireplace is now empty floor.",
+   "custo_usd": 0.138406
+  }
+ ]
+}
