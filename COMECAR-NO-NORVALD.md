@@ -22,7 +22,7 @@ Você é o Opus, parceiro do Eduardo. O Norvald OS acabou de ser instalado no Ma
 - Partida: `systemd-analyze` e `systemd-analyze blame | head -15`.
 
 ## 5. Benchmark (comparar com o Mac)
-Rode os mesmos testes do artefato "Benchmark: Mac antes do Norvald" (o script de 4 processos é `~/Norvald-Lab/distro/cpu4.py`) e monte a tabela Mac × Norvald. Números do Mac: 1 thread 19,24 s; 4 processos 19,55 s; sha256 16 KB 180 MB/s; escrita 320 MB/s; leitura 427 MB/s; Wi-Fi 452/286 Mbit/s; ~13 s do kernel ao login. Critério dele: demorar um pouco aceita; engasgar não.
+Rode os mesmos testes do artefato "Benchmark: Mac antes do Norvald" (o script de 4 processos é `~/norvald-distro/docs/os/cpu4.py`) e monte a tabela Mac × Norvald. Números do Mac: 1 thread 19,24 s; 4 processos 19,55 s; sha256 16 KB 180 MB/s; escrita 320 MB/s; leitura 427 MB/s; Wi-Fi 452/286 Mbit/s; ~13 s do kernel ao login. Critério dele: demorar um pouco aceita; engasgar não.
 
 ## 6. O que já está combinado fazer (um PR por assunto no norvald-distro, CI verde antes de merge)
 1. mbpfan (ventoinhas) — prioridade.
@@ -30,7 +30,7 @@ Rode os mesmos testes do artefato "Benchmark: Mac antes do Norvald" (o script de
 3. Registrar o MCP do motor no Claude Code.
 4. keyd: Option vira Alt só nas setas e no Apagar (# e € voltam).
 5. Trackpad (toque para clicar, rolagem natural), ufw, atualizações de segurança automáticas.
-Depois, o P1 que está em `~/Norvald-Lab/distro/INVENTARIO-OS.md`.
+Depois, o P1 que está em `~/norvald-distro/docs/os/INVENTARIO-OS.md`.
 
 ## 7. Backup do Mac
 Está no Google Drive dele, pasta `Norvald-backup-07-12` (estudos, dados do Huginn/Desk/Muninn, Documents, WhatsApp-mac, fora-do-git). Não baixe nada agora; quando precisar, use as Contas on-line do GNOME ou rclone.
